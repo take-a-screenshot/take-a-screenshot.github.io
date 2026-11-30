@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <title>Mac screenshot: Command Shift 3 saves the screen to the desktop</title>
+  <rect width="1200" height="630" rx="28" fill="#160810"/>
+  <rect x="70" y="70" width="620" height="390" rx="24" fill="#10040a" stroke="#c44569" stroke-opacity=".45"/>
+  <rect x="96" y="96" width="568" height="300" rx="10" fill="#241018"/>
+  <rect x="150" y="150" width="180" height="120" rx="10" fill="#3a1824"/>
+  <rect x="360" y="190" width="220" height="140" rx="10" fill="#3a1824"/>
+  <text x="96" y="500" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">SAVED ON THE DESKTOP</text>
+  <text x="96" y="540" fill="#fff0f4" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Screenshot + the date.png</text>
+  <g transform="translate(760 160)">
+    <rect width="340" height="72" rx="14" fill="#fff"/>
+    <text x="170" y="46" text-anchor="middle" fill="#2a1018" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">⌘ Command</text>
+    <rect y="96" width="160" height="72" rx="14" fill="#fff"/>
+    <text x="80" y="142" text-anchor="middle" fill="#2a1018" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Shift</text>
+    <rect x="180" y="96" width="160" height="72" rx="14" fill="#e45480"/>
+    <text x="260" y="142" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">3</text>
+  </g>
+</svg>

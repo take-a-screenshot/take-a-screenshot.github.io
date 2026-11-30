@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <title>iPhone screenshot: press Side and Volume up together</title>
+  <rect width="1200" height="630" rx="28" fill="#160810"/>
+  <rect x="180" y="48" width="300" height="534" rx="42" fill="#10040a" stroke="#c44569" stroke-opacity=".5" stroke-width="3"/>
+  <rect x="202" y="78" width="256" height="470" rx="28" fill="#241018"/>
+  <rect x="292" y="92" width="76" height="18" rx="8" fill="#10040a"/>
+  <rect x="168" y="150" width="12" height="70" rx="4" fill="#e45480"/>
+  <rect x="480" y="190" width="12" height="46" rx="4" fill="#e45480"/>
+  <text x="540" y="230" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">PRESS, THEN RELEASE</text>
+  <text x="540" y="286" fill="#fff0f4" font-family="Segoe UI, sans-serif" font-size="36" font-weight="700">Side + Volume up</text>
+  <text x="540" y="360" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22">A white flash, a corner thumbnail,</text>
+  <text x="540" y="394" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22">and a photo in the Photos app.</text>
+  <text x="540" y="460" fill="#fff0f4" font-family="Segoe UI, sans-serif" font-size="20">Home-button models: Side + Home</text>
+</svg>

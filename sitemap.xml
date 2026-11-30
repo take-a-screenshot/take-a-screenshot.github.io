@@ -1,12 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://take-a-screenshot.omeglechat.love/</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/android.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/ios.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/mac.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/chrome-os.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/linux.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/about.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/privacy.html</loc></url>
-  <url><loc>https://take-a-screenshot.omeglechat.love/terms.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://take-a-screenshot.one/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/windows.svg</image:loc><image:title>Windows screenshot shortcut</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/mac.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/mac.svg</image:loc><image:title>Mac screenshot shortcut</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/android.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/android.svg</image:loc><image:title>Android screenshot buttons</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ios.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/ios.svg</image:loc><image:title>iPhone screenshot buttons</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/chrome-os.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/chrome-os.svg</image:loc><image:title>Chromebook screenshot shortcut</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/linux.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/linux.svg</image:loc><image:title>Linux Print Screen key</image:title></image:image>
+  </url>
+  <url><loc>https://take-a-screenshot.one/about.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://take-a-screenshot.one/privacy.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://take-a-screenshot.one/terms.html</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>

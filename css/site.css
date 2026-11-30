@@ -324,6 +324,51 @@ code {
 .static li { margin: 6px 0; }
 .static a { color: var(--blush); }
 
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 14px;
+  color: var(--faint);
+  font-size: 13px;
+  font-weight: 650;
+}
+.crumbs a { color: var(--blush); text-decoration: none; }
+.crumbs a:hover { color: #fff; }
+.guide-figure { margin: 18px 0 8px; }
+.guide-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #12060c;
+}
+.guide-figure figcaption {
+  margin-top: 8px;
+  color: var(--faint);
+  font-size: 14px;
+}
+.faq-list { margin: 10px 0 0; padding: 0; list-style: none; }
+.faq-list li { margin: 14px 0; }
+.faq-list strong { display: block; margin-bottom: 4px; }
+.more-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.more-grid a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #12060c;
+}
+.more-grid a:hover { border-color: var(--accent-hot); }
+
 .site-footer {
   border-top: 1px solid rgba(196, 69, 105, 0.2);
   padding: 22px 0 36px;

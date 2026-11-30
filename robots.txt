@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://take-a-screenshot.omeglechat.love/sitemap.xml
+Sitemap: https://take-a-screenshot.one/sitemap.xml

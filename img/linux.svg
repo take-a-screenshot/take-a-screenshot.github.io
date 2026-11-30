@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <title>Linux screenshot: press the Print Screen key</title>
+  <rect width="1200" height="630" rx="28" fill="#160810"/>
+  <rect x="80" y="150" width="1040" height="280" rx="24" fill="#10040a" stroke="#c44569" stroke-opacity=".4"/>
+  <g transform="translate(140 220)">
+    <rect width="200" height="140" rx="16" fill="#241018" stroke="#fff0f4" stroke-opacity=".2"/>
+    <text x="100" y="80" text-anchor="middle" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22">PrtScn</text>
+    <rect x="240" width="200" height="140" rx="16" fill="#e45480"/>
+    <text x="340" y="70" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Print</text>
+    <text x="340" y="104" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Screen</text>
+    <rect x="480" width="200" height="140" rx="16" fill="#241018" stroke="#fff0f4" stroke-opacity=".2"/>
+    <text x="580" y="80" text-anchor="middle" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22">Pause</text>
+  </g>
+  <text x="140" y="490" fill="#fff0f4" font-family="Segoe UI, sans-serif" font-size="26">Alt + PrtScn grabs the window in front.</text>
+</svg>

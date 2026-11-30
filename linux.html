@@ -9,24 +9,59 @@
     gtag('js', new Date());
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How to take a screenshot in Linux</title>
-  <meta name="description" content="On most Linux desktops, press PrtScn for a screenshot. Alt plus PrtScn grabs the current window. Shift plus PrtScn grabs a region in GNOME.">
-  <link rel="canonical" href="https://take-a-screenshot.omeglechat.love/linux.html">
-  <meta property="og:title" content="How to take a screenshot in Linux">
-  <meta property="og:description" content="Where the Print Screen key sits, and the extra modifiers for a window or a region.">
-  <meta property="og:url" content="https://take-a-screenshot.omeglechat.love/linux.html">
+  <title>How to Take a Screenshot in Linux</title>
+  <meta name="description" content="Press the Print Screen key on Linux for a full screenshot. Alt + PrtScn grabs the active window. On GNOME, Shift + PrtScn grabs a region.">
+  <link rel="canonical" href="https://take-a-screenshot.one/linux.html">
+  <link rel="alternate" hreflang="en" href="https://take-a-screenshot.one/linux.html">
+  <link rel="alternate" hreflang="x-default" href="https://take-a-screenshot.one/linux.html">
+  <meta property="og:title" content="How to Take a Screenshot in Linux">
+  <meta property="og:description" content="Press the Print Screen key on Linux for a full screenshot. Alt + PrtScn grabs the active window. On GNOME, Shift + PrtScn grabs a region.">
+  <meta property="og:url" content="https://take-a-screenshot.one/linux.html">
   <meta property="og:type" content="article">
   <meta name="theme-color" content="#10040a">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/favicon-16.png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Screenshot">
+  <meta property="og:site_name" content="take a screenshot">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://take-a-screenshot.one/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="take a screenshot — shortcuts for Windows, Mac, iPhone, Android, Chrome OS, and Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,560;1,9..144,640&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","name":"How to take a screenshot in Linux","step":[
+  {"@context":"https://schema.org","@type":"HowTo","image":"https://take-a-screenshot.one/img/linux.svg","name":"How to Take a Screenshot in Linux","step":[
     {"@type":"HowToStep","name":"Press Print Screen","text":"Press PrtScn. Most desktops either save a picture or open their screenshot tool."},
     {"@type":"HowToStep","name":"Capture one window","text":"Hold Alt and press PrtScn."},
     {"@type":"HowToStep","name":"Capture a region in GNOME","text":"Hold Shift and press PrtScn, then drag a rectangle."}
+  ]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Screenshot guides","item":"https://take-a-screenshot.one/"},
+      {"@type":"ListItem","position":2,"name":"Linux","item":"https://take-a-screenshot.one/linux.html"}
+    ]},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"How do I take a screenshot in Linux?","acceptedAnswer":{"@type":"Answer","text":"Press the Print Screen key. Most desktops save a picture or open their screenshot tool."}},
+      {"@type":"Question","name":"How do I screenshot one window on Linux?","acceptedAnswer":{"@type":"Answer","text":"Hold Alt and press Print Screen."}},
+      {"@type":"Question","name":"How do I screenshot a region in GNOME?","acceptedAnswer":{"@type":"Answer","text":"Hold Shift and press Print Screen, then drag a rectangle."}}
+    ]}
   ]}
   </script>
 </head>
@@ -43,10 +78,9 @@
         </svg>
         <span>
           <span class="brand-name">take a <em>screenshot</em></span>
-          <span class="brand-host">omeglechat.love</span>
+          <span class="brand-host">take-a-screenshot.one</span>
         </span>
       </a>
-      <a class="header-link" href="https://omeglechat.love/">OmegleChat</a>
     </div>
     <div class="container">
       <nav class="os-nav" aria-label="Operating system">
@@ -64,9 +98,14 @@
     <div class="container">
       <p class="hint" id="device-hint" hidden></p>
       <article class="sheet">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Screenshot guides</a><span aria-hidden="true">/</span><span>Linux</span></nav>
         <p class="eyebrow">Linux</p>
         <h1>How do I take a screenshot?</h1>
         <p class="lede">Press the Print Screen key. On GNOME, KDE Plasma, and Xfce that either saves a picture or opens the desktop’s screenshot tool.</p>
+        <figure class="guide-figure">
+          <img src="img/linux.svg" width="1200" height="630" alt="A keyboard cluster with the Print Screen key highlighted between PrtScn and Pause.">
+          <figcaption>Print Screen is the key to try first. Alt + PrtScn grabs one window.</figcaption>
+        </figure>
 
         <div class="hero-keys">
           <p class="eyebrow">Start here</p>
@@ -96,6 +135,24 @@
           </table>
           <p>If the key does nothing, open the app list and search for Screenshot, Spectacle, or Flameshot. Those are the usual programs. Keyboard shortcuts can be changed in the desktop settings, so a machine you did not set up may not match this table.</p>
         </section>
+        <section class="qa">
+          <h2>Quick answers</h2>
+          <ul class="faq-list">
+            <li><strong>How do I take a screenshot in Linux?</strong> Press the Print Screen key. Most desktops save a picture or open their screenshot tool.</li>
+            <li><strong>How do I screenshot one window on Linux?</strong> Hold Alt and press Print Screen.</li>
+            <li><strong>How do I screenshot a region in GNOME?</strong> Hold Shift and press Print Screen, then drag a rectangle.</li>
+          </ul>
+        </section>
+        <section class="qa">
+          <h2>Other systems</h2>
+          <nav class="more-grid" aria-label="Other systems">
+            <a href="index.html">Windows</a>
+            <a href="mac.html">Mac</a>
+            <a href="android.html">Android</a>
+            <a href="ios.html">iPhone / iPad</a>
+            <a href="chrome-os.html">Chrome OS</a>
+          </nav>
+        </section>
       </article>
     </div>
   </main>
@@ -106,11 +163,11 @@
         <a href="about.html">About</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="https://omeglechat.love/">omeglechat.love</a>
       </nav>
-      <p>© 2026 take-a-screenshot.omeglechat.love. A shortcut guide. Not affiliated with take-a-screenshot.org.</p>
+      <p>© 2026 take-a-screenshot.one. A shortcut guide. Not affiliated with take-a-screenshot.org.</p>
     </div>
   </footer>
+  <script src="js/pwa.js"></script>
   <script src="js/hint.js"></script>
 </body>
 </html>
