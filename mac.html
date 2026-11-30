@@ -47,9 +47,10 @@
   <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"HowTo","inLanguage":"en","dateModified":"2026-11-30","author":{"@type":"Organization","name":"take a screenshot","url":"https://take-a-screenshot.one/"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".lede",".updated"]},"image":"https://take-a-screenshot.one/img/mac.svg","name":"How to screenshot on a Mac","step":[
-    {"@type":"HowToStep","name":"Capture the whole screen","text":"Hold Command and Shift, then press 3. The Mac saves a PNG on the desktop."},
-    {"@type":"HowToStep","name":"Capture a region or window","text":"Hold Command and Shift, then press 4. Drag a rectangle, or press Space and click a window."},
-    {"@type":"HowToStep","name":"Copy instead of saving","text":"Add Control to either shortcut. Then paste with Command V."}
+    {"@type":"HowToStep","name":"Capture the whole screen","text":"Press and release Shift, Command, and 3 together. Click the corner thumbnail to edit, or wait and macOS saves a PNG on the desktop."},
+    {"@type":"HowToStep","name":"Capture a portion","text":"Press and release Shift, Command, and 4. Drag the crosshair, then release. Hold Space while dragging to move the box. Press Esc to cancel."},
+    {"@type":"HowToStep","name":"Capture a window","text":"Press Shift, Command, and 4, then press Space. Click the window. Hold Option while clicking to leave out the shadow."},
+    {"@type":"HowToStep","name":"Copy instead of saving","text":"Add Control, for example Control-Shift-Command-3. Or Control-click the thumbnail and choose Save to Clipboard. Paste with Command V."}
   ]}
   </script>
   <script type="application/ld+json">
@@ -59,9 +60,11 @@
       {"@type":"ListItem","position":2,"name":"Mac","item":"https://take-a-screenshot.one/mac.html"}
     ]},
     {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"How do I screenshot a whole Mac screen?","acceptedAnswer":{"@type":"Answer","text":"Hold Command and Shift, then press 3. macOS saves a PNG on the desktop."}},
-      {"@type":"Question","name":"How do I screenshot part of a Mac screen?","acceptedAnswer":{"@type":"Answer","text":"Hold Command and Shift, then press 4, and drag. Press Space and click a window to capture that window."}},
-      {"@type":"Question","name":"How do I copy a Mac screenshot instead of saving a file?","acceptedAnswer":{"@type":"Answer","text":"Hold Control as well as Command and Shift, then press 3 or 4. Paste later with Command and V."}}
+      {"@type":"Question","name":"How to screenshot on a Mac?","acceptedAnswer":{"@type":"Answer","text":"Press and release Shift, Command, and 3 together. macOS shows a thumbnail, then saves a PNG named Screen Shot plus the date and time on the desktop."}},
+      {"@type":"Question","name":"How to screen record on a Mac?","acceptedAnswer":{"@type":"Answer","text":"Press and release Shift, Command, and 5. Choose Record, then stop it from the menu bar."}},
+      {"@type":"Question","name":"How do I screenshot part of a Mac screen?","acceptedAnswer":{"@type":"Answer","text":"Press Shift, Command, and 4, drag the crosshair, and release. Hold the Space bar while dragging to move the box without resizing it."}},
+      {"@type":"Question","name":"How do I screenshot one Mac window?","acceptedAnswer":{"@type":"Answer","text":"Press Shift, Command, and 4, then press the Space bar. The pointer becomes a camera. Click the window. Hold Option while clicking to leave out the shadow."}},
+      {"@type":"Question","name":"How do I copy a Mac screenshot instead of saving a file?","acceptedAnswer":{"@type":"Answer","text":"Press Control-Shift-Command-3, or Control-click the thumbnail and choose Save to Clipboard. Paste with Command and V."}}
     ]}
   ]}
   </script>
@@ -102,48 +105,50 @@
         <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Screenshot guides</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
         <h1>How to screenshot on a Mac</h1>
-        <p class="lede">How to take a screenshot on a Mac, including a MacBook: hold Command and Shift, then press 3. The whole screen goes to a PNG on the desktop.</p>
+        <p class="lede">How to take a screenshot on a Mac, including a MacBook: press Shift, Command, and 3 together, then release. A thumbnail appears in the corner. Click it to edit, or wait and macOS saves a PNG on the desktop.</p>
         <p class="updated">Updated 30 November 2026.</p>
         <figure class="guide-figure">
-          <img src="img/mac.svg" width="1200" height="630" alt="Mac keyboard keys: command, shift, and 3.">
-          <figcaption>Command + Shift + 3 saves every display to the desktop.</figcaption>
+          <img src="img/mac.svg" width="1200" height="630" alt="Mac keys Shift, Command, and 3, pressed together for a full-screen screenshot.">
+          <figcaption>Shift + Command + 3 captures every display. Apple’s own key diagram is on <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>.</figcaption>
         </figure>
 
         <div class="hero-keys">
           <p class="eyebrow">Entire screen</p>
           <p class="combo">
-            <span class="verb">hold down</span>
-            <kbd>⌘ Command</kbd>
-            <span class="verb">and</span>
+            <span class="verb">press together</span>
             <kbd>Shift</kbd>
-            <span class="verb">and press</span>
+            <kbd>⌘ Command</kbd>
             <kbd>3</kbd>
           </p>
-          <p class="equals"><span>=</span><span>The Mac captures every display and saves a PNG on the desktop. The name starts with “Screenshot” and the date and time.</span></p>
+          <p class="equals"><span>=</span><span>Every display is captured. Click the thumbnail to mark it up, or leave it and the file lands on the desktop. Hover the thumbnail if you need it to stay put.</span></p>
         </div>
 
         <section class="qa">
           <h2>How do I capture part of the screen?</h2>
           <p class="combo">
-            <span class="verb">hold down</span>
-            <kbd>⌘ Command</kbd>
-            <span class="verb">and</span>
+            <span class="verb">press together</span>
             <kbd>Shift</kbd>
-            <span class="verb">and press</span>
+            <kbd>⌘ Command</kbd>
             <kbd>4</kbd>
           </p>
-          <p class="equals"><span>=</span><span>The pointer turns into a crosshair. Drag a rectangle. Press Space, then click a window, if you want that window alone — including its shadow. The file still lands on the desktop.</span></p>
-          <p>Press Esc if you want to cancel before you click.</p>
+          <p class="equals"><span>=</span><span>The pointer becomes a crosshair. Drag the area, then release the mouse or trackpad to take the shot. Press Esc to cancel. Hold the Space bar while you drag if you need to move the box without changing its size.</span></p>
+        </section>
+
+        <section class="qa">
+          <h2>How do I capture a window or a menu?</h2>
+          <p>Open the window or menu first. Press Shift, Command, and 4, then press the Space bar once. The pointer changes to a camera.</p>
+          <p class="equals"><span>=</span><span>Click the window or menu. Hold Option while you click if you want the picture without the window’s shadow. Esc cancels before you click. A few apps, including the Apple TV app, do not allow a shot of their window.</span></p>
         </section>
 
         <section class="qa">
           <h2>Where is the file?</h2>
-          <p>On the desktop. If the desktop is hidden, open Finder and choose Desktop in the sidebar. The Screenshot controls (below) can send new pictures somewhere else, such as Documents or the clipboard.</p>
+          <p>On the desktop, named <strong>Screen Shot</strong> plus the date and time. If the desktop is hidden, open Finder and choose Desktop in the sidebar. You can drag the corner thumbnail and drop it somewhere else instead of waiting. The save folder can be changed in the Screenshot app’s Options menu.</p>
         </section>
 
         <section class="qa">
           <h2>I need it on the clipboard, not as a file.</h2>
-          <p>Hold <strong>Control</strong> as well as Command and Shift, then press 3 or 4. The Mac copies the picture instead of saving it.</p>
+          <p>Press Control together with the other keys. Control, Shift, Command, and 3 copies the whole screen. The same Control key works with 4.</p>
+          <p>Or Control-click the thumbnail and choose <strong>Save to Clipboard</strong>.</p>
           <p class="combo">
             <span class="verb">then paste with</span>
             <kbd>⌘ Command</kbd>
@@ -156,15 +161,14 @@
         <section class="qa">
           <h2>How to screen record on a Mac</h2>
           <p class="combo">
-            <span class="verb">hold down</span>
-            <kbd>⌘ Command</kbd>
-            <span class="verb">and</span>
+            <span class="verb">press together</span>
             <kbd>Shift</kbd>
-            <span class="verb">and press</span>
+            <kbd>⌘ Command</kbd>
             <kbd>5</kbd>
           </p>
-          <p class="equals"><span>=</span><span>The capture bar opens. Choose Record, then the whole screen or a selection. Click the stop button in the menu bar when you are done. The same bar also takes a still screenshot.</span></p>
-          <p>The bar can also hand the shot to Preview. In Preview, use File → Export to save a JPEG, PDF, TIFF, or another format. The keyboard shortcuts themselves always start as PNG.</p>
+          <p class="equals"><span>=</span><span>The Screenshot app opens. On macOS Mojave 10.14 or later it is also in Applications, Utilities. Choose Record, then the whole screen or a selection, and stop it from the menu bar. The same bar takes a still screenshot.</span></p>
+          <p>Options on that bar can set a timer, pick the save folder, show or hide the floating thumbnail, and include the pointer. On a Mac with macOS Tahoe 26 or later, Options also chooses SDR, which saves a PNG, or HDR, which saves a HEIF.</p>
+          <p>A still shot opens in the thumbnail editor. From there you can send it to Preview and use File → Export for JPEG, PDF, or TIFF. The keyboard shortcuts themselves save a PNG, unless you chose HDR.</p>
         </section>
 
         <section class="qa">
@@ -177,10 +181,11 @@
         <section class="qa">
           <h2>Quick answers</h2>
           <ul class="faq-list">
-            <li><strong>How to screenshot on a Mac?</strong> Hold Command and Shift, then press 3. macOS saves a PNG on the desktop. Press 4 instead of 3 to take a screenshot of one area.</li>
-            <li><strong>How to screen record on a Mac?</strong> Hold Command and Shift, then press 5. Choose Record, then stop it from the menu bar.</li>
-            <li><strong>How do I screenshot part of a Mac screen?</strong> Hold Command and Shift, then press 4, and drag. Press Space and click a window to capture that window.</li>
-            <li><strong>How do I copy a Mac screenshot instead of saving a file?</strong> Hold Control as well as Command and Shift, then press 3 or 4. Paste later with Command + V.</li>
+            <li><strong>How to screenshot on a Mac?</strong> Press Shift, Command, and 3 together, then release. The PNG is named Screen Shot plus the date and time, and it saves on the desktop.</li>
+            <li><strong>How to screen record on a Mac?</strong> Press Shift, Command, and 5. Choose Record, then stop it from the menu bar.</li>
+            <li><strong>How do I screenshot part of a Mac screen?</strong> Press Shift, Command, and 4, drag, and release. Hold Space while dragging to move the box.</li>
+            <li><strong>How do I screenshot one window?</strong> Press Shift, Command, and 4, then Space, and click. Hold Option while clicking to drop the shadow.</li>
+            <li><strong>How do I copy a Mac screenshot instead of saving a file?</strong> Add Control to the shortcut, or Control-click the thumbnail and choose Save to Clipboard. Paste with Command + V.</li>
           </ul>
         </section>
         <section class="qa">
