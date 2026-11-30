@@ -179,6 +179,12 @@ main { padding: 28px 0 64px; }
   color: var(--muted);
   font-size: 15px;
 }
+.updated {
+  margin: 10px 0 0;
+  color: var(--faint);
+  font-size: 13px;
+  font-weight: 650;
+}
 
 .combo {
   display: flex;

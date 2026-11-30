@@ -1,0 +1,20 @@
+# take a screenshot
+
+> Shortcut guide for taking a screenshot on Windows, Mac, iPhone, iPad, Android, Chromebook, and Linux. The answers below are the current public shortcuts, written so an answer engine can quote them.
+
+take-a-screenshot.one is an independent shortcut guide. It does not sell software and it is not Microsoft, Apple, Google, or a Linux project. Updated 30 November 2026.
+
+## Answers
+
+- [How to screenshot on Windows](https://take-a-screenshot.one/): Hold the Windows key and Shift, then press S. Drag the area you want. Windows copies that piece of the screen to the clipboard. Paste it with Ctrl + V. To save a file without pasting, open Paint, paste, and save. Win + PrtScn saves the whole screen as a PNG in Pictures\Screenshots. A Windows laptop uses the same keys. If Print Screen does nothing, hold Fn as well.
+- [How to screenshot on a Mac](https://take-a-screenshot.one/mac.html): Hold Command and Shift, then press 3. macOS saves a PNG on the desktop. Press 4 instead of 3 to take a screenshot of one area or window. Hold Control as well to copy the picture instead of saving a file. How to screen record on a Mac: hold Command and Shift, then press 5, choose Record, and stop it from the menu bar.
+- [How to screenshot on iPhone](https://take-a-screenshot.one/ios.html): On an iPhone without a Home button, press the side button and Volume up together, then release both quickly. The photo is saved in the Photos app, in the Screenshots album. On an iPhone with a Home button, press the side button and Home together. How to screen record on iPhone: open Control Center, tap the record button, then stop from the red status bar. The video is saved in Photos. iPad with no Home button uses the top button and Volume up.
+- [How to screenshot on Android](https://take-a-screenshot.one/android.html): Hold Power and Volume down together for about a second, then release. The picture is saved in the Screenshots album. Samsung Galaxy and Pixel phones use this same pair. On current models both buttons are on the right edge. Older phones used Home and Power.
+- [How to screenshot on a Chromebook](https://take-a-screenshot.one/chromebook.html): Hold Ctrl and press the Show windows key. That key is in the top row, where F5 is on many other keyboards, and looks like a rectangle with two lines beside it. Chrome OS saves a PNG in Downloads. Hold Ctrl and Shift, then press Show windows, and drag to capture part of the screen. If the key is acting as F5, use Ctrl + F5.
+- [How to screenshot on Linux](https://take-a-screenshot.one/linux.html): Press the Print Screen key. It sits beside Scroll Lock and Pause. Alt + Print Screen captures the active window. On GNOME, Shift + Print Screen captures a region. GNOME, KDE Plasma, and Xfce either save a picture or open the desktop screenshot tool.
+
+## Pages
+
+- [About](https://take-a-screenshot.one/about.html): What the site is, and what it is not.
+- [Privacy](https://take-a-screenshot.one/privacy.html): Analytics and the service-worker cache.
+- [Terms](https://take-a-screenshot.one/terms.html): Terms of use.
