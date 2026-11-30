@@ -21,7 +21,7 @@
     <image:image><image:loc>https://take-a-screenshot.one/img/ios.svg</image:loc><image:title>iPhone screenshot buttons</image:title></image:image>
   </url>
   <url>
-    <loc>https://take-a-screenshot.one/chrome-os.html</loc>
+    <loc>https://take-a-screenshot.one/chromebook.html</loc>
     <lastmod>2026-11-30</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/chrome-os.svg</image:loc><image:title>Chromebook screenshot shortcut</image:title></image:image>
   </url>

@@ -6,7 +6,7 @@
   var found = null;
   if (/Android/i.test(ua)) found = ["android", "android.html", "Android"];
   else if (/iPhone|iPad|iPod/i.test(ua)) found = ["ios", "ios.html", "iPhone or iPad"];
-  else if (/CrOS/i.test(ua)) found = ["chrome", "chrome-os.html", "Chrome OS"];
+  else if (/CrOS/i.test(ua)) found = ["chrome", "chromebook.html", "Chromebook"];
   else if (/Mac OS X|Macintosh/i.test(ua)) found = ["mac", "mac.html", "Mac"];
   else if (/Linux/i.test(ua) && !/Android/i.test(ua)) found = ["linux", "linux.html", "Linux"];
   else if (/Windows/i.test(ua)) found = ["windows", "index.html", "Windows"];

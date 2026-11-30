@@ -349,6 +349,7 @@ code {
   color: var(--faint);
   font-size: 14px;
 }
+.qa a, .lede a { color: var(--blush); font-weight: 650; }
 .faq-list { margin: 10px 0 0; padding: 0; list-style: none; }
 .faq-list li { margin: 14px 0; }
 .faq-list strong { display: block; margin-bottom: 4px; }
