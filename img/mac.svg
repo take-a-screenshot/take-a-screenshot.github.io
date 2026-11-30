@@ -1,18 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
-  <title>Mac screenshot: Command Shift 3 saves the screen to the desktop</title>
-  <rect width="1200" height="630" rx="28" fill="#160810"/>
-  <rect x="70" y="70" width="620" height="390" rx="24" fill="#10040a" stroke="#c44569" stroke-opacity=".45"/>
-  <rect x="96" y="96" width="568" height="300" rx="10" fill="#241018"/>
-  <rect x="150" y="150" width="180" height="120" rx="10" fill="#3a1824"/>
-  <rect x="360" y="190" width="220" height="140" rx="10" fill="#3a1824"/>
-  <text x="96" y="500" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">SAVED ON THE DESKTOP</text>
-  <text x="96" y="540" fill="#fff0f4" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Screenshot + the date.png</text>
-  <g transform="translate(760 160)">
-    <rect width="340" height="72" rx="14" fill="#fff"/>
-    <text x="170" y="46" text-anchor="middle" fill="#2a1018" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">⌘ Command</text>
-    <rect y="96" width="160" height="72" rx="14" fill="#fff"/>
-    <text x="80" y="142" text-anchor="middle" fill="#2a1018" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Shift</text>
-    <rect x="180" y="96" width="160" height="72" rx="14" fill="#e45480"/>
-    <text x="260" y="142" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">3</text>
-  </g>
+  <title>Mac keys: Command, Shift, and 3</title>
+  <rect width="1200" height="630" fill="#12060c"/>
+
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d5d5dc"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd5e2"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1420"/>
+      <stop offset="1" stop-color="#14080e"/>
+    </linearGradient>
+  </defs>
+<text x="60" y="78" fill="#fff0f4" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Hold Command and Shift, then press 3</text>
+<rect x="48" y="140" width="1104" height="420" rx="28" fill="#2a2a30"/>
+<rect x="90" y="257" width="250" height="130" rx="12" fill="#5c5c66"/>
+<rect x="90" y="250" width="250" height="130" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="93" y="253" width="244" height="54" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="215.0" y="313.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">⌘</text>
+<text x="215.0" y="343.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">command</text>
+<text x="370" y="328" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and</text>
+<rect x="450" y="257" width="210" height="130" rx="12" fill="#5c5c66"/>
+<rect x="450" y="250" width="210" height="130" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="453" y="253" width="204" height="54" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="555.0" y="323.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">shift</text>
+<text x="690" y="328" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and press</text>
+<rect x="880" y="257" width="150" height="130" rx="12" fill="#5c5c66"/>
+<rect x="880" y="250" width="150" height="130" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="883" y="253" width="144" height="54" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="955.0" y="323.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">3</text>
+<text x="600" y="500" text-anchor="middle" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22">macOS saves a PNG on the desktop. Press 4 instead of 3 for a region.</text>
 </svg>

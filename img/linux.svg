@@ -1,15 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
-  <title>Linux screenshot: press the Print Screen key</title>
-  <rect width="1200" height="630" rx="28" fill="#160810"/>
-  <rect x="80" y="150" width="1040" height="280" rx="24" fill="#10040a" stroke="#c44569" stroke-opacity=".4"/>
-  <g transform="translate(140 220)">
-    <rect width="200" height="140" rx="16" fill="#241018" stroke="#fff0f4" stroke-opacity=".2"/>
-    <text x="100" y="80" text-anchor="middle" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22">PrtScn</text>
-    <rect x="240" width="200" height="140" rx="16" fill="#e45480"/>
-    <text x="340" y="70" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Print</text>
-    <text x="340" y="104" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Screen</text>
-    <rect x="480" width="200" height="140" rx="16" fill="#241018" stroke="#fff0f4" stroke-opacity=".2"/>
-    <text x="580" y="80" text-anchor="middle" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22">Pause</text>
-  </g>
-  <text x="140" y="490" fill="#fff0f4" font-family="Segoe UI, sans-serif" font-size="26">Alt + PrtScn grabs the window in front.</text>
+  <title>Linux Print Screen key, next to Scroll Lock and Pause</title>
+  <rect width="1200" height="630" fill="#12060c"/>
+
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d5d5dc"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd5e2"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1420"/>
+      <stop offset="1" stop-color="#14080e"/>
+    </linearGradient>
+  </defs>
+<text x="60" y="78" fill="#fff0f4" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Print Screen sits beside Scroll Lock and Pause</text>
+<rect x="48" y="120" width="1104" height="470" rx="28" fill="#2a2a30"/>
+<rect x="145" y="182" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="145" y="175" width="280" height="110" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="148" y="178" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="285.0" y="238.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">PrtSc</text>
+<rect x="445" y="182" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="445" y="175" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="448" y="178" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="585.0" y="238.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">ScrLk</text>
+<rect x="745" y="182" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="745" y="175" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="748" y="178" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="885.0" y="238.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Pause</text>
+<rect x="145" y="307" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="145" y="300" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="148" y="303" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="285.0" y="363.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Insert</text>
+<rect x="445" y="307" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="445" y="300" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="448" y="303" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="585.0" y="363.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Home</text>
+<rect x="745" y="307" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="745" y="300" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="748" y="303" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="885.0" y="363.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">PgUp</text>
+<rect x="145" y="432" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="145" y="425" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="148" y="428" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="285.0" y="488.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Delete</text>
+<rect x="445" y="432" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="445" y="425" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="448" y="428" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="585.0" y="488.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">End</text>
+<rect x="745" y="432" width="280" height="110" rx="12" fill="#5c5c66"/>
+<rect x="745" y="425" width="280" height="110" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="748" y="428" width="274" height="46" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="885.0" y="488.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">PgDn</text>
 </svg>

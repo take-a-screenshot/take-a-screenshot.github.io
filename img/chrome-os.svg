@@ -1,13 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
-  <title>Chromebook screenshot: Ctrl and the Show windows key</title>
-  <rect width="1200" height="630" rx="28" fill="#160810"/>
-  <rect x="60" y="70" width="700" height="400" rx="22" fill="#10040a" stroke="#c44569" stroke-opacity=".45"/>
-  <rect x="84" y="94" width="652" height="300" rx="10" fill="#241018"/>
-  <text x="84" y="520" fill="#f2c4d0" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">SAVED IN DOWNLOADS</text>
-  <g transform="translate(800 180)">
-    <rect width="140" height="72" rx="14" fill="#fff"/>
-    <text x="70" y="46" text-anchor="middle" fill="#2a1018" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">Ctrl</text>
-    <rect y="100" width="300" height="72" rx="14" fill="#e45480"/>
-    <text x="150" y="146" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">Show windows</text>
-  </g>
+  <title>Chromebook keys: Ctrl and Show windows</title>
+  <rect width="1200" height="630" fill="#12060c"/>
+
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d5d5dc"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd5e2"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1420"/>
+      <stop offset="1" stop-color="#14080e"/>
+    </linearGradient>
+  </defs>
+<text x="60" y="78" fill="#fff0f4" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Hold Ctrl and press the Show windows key</text>
+<rect x="48" y="120" width="1104" height="450" rx="28" fill="#2a2a30"/>
+<rect x="140" y="197" width="200" height="140" rx="12" fill="#5c5c66"/>
+<rect x="140" y="190" width="200" height="140" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="143" y="193" width="194" height="58" rx="9" fill="#ffffff" opacity="0.28"/>
+<text x="240.0" y="268.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">ctrl</text>
+<text x="380" y="272" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and press</text>
+<rect x="620" y="197" width="280" height="140" rx="12" fill="#5c5c66"/>
+<rect x="620" y="190" width="280" height="140" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="623" y="193" width="274" height="58" rx="9" fill="#ffffff" opacity="0.28"/>
+<g transform="translate(760,248) scale(1.35)" fill="none" stroke="#1a1a1a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="-34" y="-26" width="40" height="52" rx="4"/><path d="M16 -20 v40 M28 -20 v40"/></g>
+<text x="760" y="360" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="0">Show windows</text>
+<text x="140" y="430" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Top row, where F5 would be:</text>
+<rect x="140" y="462" width="86" height="72" rx="12" fill="#5c5c66"/>
+<rect x="140" y="455" width="86" height="72" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="143" y="458" width="80" height="30" rx="9" fill="#ffffff" opacity="0.28"/>
+<path d="M189 481 L175 491 L189 501" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="240" y="462" width="86" height="72" rx="12" fill="#5c5c66"/>
+<rect x="240" y="455" width="86" height="72" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="243" y="458" width="80" height="30" rx="9" fill="#ffffff" opacity="0.28"/>
+<path d="M277 481 L291 491 L277 501" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="340" y="462" width="86" height="72" rx="12" fill="#5c5c66"/>
+<rect x="340" y="455" width="86" height="72" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="343" y="458" width="80" height="30" rx="9" fill="#ffffff" opacity="0.28"/>
+<path d="M373 491 a10 10 0 1 1 3 8" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/><path d="M371 495 l4 6 l6 -4" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="440" y="462" width="86" height="72" rx="12" fill="#5c5c66"/>
+<rect x="440" y="455" width="86" height="72" rx="12" fill="url(#face)" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.85"/>
+<rect x="443" y="458" width="80" height="30" rx="9" fill="#ffffff" opacity="0.28"/>
+<rect x="471" y="481" width="24" height="20" rx="2" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<rect x="540" y="462" width="86" height="72" rx="12" fill="#5c5c66"/>
+<rect x="540" y="455" width="86" height="72" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<rect x="543" y="458" width="80" height="30" rx="9" fill="#ffffff" opacity="0.28"/>
+<g transform="translate(583,491) scale(0.55)" fill="none" stroke="#1a1a1a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="-34" y="-26" width="40" height="52" rx="4"/><path d="M16 -20 v40 M28 -20 v40"/></g>
 </svg>
