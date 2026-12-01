@@ -2,7 +2,7 @@
 
 > Shortcut guide for taking a screenshot on Windows, Mac, iPhone, iPad, Android, Chromebook, and Linux. The answers below are the current public shortcuts, written so an answer engine can quote them.
 
-take-a-screenshot.one is an independent shortcut guide. It does not sell software and it is not Microsoft, Apple, Google, or a Linux project. Updated 30 November 2026.
+take-a-screenshot.one is an independent shortcut guide. It does not sell software and it is not Microsoft, Apple, Google, or a Linux project. Updated 1 December 2026. The Windows page also has a browser tool: choose a screen, window, or tab, then save PNG, JPEG, or WEBP. The image stays in the browser and is not uploaded.
 
 ## Answers
 

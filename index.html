@@ -46,7 +46,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,560;1,9..144,640&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","inLanguage":"en","dateModified":"2026-11-30","author":{"@type":"Organization","name":"take a screenshot","url":"https://take-a-screenshot.one/"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".lede",".updated"]},"image":"https://take-a-screenshot.one/img/windows.svg","name":"How to screenshot on Windows","description":"Capture a region, a window, or the full screen on Windows and paste or save the picture.","step":[
+  {"@context":"https://schema.org","@type":"HowTo","inLanguage":"en","dateModified":"2026-12-01","author":{"@type":"Organization","name":"take a screenshot","url":"https://take-a-screenshot.one/"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".lede",".updated"]},"image":"https://take-a-screenshot.one/img/windows.svg","name":"How to screenshot on Windows","description":"Capture a region, a window, or the full screen on Windows and paste or save the picture.","step":[
     {"@type":"HowToStep","name":"Capture a region","text":"Hold the Windows key and Shift, then press S. Drag a rectangle. Windows copies it to the clipboard."},
     {"@type":"HowToStep","name":"Paste","text":"Hold Ctrl and press V in the document, mail, or chat you are editing."},
     {"@type":"HowToStep","name":"Save a file","text":"Open Paint, paste, and save as PNG or JPEG. Or press Windows and PrtScn to save the full screen under Pictures, Screenshots."}
@@ -85,6 +85,7 @@
     </div>
     <div class="container">
       <nav class="os-nav" aria-label="Operating system">
+        <a href="#capture">Capture</a>
         <a href="android.html">Android</a>
         <a href="ios.html">iOS / iPadOS</a>
         <a href="index.html" aria-current="page">Windows</a>
@@ -103,7 +104,49 @@
         <p class="eyebrow">Windows</p>
         <h1>How to screenshot on Windows</h1>
         <p class="lede">How to take a screenshot on Windows: hold the Windows key and Shift, then press S. Drag the area you want. Windows copies it to the clipboard, ready to paste.</p>
-        <p class="updated">Updated 30 November 2026.</p>
+        <p class="updated">Updated 1 December 2026.</p>
+
+        <section class="qa" id="capture">
+          <h2>Take a screenshot in your browser</h2>
+          <p>Choose a screen, a window, or a tab. Add a background and a countdown if you want, then save a PNG, JPEG, or WEBP. The picture stays in this browser. It is not uploaded.</p>
+          <div class="capture-stage" id="capture-stage">
+            <video id="capture-video" autoplay muted playsinline></video>
+            <p class="capture-empty" id="capture-empty">The live view appears here after you choose a capture target.</p>
+            <div class="capture-count" id="capture-count" hidden></div>
+          </div>
+          <div class="capture-controls">
+            <button type="button" id="capture-choose">Choose capture target</button>
+            <label>Background
+              <select id="capture-bg">
+                <option value="none">None</option>
+                <option value="rose">Rose</option>
+                <option value="dusk">Dusk</option>
+                <option value="ink">Ink</option>
+                <option value="sea">Sea</option>
+              </select>
+            </label>
+            <label>Countdown
+              <input id="capture-delay" type="number" min="0" max="10" value="0" inputmode="numeric">
+            </label>
+            <label>Image format
+              <select id="capture-format">
+                <option value="png">PNG</option>
+                <option value="jpeg">JPEG</option>
+                <option value="webp">WEBP</option>
+              </select>
+            </label>
+            <button type="button" id="capture-go" disabled>Take screenshot</button>
+          </div>
+          <p class="capture-status" id="capture-status" role="status"></p>
+          <div class="capture-result" id="capture-result" hidden>
+            <img id="capture-preview" alt="The screenshot you just took.">
+            <div class="capture-actions">
+              <a id="capture-download" download="screenshot.png">Download</a>
+              <button type="button" id="capture-copy">Copy</button>
+            </div>
+          </div>
+        </section>
+
         <figure class="guide-figure">
           <img src="img/windows.svg" width="1200" height="630" alt="Keyboard keys: the Windows logo, Shift, and S.">
           <figcaption>Win + Shift + S selects a region and copies it to the clipboard.</figcaption>
@@ -211,6 +254,7 @@
       <p>© 2026 take-a-screenshot.one. A shortcut guide.</p>
     </div>
   </footer>
+  <script src="js/capture.js"></script>
   <script src="js/pwa.js"></script>
   <script src="js/hint.js"></script>
 </body>
