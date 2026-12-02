@@ -4,6 +4,8 @@
     <loc>https://take-a-screenshot.one/</loc>
     <lastmod>2026-12-02</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/windows.svg</image:loc><image:title>Windows screenshot shortcut</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/eQfMzMl7Zig/hqdefault.jpg</video:thumbnail_loc>
       <video:title>How to Screenshot on Windows 11</video:title>
@@ -19,6 +21,7 @@
     <loc>https://take-a-screenshot.one/mac.html</loc>
     <lastmod>2026-12-02</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/mac.svg</image:loc><image:title>Mac screenshot shortcut</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/android.html</loc>
@@ -55,10 +58,13 @@
   <url><loc>https://take-a-screenshot.one/llms.txt</loc><lastmod>2026-12-02</lastmod></url>
   <url>
     <loc>https://take-a-screenshot.one/vi/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/vi/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -91,10 +97,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/zh/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/zh/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -127,10 +136,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ja/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ja/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -163,10 +175,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ko/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ko/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -199,10 +214,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/es/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/es/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -235,10 +253,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/pt/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/pt/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -271,10 +292,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/fr/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/fr/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -307,10 +331,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/de/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/de/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -343,10 +370,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/id/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/id/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -379,10 +409,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/th/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/th/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -415,10 +448,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ar/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ar/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -451,10 +487,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/hi/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/hi/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -487,10 +526,13 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ru/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ru/mac.html</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
