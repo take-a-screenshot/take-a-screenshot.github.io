@@ -1,4 +1,4 @@
-const CACHE = "screenshot-v14";
+const CACHE = "screenshot-v15";
 const PRECACHE = [
   "/",
   "/index.html",
@@ -49,7 +49,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname === "/ads.txt") return;
+  if (url.pathname === "/ads.txt" || url.pathname === "/sitemap.xml" || url.pathname === "/robots.txt") return;
 
   const isPage = request.mode === "navigate" || url.pathname.endsWith(".html") || url.pathname === "/";
   if (isPage) {
