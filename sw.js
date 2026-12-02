@@ -1,4 +1,4 @@
-const CACHE = "screenshot-v13";
+const CACHE = "screenshot-v14";
 const PRECACHE = [
   "/",
   "/index.html",
