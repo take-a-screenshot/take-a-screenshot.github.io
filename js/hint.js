@@ -11,10 +11,13 @@
   else if (/Linux/i.test(ua) && !/Android/i.test(ua)) found = ["linux", "linux.html", "Linux"];
   else if (/Windows/i.test(ua)) found = ["windows", "index.html", "Windows"];
   if (!found || found[0] === page) return;
+  var name = slot.getAttribute("data-" + found[0]) || found[2];
+  var looks = slot.getAttribute("data-looks") || "Your browser looks like {name}. ";
+  var open = slot.getAttribute("data-open") || "Open the {name} guide";
   slot.hidden = false;
   var link = document.createElement("a");
   link.href = found[1];
-  link.textContent = "Open the " + found[2] + " guide";
-  slot.textContent = "Your browser looks like " + found[2] + ". ";
+  link.textContent = open.replace("{name}", name);
+  slot.textContent = looks.replace("{name}", name);
   slot.appendChild(link);
 })();

@@ -2,7 +2,7 @@
 
 > Shortcut guide for taking a screenshot on Windows, Mac, iPhone, iPad, Android, Chromebook, and Linux. The answers below are the current public shortcuts, written so an answer engine can quote them.
 
-take-a-screenshot.one is an independent shortcut guide. It does not sell software and it is not Microsoft, Apple, Google, or a Linux project. Updated 1 December 2026. The Windows page has an online capture tool in the browser: choose a screen, window, or tab, then save PNG, JPEG, or WEBP. The image is not uploaded. A screenshot on the Windows computer itself uses the Win + Shift + S shortcut on that same page.
+take-a-screenshot.one is an independent shortcut guide. It does not sell software and it is not Microsoft, Apple, Google, or a Linux project. Updated 2 December 2026. The Windows page has an online capture tool in the browser: choose a screen, window, or tab, then save PNG, JPEG, or WEBP. The image is not uploaded. A screenshot on the Windows computer itself uses the Win + Shift + S shortcut on that same page. The same guides are also in Vietnamese, Chinese, Japanese, Korean, Spanish, Portuguese, French, German, Indonesian, Thai, Arabic, Hindi, and Russian: https://take-a-screenshot.one/vi/ https://take-a-screenshot.one/zh/ https://take-a-screenshot.one/ja/ https://take-a-screenshot.one/ko/ https://take-a-screenshot.one/es/ https://take-a-screenshot.one/pt/ https://take-a-screenshot.one/fr/ https://take-a-screenshot.one/de/ https://take-a-screenshot.one/id/ https://take-a-screenshot.one/th/ https://take-a-screenshot.one/ar/ https://take-a-screenshot.one/hi/ https://take-a-screenshot.one/ru/
 
 ## Answers
 

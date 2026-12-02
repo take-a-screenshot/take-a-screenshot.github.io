@@ -27,6 +27,11 @@
     status.textContent = text;
   }
 
+  function say(name, fallback) {
+    var custom = status && status.getAttribute("data-" + name);
+    setStatus(custom || fallback);
+  }
+
   function stopStream() {
     if (!stream) return;
     stream.getTracks().forEach(function (track) {
@@ -60,7 +65,7 @@
 
   choose.addEventListener("click", function () {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) {
-      setStatus("This browser cannot capture the screen. Use Chrome, Edge, or Firefox on a computer.");
+      say("unsupported", "This browser cannot capture the screen. Use Chrome, Edge, or Firefox on a computer.");
       return;
     }
     var options = {
@@ -85,28 +90,28 @@
       video.srcObject = stream;
       stage.classList.add("is-live");
       go.disabled = false;
-      setStatus("The live view is ready. Set the options, then take the screenshot.");
+      say("ready", "The live view is ready. Set the options, then take the screenshot.");
       var track = stream.getVideoTracks()[0];
       if (track) {
         track.addEventListener("ended", function () {
           stopStream();
           stage.classList.remove("is-live");
           go.disabled = true;
-          setStatus("The capture stopped. Choose a target again.");
+          say("stopped", "The capture stopped. Choose a target again.");
         });
       }
     }).catch(function (err) {
       if (err && err.name === "NotAllowedError") {
-        setStatus("The browser blocked the capture. Choose a screen, window, or tab to continue.");
+        say("blocked", "The browser blocked the capture. Choose a screen, window, or tab to continue.");
       } else {
-        setStatus("The capture did not start. Try again in Chrome, Edge, or Firefox.");
+        say("failed", "The capture did not start. Try again in Chrome, Edge, or Firefox.");
       }
     });
   });
 
   go.addEventListener("click", function () {
     if (!stream || !video.videoWidth) {
-      setStatus("Choose a capture target first.");
+      say("need", "Choose a capture target first.");
       return;
     }
     go.disabled = true;
@@ -173,10 +178,10 @@
       download.href = lastUrl;
       download.download = "screenshot." + ext;
       result.hidden = false;
-      setStatus("Screenshot ready. It stays in this browser and is not uploaded.");
+      say("saved", "Screenshot ready. It stays in this browser and is not uploaded.");
     }).catch(function () {
       countEl.hidden = true;
-      setStatus("The screenshot could not be saved. Try again.");
+      say("again", "The screenshot could not be saved. Try again.");
     }).then(function () {
       go.disabled = !stream;
       choose.disabled = false;
@@ -185,15 +190,15 @@
 
   copyBtn.addEventListener("click", function () {
     if (!lastBlob || !navigator.clipboard || !window.ClipboardItem) {
-      setStatus("This browser cannot copy the picture. Download the file instead.");
+      say("nocopy", "This browser cannot copy the picture. Download the file instead.");
       return;
     }
     var item = {};
     item[lastBlob.type] = lastBlob;
     navigator.clipboard.write([new ClipboardItem(item)]).then(function () {
-      setStatus("Copied. Paste it with Ctrl + V.");
+      say("copied", "Copied. Paste it with Ctrl + V.");
     }).catch(function () {
-      setStatus("The browser blocked the copy. Download the file instead.");
+      say("copyblocked", "The browser blocked the copy. Download the file instead.");
     });
   });
 

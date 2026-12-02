@@ -149,7 +149,7 @@ main { padding: 28px 0 64px; }
   box-shadow: var(--shadow);
   padding: 28px 28px 12px;
 }
-#windows-pc { scroll-margin-top: 160px; }
+#windows-pc { scroll-margin-top: 240px; }
 .eyebrow {
   color: var(--blush);
   font-size: 12px;
@@ -503,3 +503,41 @@ code {
   border-radius: 12px;
 }
 .capture-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+
+.lang-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  padding: 0 0 14px;
+}
+.lang-nav a {
+  text-decoration: none;
+  color: var(--blush);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+.lang-nav a[aria-current="page"] {
+  color: #fff;
+  border-color: var(--line);
+  background: #12060c;
+}
+html[lang="ja"] body { font-family: "Noto Sans JP", var(--font); }
+html[lang="zh"] body { font-family: "Noto Sans SC", var(--font); }
+html[lang="ko"] body { font-family: "Noto Sans KR", var(--font); }
+html[lang="th"] body { font-family: "Noto Sans Thai", var(--font); }
+html[lang="ar"] body { font-family: "Noto Sans Arabic", var(--font); }
+html[lang="hi"] body { font-family: "Noto Sans Devanagari", var(--font); }
+html[lang="ru"] body { font-family: "Noto Sans", var(--font); }
+html:not([lang="en"]) .eyebrow { letter-spacing: 0.04em; }
+[dir="rtl"] .sheet { text-align: right; }
+[dir="rtl"] .lang-nav,
+[dir="rtl"] .os-nav,
+[dir="rtl"] .footer-links,
+[dir="rtl"] .more-grid,
+[dir="rtl"] .crumbs { direction: rtl; }
+[dir="rtl"] .combo,
+[dir="rtl"] .keys-table,
+[dir="rtl"] .terminal { direction: ltr; text-align: left; }
