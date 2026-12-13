@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Full-Page Screenshot Practice</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <style>
+    .capture-practice { display: grid; gap: 24px; padding-block: 24px; }
+    .capture-practice .sheet { margin: 0; }
+    .practice-middle { min-height: max(600px, 110vh); align-content: center; }
+    .practice-footer { color: #0c3022; background: #d5f4dd; }
+    .practice-footer a { color: #124e36; }
+    .practice-marker { display: inline-block; margin-block: 8px; font-weight: 800; font-size: clamp(1.2rem, 4vw, 2.35rem); }
+  </style>
+</head>
+<body>
+  <main class="container capture-practice">
+    <section class="sheet" aria-labelledby="practice-title">
+      <h1 id="practice-title">Full-page screenshot practice</h1>
+      <p>Stay at the top and capture this page in Chrome. In the PNG, look for the first marker here and the green marker at the bottom.</p>
+      <p class="practice-marker">TOP MARKER · START</p>
+      <p><a href="full-page-screenshot-chrome.html#practice">Back to the Chrome instructions</a></p>
+    </section>
+    <section class="sheet practice-middle" aria-labelledby="practice-middle">
+      <h2 id="practice-middle">Middle marker</h2>
+      <p>Use this marker to check whether your image extends beyond the opening screen.</p>
+    </section>
+    <section class="sheet practice-footer" aria-labelledby="practice-bottom">
+      <h2 class="practice-marker" id="practice-bottom">BOTTOM MARKER · END</h2>
+      <p>If this green marker is present in a capture taken from the top, the image includes the end of the page.</p>
+      <p><a href="full-page-screenshot-chrome.html#practice">Return to the instructions</a></p>
+    </section>
+  </main>
+</body>
+</html>

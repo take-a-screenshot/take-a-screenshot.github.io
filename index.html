@@ -83,7 +83,7 @@
 <body data-page="windows">
   <header class="site-header">
     <div class="container bar">
-      <a class="brand" href="index.html">
+      <a class="brand" href="./">
         <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
           <rect width="48" height="48" rx="12" fill="#c44569"/>
           <rect x="9" y="11" width="26" height="18" rx="3" fill="none" stroke="#fff0f4" stroke-width="2.4"/>
@@ -120,7 +120,7 @@
         <a href="#capture">Capture</a>
         <a href="android.html">Android</a>
         <a href="ios.html">iOS / iPadOS</a>
-        <a href="index.html" aria-current="page">Windows</a>
+        <a href="./" aria-current="page">Windows</a>
         <a href="mac.html">Mac</a>
         <a href="chromebook.html">Chromebook</a>
         <a href="linux.html">Linux</a>
@@ -132,12 +132,25 @@
     <div class="container">
       <p class="hint" id="device-hint" hidden></p>
       <article class="sheet">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Screenshot guides</a><span aria-hidden="true">/</span><span>Windows</span></nav>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Screenshot guides</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
         <h1>How to screenshot on Windows</h1>
         <p class="lede">How to take a screenshot on Windows: hold the Windows key and Shift, then press S. Drag the area you want. Windows copies it to the clipboard, ready to paste.</p>
-        <p><a href="#windows-pc">Windows shortcuts</a> · <a href="#where-windows-saves-screenshots">Where screenshots are saved</a></p>
+        <p><a href="#windows-quick-reference">Windows shortcuts</a> · <a href="#where-windows-saves-screenshots">Where screenshots are saved</a></p>
         <p class="updated">Updated 13 December 2026.</p>
+
+        <section class="qa" id="windows-quick-reference">
+          <h2>Windows screenshot shortcuts and where they go</h2>
+          <table class="keys-table">
+            <thead><tr><th scope="col">What to capture</th><th scope="col">Shortcut</th><th scope="col">Where the image goes</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">A region, window, or full screen</th><td><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></td><td>Clipboard. Snipping Tool also saves a file when automatic saving is enabled.</td></tr>
+              <tr><th scope="row">The full screen as a file</th><td><kbd>Win</kbd> + <kbd>PrtScn</kbd></td><td>Pictures → Screenshots.</td></tr>
+              <tr><th scope="row">The active window</th><td><kbd>Alt</kbd> + <kbd>PrtScn</kbd></td><td>Clipboard. Paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>.</td></tr>
+            </tbody>
+          </table>
+          <p><a href="screenshot-shortcuts.html">Print the Windows, Mac, and Chromebook shortcut sheet</a>.</p>
+        </section>
 
         <section class="qa" id="capture">
           <p class="eyebrow">Online</p>
@@ -241,17 +254,10 @@
         </section>
 
         <section class="qa">
-          <h2>What about one window, or the entire display?</h2>
+          <h2>What does the Print Screen key do?</h2>
           <table class="keys-table">
-            <thead>
-              <tr><th>Keys</th><th>What you get</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Win + Shift + S</td><td>A region, a freeform shape, one window, or the full screen, copied to the clipboard.</td></tr>
-              <tr><td>Alt + PrtScn</td><td>Only the window in front, copied to the clipboard.</td></tr>
-              <tr><td>PrtScn</td><td>The full screen, copied to the clipboard. On many Windows 11 PCs this key opens Snipping Tool instead. That choice lives under Settings, Accessibility, Keyboard.</td></tr>
-              <tr><td>Win + PrtScn</td><td>The full screen, saved as a file in Pictures\Screenshots.</td></tr>
-            </tbody>
+            <thead><tr><th scope="col">Key</th><th scope="col">Result</th></tr></thead>
+            <tbody><tr><td>PrtScn</td><td>Copies the whole screen or opens Snipping Tool, depending on your Windows keyboard settings. Check <strong>Settings → Accessibility → Keyboard</strong>.</td></tr></tbody>
           </table>
         </section>
 
@@ -261,12 +267,17 @@
           <p>Xbox Game Bar can record a window too: hold Win and Alt, then press R. That is a recording, not a still picture.</p>
         </section>
         <section class="qa">
-          <h2>How to screenshot on a laptop</h2>
+          <h2>How to screenshot on a laptop without Print Screen</h2>
         <figure class="guide-figure">
           <img src="img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="How to screenshot on Windows, on a laptop.">
           <figcaption>A Windows laptop uses the same Win + Shift + S shortcut.</figcaption>
         </figure>
           <p>A Windows laptop uses the same keys. Hold the Windows key and Shift, then press S. If Print Screen does nothing, it may be sharing a function key, so hold Fn as well. A MacBook is a different shortcut. Use the guide for <a href="mac.html">how to screenshot on a Mac</a>.</p>
+        </section>
+        <section class="qa" id="without-print-screen">
+          <h2>Open Snipping Tool from Start</h2>
+          <p>On a keyboard without a Print Screen key, press <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>. If you prefer the mouse, open <strong>Start</strong>, search for <strong>Snipping Tool</strong>, and select <strong>New</strong>. Choose a capture mode and save the image from the preview if you need a file.</p>
+          <p>If capture does not start or the file never appears, use the <a href="win-shift-s-not-working.html">Win + Shift + S troubleshooting guide</a>.</p>
         </section>
         <section class="qa">
           <h2>Quick answers</h2>

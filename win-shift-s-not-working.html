@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Win + Shift + S Not Working? Check Snipping Tool on Windows 11</title>
+  <meta name="description" content="Diagnose why Win + Shift + S is not working on Windows 11. Check whether the shortcut, clipboard, or Snipping Tool’s save settings are the problem.">
+  <link rel="canonical" href="https://take-a-screenshot.one/win-shift-s-not-working.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <main class="container">
+    <article class="sheet">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Windows screenshots</a><span aria-hidden="true">/</span><span>Snipping Tool troubleshooting</span></nav>
+      <h1>Win + Shift + S not working on Windows 11?</h1>
+      <p class="lede">Open <strong>Snipping Tool</strong> from Start and click <strong>New</strong>. If it captures an image, the app works and you can focus on the shortcut or where the image went. If it cannot capture from Start either, try repairing the app.</p>
+      <figure class="guide-figure">
+        <img src="img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Windows keyboard shortcut Win, Shift, and S for opening Snipping Tool.">
+        <figcaption>Use Start → Snipping Tool → New to test the app without the keyboard shortcut.</figcaption>
+      </figure>
+      <section class="qa">
+        <h2>What happens when you try to take a screenshot?</h2>
+        <table class="keys-table">
+          <thead><tr><th scope="col">What you see</th><th scope="col">What to check first</th></tr></thead>
+          <tbody>
+            <tr><td>The screen dims</td><td>Pick a capture mode and make a selection. Then open Paint and paste with <kbd>Ctrl</kbd> + <kbd>V</kbd> to check the clipboard.</td></tr>
+            <tr><td>Nothing happens</td><td>Open Snipping Tool from Start and select <strong>New</strong>. If this works, use it as a fallback and see whether the Windows key still opens Start on that keyboard.</td></tr>
+            <tr><td>You can paste the image, but there is no file</td><td>Check the save folder and automatic saving in Snipping Tool settings.</td></tr>
+            <tr><td>The app fails even from Start</td><td>Try <strong>Repair</strong> in the app’s advanced settings if Windows offers it.</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="qa" id="clipboard-test">
+        <h2>Check whether the latest screenshot reached the clipboard</h2>
+        <ol class="steps">
+          <li><span>Open a blank Notepad window and type a short label such as <strong>Screenshot test 01</strong>.</span></li>
+          <li><span>Press <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> and select the area with the label. If the overlay does not open, try <strong>Start → Snipping Tool → New</strong> with the same label.</span></li>
+          <li><span>Open a blank Paint canvas and press <kbd>Ctrl</kbd> + <kbd>V</kbd>. If the label appears in the pasted image, the latest capture reached the clipboard. If a different image appears, the clipboard may still contain an earlier capture.</span></li>
+        </ol>
+        <p>If the new image appears in Paint and you need a file right away, choose <strong>File → Save as</strong> and pick a folder you can find again.</p>
+      </section>
+      <section class="qa" id="snipping-tool-not-saving">
+        <h2>Snipping Tool captures the image but does not save it</h2>
+        <ol class="steps">
+          <li><span>Open Snipping Tool from Start. Open its three-dot menu and choose <strong>Settings</strong>.</span></li>
+          <li><span>Check whether automatic saving is enabled and which folder is selected. Open that folder in File Explorer and sort by date modified to find the newest image.</span></li>
+          <li><span>For a file now, capture from the app and choose <strong>Save as</strong> in the editor. If the image is already on the clipboard, paste it into Paint and save a copy.</span></li>
+        </ol>
+        <p>A capture on the clipboard can be pasted immediately, even when Snipping Tool has not written a separate file. See the <a href="./#where-windows-saves-screenshots">Windows screenshot locations</a> for other shortcut results.</p>
+      </section>
+      <section class="qa">
+        <h2>Snipping Tool does not open or capture</h2>
+        <p>In Windows 11, open <strong>Settings → Apps → Installed apps</strong>. Find <strong>Snipping Tool</strong>, open the menu beside it, and choose <strong>Advanced options → Repair</strong> if available. Then reopen the app from Start and test <strong>New</strong> before testing the shortcut again.</p>
+        <p>On a keyboard with a Print Screen key, <kbd>Win</kbd> + <kbd>PrtScn</kbd> is another way to save a full-screen image. See <a href="./#without-print-screen">ways to capture without Print Screen</a> for keyboards without it.</p>
+      </section>
+      <section class="qa">
+        <h2>Microsoft documentation</h2>
+        <p><a href="https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots">Snipping Tool capture and saving</a> · <a href="https://support.microsoft.com/en-us/windows/apps/repair-apps-and-programs-in-windows">Repair apps in Windows</a></p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

@@ -19,23 +19,23 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/mac.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/mac.svg</image:loc><image:title>Mac screenshot shortcut</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/android.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/android.svg</image:loc><image:title>Android screenshot buttons</image:title></image:image>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ios.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/ios.svg</image:loc><image:title>iPhone screenshot buttons</image:title></image:image>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/chromebook.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/chrome-os.svg</image:loc><image:title>Chromebook screenshot shortcut</image:title></image:image>
   </url>
   <url>
@@ -55,7 +55,7 @@
     <loc>https://take-a-screenshot.one/terms.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
-  <url><loc>https://take-a-screenshot.one/llms.txt</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://take-a-screenshot.one/llms.txt</loc><lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://take-a-screenshot.one/vi/</loc>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/vi/android.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/vi/ios.html</loc>
@@ -299,7 +299,7 @@
   <url>
     <loc>https://take-a-screenshot.one/fr/mac.html</loc>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-a-mac.jpg</image:loc><image:title>How to screenshot on a Mac</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/fr/android.html</loc>
@@ -565,6 +565,22 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/full-page-screenshot-chrome.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/screenshot-shortcuts.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/win-shift-s-not-working.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/scrolling-screenshot-android.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/full-page-screenshot-iphone.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>

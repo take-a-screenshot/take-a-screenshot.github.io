@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Printable Screenshot Shortcuts for Windows, Mac, and Chromebook</title>
+  <meta name="description" content="A printable screenshot cheat sheet. Compare shortcuts on Windows, Mac and Chromebook, find saved images, and paste from the clipboard.">
+  <link rel="canonical" href="https://take-a-screenshot.one/screenshot-shortcuts.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <style>
+    .shortcut-sheet .sheet { max-width: 100%; }
+    .shortcut-sheet .keys-table { table-layout: fixed; }
+    .shortcut-sheet .keys-table th { white-space: normal; }
+    .shortcut-sheet .keys-table th:first-child { width: 17%; }
+    .shortcut-sheet .keys-table td { overflow-wrap: anywhere; }
+    .shortcut-sheet .keys-table tbody th { text-align: left; }
+    .shortcut-sheet .keys-table kbd { display: inline-block; }
+    .shortcut-sheet .print-action { margin-block: 16px; }
+    @media screen and (max-width: 600px) {
+      .shortcut-sheet .keys-table { table-layout: auto; }
+      .shortcut-sheet .keys-table th, .shortcut-sheet .keys-table td { padding: 7px; }
+      .shortcut-sheet .keys-table th:first-child { width: auto; }
+    }
+    @media print {
+      @page { size: landscape; margin: 14mm; }
+      html, body { background: white; color: black; }
+      .shortcut-sheet, .shortcut-sheet .sheet { width: auto; max-width: none; margin: 0; padding: 0; color: black; background: white; border: 0; box-shadow: none; }
+      .shortcut-sheet h1 { font-size: 25pt; }
+      .shortcut-sheet p, .shortcut-sheet .keys-table { font-size: 10pt; }
+      .shortcut-sheet .keys-table th, .shortcut-sheet .keys-table td { padding: 6pt; color: black; background: white; border: 1px solid #777; }
+      .shortcut-sheet .keys-table tr { break-inside: avoid; }
+      .shortcut-sheet a, .shortcut-sheet kbd { color: black; background: white; }
+      .shortcut-sheet .crumbs, .shortcut-sheet .print-action { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container shortcut-sheet">
+    <article class="sheet">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Screenshot guides</a><span aria-hidden="true">/</span><span>Shortcut sheet</span></nav>
+      <h1>Printable screenshot shortcuts</h1>
+      <p class="lede">Find the shortcut for Windows, Mac, or Chromebook, then see where the image goes.</p>
+      <button class="print-action" type="button" id="print-shortcuts">Print or save as PDF</button>
+      <table class="keys-table">
+        <thead><tr><th scope="col">Device</th><th scope="col">Whole screen</th><th scope="col">Part of the screen</th><th scope="col">Find or paste the image</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="./">Windows</a></th><td><kbd>Win</kbd> + <kbd>PrtScn</kbd> saves a file.</td><td><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>, then drag.</td><td>Look in <strong>Pictures → Screenshots</strong> for saved captures, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste a snip.</td></tr>
+          <tr><th scope="row"><a href="mac.html">Mac</a></th><td><kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>3</kbd>.</td><td><kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>4</kbd>, then drag.</td><td>Check <strong>Desktop</strong> by default. Add <kbd>Control</kbd> to the capture shortcut to copy, then paste with <kbd>Command</kbd> + <kbd>V</kbd>.</td></tr>
+          <tr><th scope="row"><a href="chromebook.html">Chromebook</a></th><td><kbd>Ctrl</kbd> + <kbd>Show windows</kbd>.</td><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Show windows</kbd>, then choose partial capture.</td><td>Check <strong>Files → Downloads</strong> by default, or paste from the clipboard with <kbd>Ctrl</kbd> + <kbd>V</kbd>.</td></tr>
+        </tbody>
+      </table>
+      <p>To capture a web page including the section below the screen, use the <a href="full-page-screenshot-chrome.html">full-page Chrome instructions</a>.</p>
+      <p>Sources · <a href="https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots">Microsoft</a> · <a href="https://support.apple.com/en-us/102646">Apple</a> · <a href="https://support.google.com/chromebook/answer/10474268?hl=en">Google</a></p>
+    </article>
+  </main>
+  <script>
+    document.getElementById("print-shortcuts").addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>

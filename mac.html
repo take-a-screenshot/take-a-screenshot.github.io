@@ -87,7 +87,7 @@
 <body data-page="mac">
   <header class="site-header">
     <div class="container bar">
-      <a class="brand" href="index.html">
+      <a class="brand" href="./">
         <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
           <rect width="48" height="48" rx="12" fill="#c44569"/>
           <rect x="9" y="11" width="26" height="18" rx="3" fill="none" stroke="#fff0f4" stroke-width="2.4"/>
@@ -121,10 +121,10 @@
     </div>
     <div class="container">
       <nav class="os-nav" aria-label="Operating system">
-        <a href="index.html#capture">Capture</a>
+        <a href="./#capture">Capture</a>
         <a href="android.html">Android</a>
         <a href="ios.html">iOS / iPadOS</a>
-        <a href="index.html">Windows</a>
+        <a href="./">Windows</a>
         <a href="mac.html" aria-current="page">Mac</a>
         <a href="chromebook.html">Chromebook</a>
         <a href="linux.html">Linux</a>
@@ -136,7 +136,7 @@
     <div class="container">
       <p class="hint" id="device-hint" hidden></p>
       <article class="sheet">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Screenshot guides</a><span aria-hidden="true">/</span><span>Mac</span></nav>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Screenshot guides</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
         <h1>How to screenshot on a Mac</h1>
         <p class="lede">How to take a screenshot on a Mac, including a MacBook: press Shift, Command, and 3 together, then release. A thumbnail appears in the corner. Click it to edit, or wait and macOS saves a PNG on the desktop.</p>
@@ -181,7 +181,21 @@
 
         <section class="qa" id="where-mac-saves-screenshots">
           <h2>Where do screenshots go on Mac?</h2>
-          <p>On the desktop, named <strong>Screen Shot</strong> plus the date and time. If the desktop is hidden, open Finder and choose Desktop in the sidebar. You can drag the corner thumbnail and drop it somewhere else instead of waiting. If it is not on the desktop, press <kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>5</kbd>, open <strong>Options</strong>, and check the current selection under <strong>Save to</strong>. If you held Control with the screenshot shortcut, paste the image into an app with <kbd>Command</kbd> + <kbd>V</kbd>.</p>
+          <p>macOS saves screenshots to the <strong>Desktop</strong> by default. Open <strong>Finder → Desktop</strong> and look for the screenshot by date and time.</p>
+          <table class="keys-table">
+            <thead><tr><th scope="col">What happened</th><th scope="col">Where to look</th></tr></thead>
+            <tbody>
+              <tr><td>You used the usual shortcut and left the thumbnail alone</td><td>Check Desktop first. Sort by date modified in Finder to see recent files.</td></tr>
+              <tr><td>You chose a different save location</td><td>Open the Screenshot toolbar and check the selected destination in Options. If it is a folder, open that folder in Finder.</td></tr>
+              <tr><td>You held Control with the shortcut</td><td>Paste into a document or an image editor with <kbd>Command</kbd> + <kbd>V</kbd>. This shortcut copies the capture to the clipboard.</td></tr>
+            </tbody>
+          </table>
+          <ol class="steps">
+            <li><span>Press <kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>5</kbd> to open the Screenshot toolbar.</span></li>
+            <li><span>Select <strong>Options</strong>, then check the selected destination under <strong>Save to</strong>.</span></li>
+            <li><span>If you held <kbd>Control</kbd> with the capture shortcut, use <kbd>Command</kbd> + <kbd>V</kbd> to paste the image into an app.</span></li>
+          </ol>
+          <p><a href="https://support.apple.com/en-us/102646">Apple’s guide to finding and saving Mac screenshots</a></p>
         </section>
 
         <section class="qa">
@@ -238,9 +252,10 @@
           </ul>
         </section>
         <section class="qa">
-          <h2>Other systems</h2>
+          <h2>Related screenshot guides</h2>
+          <p>For a page that extends below the screen, see <a href="full-page-screenshot-chrome.html">how to capture a full web page in Chrome</a>. You can also <a href="screenshot-shortcuts.html">print the desktop screenshot shortcuts</a>.</p>
           <nav class="more-grid" aria-label="Other systems">
-            <a href="index.html">Windows</a>
+            <a href="./">Windows</a>
             <a href="android.html">Android</a>
             <a href="ios.html">iPhone / iPad</a>
             <a href="chromebook.html">Chromebook</a>

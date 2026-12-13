@@ -28,6 +28,29 @@
           <figcaption>Type <strong>screenshot</strong> in the Run field, then choose <strong>Capture full size screenshot</strong> from the filtered results. Command Menu image by <a href="https://developer.chrome.com/docs/devtools/command-menu">Chrome for Developers</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
         </figure>
       </section>
+      <section class="qa" aria-labelledby="video-title">
+        <h2 id="video-title">36-second illustrated walkthrough</h2>
+        <video controls playsinline preload="none" width="960" height="540"
+               style="display:block;max-width:100%;height:auto"
+               aria-label="Silent illustrated guide to full-page screenshots in Chrome"
+               poster="img/chrome-full-page-guide.png">
+          <source src="img/chrome-full-page-guide.mp4" type="video/mp4">
+          <a href="img/chrome-full-page-guide.mp4">Download the illustrated guide</a>
+        </video>
+        <p>The clip has on-screen instructions and no audio. The complete steps are written above.</p>
+      </section>
+      <section class="qa">
+        <h2>How to tell if the screenshot captured the full page</h2>
+        <p>Open the PNG from Chrome’s Downloads and check that it includes a section that was below the visible area when you started. If the image only shows what was on screen, run <strong>Capture full size screenshot</strong> again. The shorter <strong>Capture screenshot</strong> command captures the visible area.</p>
+      </section>
+      <section class="qa" id="practice">
+        <h2>Try it with a practice page</h2>
+        <ol class="steps">
+          <li><span>Open the <a href="chrome-screenshot-practice.html">screenshot practice page</a> and stay at the top.</span></li>
+          <li><span>Run <strong>Capture full size screenshot</strong> in Chrome DevTools. Open the downloaded PNG and look for the green <strong>Bottom marker</strong>. It should appear below the <strong>Middle marker</strong>.</span></li>
+          <li><span>To compare the two commands, return to the top and run <strong>Capture screenshot</strong>. Compare the two images and see which one includes the bottom marker.</span></li>
+        </ol>
+      </section>
       <section class="qa">
         <h2>What if some content is missing?</h2>
         <p>Scroll through the page first to load images that appear as you scroll, then return to the top and try again. For a feed that keeps loading, capture after the sections you need have loaded.</p>
@@ -37,6 +60,7 @@
         <a href="./">Windows screenshots</a>
         <a href="mac.html">Mac screenshots</a>
         <a href="chromebook.html">Chromebook screenshots</a>
+        <a href="screenshot-shortcuts.html">Printable shortcuts</a>
       </nav>
     </article>
   </main>
