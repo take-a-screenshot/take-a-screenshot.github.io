@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://take-a-screenshot.one/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/windows.svg</image:loc><image:title>Windows screenshot shortcut</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
@@ -562,5 +562,9 @@
   <url>
     <loc>https://take-a-screenshot.one/ru/terms.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/full-page-screenshot-chrome.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>

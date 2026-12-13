@@ -71,7 +71,7 @@
     {"@type":"WebSite","name":"take a screenshot","url":"https://take-a-screenshot.one/","inLanguage":"en","description":"Keyboard and button shortcuts for taking a screenshot on Windows, Mac, Android, iPhone, iPad, Chrome OS, and Linux.","publisher":{"@type":"Organization","name":"take a screenshot","url":"https://take-a-screenshot.one/","sameAs":["https://github.com/take-a-screenshot/take-a-screenshot.github.io","https://www.youtube.com/channel/UCcuGlE1T0osOreqgqZE4oog"],"logo":{"@type":"ImageObject","url":"https://take-a-screenshot.one/icons/icon-512.png"}}},
     {"@type":"FAQPage","mainEntity":[
       {"@type":"Question","name":"How to screenshot on Windows 11?","acceptedAnswer":{"@type":"Answer","text":"Hold the Windows key and Shift, then press S. Drag the area you want. Windows copies it to the clipboard."}},
-      {"@type":"Question","name":"Where does Windows save screenshots?","acceptedAnswer":{"@type":"Answer","text":"Win + PrtScn writes a PNG into the Screenshots folder inside Pictures. Win + Shift + S copies the picture to the clipboard instead of saving a file."}},
+      {"@type":"Question","name":"Where does Windows save screenshots?","acceptedAnswer":{"@type":"Answer","text":"Win + PrtScn writes a PNG into the Screenshots folder inside Pictures. Snipping Tool also saves a file when automatic saving is enabled. Check the save location in Snipping Tool Settings."}},
       {"@type":"Question","name":"How do I paste a screenshot?","acceptedAnswer":{"@type":"Answer","text":"Click the document, mail, or chat, then hold Ctrl and press V."}}
     ]}
   ]}
@@ -136,13 +136,14 @@
         <p class="eyebrow">Windows</p>
         <h1>How to screenshot on Windows</h1>
         <p class="lede">How to take a screenshot on Windows: hold the Windows key and Shift, then press S. Drag the area you want. Windows copies it to the clipboard, ready to paste.</p>
-        <p class="updated">Updated 1 December 2026.</p>
+        <p><a href="#windows-pc">Windows shortcuts</a> · <a href="#where-windows-saves-screenshots">Where screenshots are saved</a></p>
+        <p class="updated">Updated 13 December 2026.</p>
 
         <section class="qa" id="capture">
           <p class="eyebrow">Online</p>
           <h2>Take a screenshot online</h2>
           <p>This tool takes the screenshot online, in your browser. Choose a screen, a window, or a tab. Add a background and a countdown if you want, then save a PNG, JPEG, or WEBP. The picture stays in this browser. It is not uploaded.</p>
-          <p>To take a screenshot on a Windows computer, see <a href="#windows-pc">the shortcut below</a>.</p>
+          <p>To take a screenshot on a Windows computer, see <a href="#windows-pc">the shortcut below</a>. To capture content below the visible area of a web page, see <a href="full-page-screenshot-chrome.html">how to take a full-page screenshot in Chrome</a>.</p>
           <div class="capture-stage" id="capture-stage">
             <video id="capture-video" autoplay muted playsinline></video>
             <p class="capture-empty" id="capture-empty">The live view appears here after you choose a capture target.</p>
@@ -227,8 +228,10 @@
           <p class="equals"><span>=</span><span>The picture drops into the document, slide, mail, or chat box that has focus.</span></p>
         </section>
 
-        <section class="qa">
-          <h2>I don’t want to paste. I need an image file.</h2>
+        <section class="qa" id="where-windows-saves-screenshots">
+          <h2>Where does Windows save screenshots?</h2>
+          <p>On Windows 11, check <strong>Pictures → Screenshots</strong> after using Snipping Tool. When automatic saving is enabled, the app saves a copy as well as putting the image on the clipboard. Open <strong>Snipping Tool → See more → Settings</strong> to check automatic saving and the save folder. If automatic saving is off, you can save from the preview or paste into Paint using the steps below.</p>
+          <p><a href="https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots">Microsoft’s Snipping Tool guide</a> shows where to find the setting.</p>
           <ol class="steps">
             <li><span>Open Paint. Press the Windows key, type <strong>Paint</strong>, then Enter.</span></li>
             <li><span>Paste with Ctrl and V.</span></li>
@@ -269,7 +272,7 @@
           <h2>Quick answers</h2>
           <ul class="faq-list">
             <li><strong>How to screenshot on Windows 11?</strong> Hold the Windows key and Shift, then press S. Drag the area you want. It goes to the clipboard.</li>
-            <li><strong>Where does Windows save screenshots?</strong> Win + PrtScn writes a PNG into Pictures\Screenshots. Win + Shift + S does not save a file until you paste it somewhere.</li>
+            <li><strong>Where does Windows save screenshots?</strong> Win + PrtScn writes a PNG into Pictures\Screenshots. Snipping Tool also saves a file when automatic saving is enabled. Check the save location in Snipping Tool Settings.</li>
             <li><strong>How do I paste a screenshot?</strong> Click the document, mail, or chat, then hold Ctrl and press V.</li>
           </ul>
         </section>
