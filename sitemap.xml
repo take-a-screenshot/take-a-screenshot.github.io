@@ -2,7 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://take-a-screenshot.one/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
+    <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://take-a-screenshot.one/img/windows.svg</image:loc><image:title>Windows screenshot shortcut</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
@@ -58,9 +60,11 @@
   <url><loc>https://take-a-screenshot.one/llms.txt</loc><lastmod>2026-12-13</lastmod></url>
   <url>
     <loc>https://take-a-screenshot.one/vi/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/vi/mac.html</loc>
@@ -97,9 +101,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/zh/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/zh/mac.html</loc>
@@ -136,9 +142,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ja/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ja/mac.html</loc>
@@ -175,9 +183,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ko/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ko/mac.html</loc>
@@ -214,9 +224,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/es/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/es/mac.html</loc>
@@ -253,9 +265,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/pt/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/pt/mac.html</loc>
@@ -292,9 +306,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/fr/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/fr/mac.html</loc>
@@ -331,9 +347,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/de/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/de/mac.html</loc>
@@ -370,9 +388,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/id/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/id/mac.html</loc>
@@ -409,9 +429,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/th/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/th/mac.html</loc>
@@ -448,9 +470,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ar/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ar/mac.html</loc>
@@ -487,9 +511,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/hi/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/hi/mac.html</loc>
@@ -526,9 +552,11 @@
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ru/</loc>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-desktop-keyboard.jpg</image:loc><image:title>Print Screen key on a desktop keyboard</image:title></image:image>
+    <image:image><image:loc>https://take-a-screenshot.one/img/print-screen-key-laptop.jpg</image:loc><image:title>PrtSc key on a laptop</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.jpg</image:loc><image:title>How to screenshot on Windows</image:title></image:image>
     <image:image><image:loc>https://take-a-screenshot.one/img/how-to-screenshot-on-windows.gif</image:loc><image:title>How to screenshot on Windows on a laptop</image:title></image:image>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/ru/mac.html</loc>
@@ -566,6 +594,230 @@
   <url>
     <loc>https://take-a-screenshot.one/full-page-screenshot-chrome.html</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/vi/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/zh/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ja/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ko/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/es/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/pt/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/fr/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/de/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/id/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/th/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ar/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/hi/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ru/white-screen.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/vi/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/zh/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ja/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ko/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/es/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/pt/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/fr/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/de/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/id/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/th/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ar/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/hi/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ru/tools.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/vi/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/zh/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ja/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ko/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/es/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/pt/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/fr/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/de/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/id/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/th/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ar/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/hi/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ru/new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/vi/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/zh/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ja/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ko/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/es/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/pt/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/fr/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/de/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/id/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/th/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ar/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/hi/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://take-a-screenshot.one/ru/lunar-new-year-countdown.html</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/screenshot-shortcuts.html</loc>

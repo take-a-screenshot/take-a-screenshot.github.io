@@ -5,9 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Printable Screenshot Shortcuts for Windows, Mac, and Chromebook</title>
   <meta name="description" content="A printable screenshot cheat sheet. Compare shortcuts on Windows, Mac and Chromebook, find saved images, and paste from the clipboard.">
+  <meta property="og:title" content="Printable Screenshot Shortcuts for Windows, Mac, and Chromebook">
+  <meta property="og:description" content="A printable screenshot cheat sheet. Compare shortcuts on Windows, Mac and Chromebook, find saved images, and paste from the clipboard.">
+  <meta property="og:url" content="https://take-a-screenshot.one/screenshot-shortcuts.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="take a screenshot">
+  <meta property="og:image" content="https://take-a-screenshot.one/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-image.png">
+  <meta name="theme-color" content="#380a20">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="canonical" href="https://take-a-screenshot.one/screenshot-shortcuts.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
+  <link rel="stylesheet" href="/css/site.css?v=21">
   <style>
     .shortcut-sheet .sheet { max-width: 100%; }
     .shortcut-sheet .keys-table { table-layout: fixed; }
@@ -31,31 +46,66 @@
       .shortcut-sheet .keys-table th, .shortcut-sheet .keys-table td { padding: 6pt; color: black; background: white; border: 1px solid #777; }
       .shortcut-sheet .keys-table tr { break-inside: avoid; }
       .shortcut-sheet a, .shortcut-sheet kbd { color: black; background: white; }
-      .shortcut-sheet .crumbs, .shortcut-sheet .print-action { display: none; }
+      .site-header, .shortcut-sheet .crumbs, .shortcut-sheet .print-action { display: none; }
     }
   </style>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Screenshot guides", "item": "https://take-a-screenshot.one/"}, {"@type": "ListItem", "position": 2, "name": "Shortcut sheet", "item": "https://take-a-screenshot.one/screenshot-shortcuts.html"}]}
+  </script>
 </head>
 <body>
-  <main class="container shortcut-sheet">
-    <article class="sheet">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Screenshot guides</a><span aria-hidden="true">/</span><span>Shortcut sheet</span></nav>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="/">take a <em>screenshot</em></a>
+      <nav class="menu" aria-label="Main menu">
+        <a href="tools.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="6"/><rect x="13" y="4" width="8" height="6"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg>All</a>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/></svg>Capture</summary><div class="drop">
+          <a href="/#capture">Take a screenshot online</a>
+          <a href="/">Windows</a>
+          <a href="mac.html">Mac</a>
+          <a href="ios.html">iPhone / iPad</a>
+          <a href="android.html">Android</a>
+          <a href="chromebook.html">Chromebook</a>
+          <a href="linux.html">Linux</a>
+          <a href="full-page-screenshot-chrome.html">Full page in Chrome</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8"/></svg>Screens</summary><div class="drop">
+          <a href="white-screen.html"><i style="background:#fff"></i>White screen</a>
+          <a href="white-screen.html#black"><i style="background:#000"></i>Black screen</a>
+          <a href="white-screen.html#red"><i style="background:#ff0000"></i>Red</a>
+          <a href="white-screen.html#green"><i style="background:#00ff00"></i>Green</a>
+          <a href="white-screen.html#blue"><i style="background:#0000ff"></i>Blue</a>
+          <a href="white-screen.html#yellow"><i style="background:#ffff00"></i>Yellow</a>
+          <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Pink</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timers</summary><div class="drop">
+          <a href="new-year-countdown.html">New Year countdown</a>
+          <a href="lunar-new-year-countdown.html">Lunar New Year countdown</a>
+        </div></details>
+      </nav>
+    </div>
+  </header>
+  <main class="shortcut-sheet">
+    <div class="container"><article class="sheet">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Screenshot guides</a><span aria-hidden="true">/</span><span>Shortcut sheet</span></nav>
       <h1>Printable screenshot shortcuts</h1>
       <p class="lede">Find the shortcut for Windows, Mac, or Chromebook, then see where the image goes.</p>
-      <button class="print-action" type="button" id="print-shortcuts">Print or save as PDF</button>
+      <button class="print-action btn" type="button" id="print-shortcuts">Print or save as PDF</button>
       <table class="keys-table">
         <thead><tr><th scope="col">Device</th><th scope="col">Whole screen</th><th scope="col">Part of the screen</th><th scope="col">Find or paste the image</th></tr></thead>
         <tbody>
-          <tr><th scope="row"><a href="./">Windows</a></th><td><kbd>Win</kbd> + <kbd>PrtScn</kbd> saves a file.</td><td><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>, then drag.</td><td>Look in <strong>Pictures → Screenshots</strong> for saved captures, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste a snip.</td></tr>
+          <tr><th scope="row"><a href="/">Windows</a></th><td><kbd>Win</kbd> + <kbd>PrtScn</kbd> saves a file.</td><td><kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>, then drag.</td><td>Look in <strong>Pictures → Screenshots</strong> for saved captures, or press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste a snip.</td></tr>
           <tr><th scope="row"><a href="mac.html">Mac</a></th><td><kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>3</kbd>.</td><td><kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>4</kbd>, then drag.</td><td>Check <strong>Desktop</strong> by default. Add <kbd>Control</kbd> to the capture shortcut to copy, then paste with <kbd>Command</kbd> + <kbd>V</kbd>.</td></tr>
           <tr><th scope="row"><a href="chromebook.html">Chromebook</a></th><td><kbd>Ctrl</kbd> + <kbd>Show windows</kbd>.</td><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Show windows</kbd>, then choose partial capture.</td><td>Check <strong>Files → Downloads</strong> by default, or paste from the clipboard with <kbd>Ctrl</kbd> + <kbd>V</kbd>.</td></tr>
         </tbody>
       </table>
       <p>To capture a web page including the section below the screen, use the <a href="full-page-screenshot-chrome.html">full-page Chrome instructions</a>.</p>
       <p>Sources · <a href="https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots">Microsoft</a> · <a href="https://support.apple.com/en-us/102646">Apple</a> · <a href="https://support.google.com/chromebook/answer/10474268?hl=en">Google</a></p>
-    </article>
+    </article></div>
   </main>
   <script>
     document.getElementById("print-shortcuts").addEventListener("click", () => window.print());
   </script>
+  <script src="/js/pwa.js?v=21"></script>
 </body>
 </html>

@@ -22,6 +22,10 @@ take-a-screenshot.one is an independent shortcut guide. It does not sell softwar
 
 ## Pages
 
+- [White screen](https://take-a-screenshot.one/white-screen.html): Fills the display with white, black, or any solid color, full screen. Brightness, warmth, a grid, and PNG download. Runs in the browser. Also in the 13 other site languages, for example https://take-a-screenshot.one/vi/white-screen.html.
+- [All tools](https://take-a-screenshot.one/tools.html): Every tool and guide on the site.
+- [New Year countdown](https://take-a-screenshot.one/new-year-countdown.html): Days, hours, minutes and seconds until midnight on January 1, in the time zone of the device or another country. Full screen, own message, fireworks at midnight.
+- [Lunar New Year countdown](https://take-a-screenshot.one/lunar-new-year-countdown.html): Counts to February 6, 2027 (China, Vietnam, Singapore) or February 7, 2027 (Korea).
 - [About](https://take-a-screenshot.one/about.html): What the site is, and what it is not.
 - [Privacy](https://take-a-screenshot.one/privacy.html): Analytics and the service-worker cache.
 - [Terms](https://take-a-screenshot.one/terms.html): Terms of use.

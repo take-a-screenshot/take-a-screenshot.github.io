@@ -1,22 +1,27 @@
-const CACHE = "screenshot-v15";
+const CACHE = "screenshot-v21";
 const PRECACHE = [
   "/",
-  "/index.html",
   "/android.html",
   "/ios.html",
   "/mac.html",
   "/chromebook.html",
   "/chrome-os.html",
   "/linux.html",
+  "/white-screen.html",
+  "/lunar-new-year-countdown.html",
+  "/new-year-countdown.html",
+  "/tools.html",
   "/about.html",
   "/privacy.html",
   "/terms.html",
   "/404.html",
-  "/css/site.css",
+  "/css/site.css?v=21",
   "/llms.txt",
-  "/js/hint.js",
-  "/js/capture.js",
-  "/js/pwa.js",
+  "/js/hint.js?v=21",
+  "/js/capture.js?v=21",
+  "/js/pwa.js?v=21",
+  "/js/countdown.js?v=21",
+  "/js/white-screen.js?v=21",
   "/favicon.svg",
   "/favicon.ico",
   "/favicon-32.png",
@@ -35,7 +40,7 @@ const PRECACHE = [
 ];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE.map((url) => new Request(url, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
@@ -66,7 +71,7 @@ async function networkFirst(request) {
     if (fresh && fresh.ok) cache.put(request, fresh.clone());
     return fresh;
   } catch (err) {
-    const cached = await cache.match(request) || await cache.match("/index.html");
+    const cached = await cache.match(request) || await cache.match("/");
     if (cached) return cached;
     throw err;
   }

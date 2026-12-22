@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
   <title>Windows keys: Windows, Shift, and S</title>
-  <rect width="1200" height="630" fill="#12060c"/>
+  <rect width="1200" height="630" fill="#260515"/>
 
   <defs>
     <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
@@ -9,28 +9,28 @@
     </linearGradient>
     <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#ffd5e2"/>
+      <stop offset="1" stop-color="#f3e3cb"/>
     </linearGradient>
     <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2a1420"/>
-      <stop offset="1" stop-color="#14080e"/>
+      <stop offset="0" stop-color="#521432"/>
+      <stop offset="1" stop-color="#2e0619"/>
     </linearGradient>
   </defs>
-<text x="60" y="78" fill="#fff0f4" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Hold the Windows key and Shift, then press S</text>
-<rect x="48" y="140" width="1104" height="420" rx="28" fill="#2a2a30"/>
-<rect x="120" y="257" width="170" height="130" rx="12" fill="#5c5c66"/>
-<rect x="120" y="250" width="170" height="130" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<text x="60" y="78" fill="#f8eee6" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Hold the Windows key and Shift, then press S</text>
+<rect x="48" y="140" width="1104" height="420" rx="28" fill="#42122a"/>
+<rect x="120" y="257" width="170" height="130" rx="12" fill="#8f6d62"/>
+<rect x="120" y="250" width="170" height="130" rx="12" fill="url(#hot)" stroke="#e6c79c" stroke-width="3" stroke-opacity="1"/>
 <rect x="123" y="253" width="164" height="54" rx="9" fill="#ffffff" opacity="0.28"/>
 <g transform="translate(171.4,281.4) scale(4.2)" fill="#1a1a1a"><path d="M1 2.8 6.7 2v5.3H1V2.8Zm6.5-.9L15 1v6.3H7.5V1.9ZM1 8.5h5.7v5.4L1 13V8.5Zm6.5 0H15V15l-7.5-1.1V8.5Z"/></g>
-<text x="320" y="328" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and</text>
-<rect x="400" y="257" width="210" height="130" rx="12" fill="#5c5c66"/>
-<rect x="400" y="250" width="210" height="130" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<text x="320" y="328" fill="#e6c79c" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and</text>
+<rect x="400" y="257" width="210" height="130" rx="12" fill="#8f6d62"/>
+<rect x="400" y="250" width="210" height="130" rx="12" fill="url(#hot)" stroke="#e6c79c" stroke-width="3" stroke-opacity="1"/>
 <rect x="403" y="253" width="204" height="54" rx="9" fill="#ffffff" opacity="0.28"/>
 <text x="505.0" y="323.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Shift</text>
-<text x="640" y="328" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and press</text>
-<rect x="820" y="257" width="150" height="130" rx="12" fill="#5c5c66"/>
-<rect x="820" y="250" width="150" height="130" rx="12" fill="url(#hot)" stroke="#e45480" stroke-width="3" stroke-opacity="1"/>
+<text x="640" y="328" fill="#e6c79c" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="650">and press</text>
+<rect x="820" y="257" width="150" height="130" rx="12" fill="#8f6d62"/>
+<rect x="820" y="250" width="150" height="130" rx="12" fill="url(#hot)" stroke="#e6c79c" stroke-width="3" stroke-opacity="1"/>
 <rect x="823" y="253" width="144" height="54" rx="9" fill="#ffffff" opacity="0.28"/>
 <text x="895.0" y="323.0" text-anchor="middle" fill="#1a1a1a" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">S</text>
-<text x="600" y="500" text-anchor="middle" fill="#f2c4d0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Windows copies the area you drag to the clipboard.</text>
+<text x="600" y="500" text-anchor="middle" fill="#e6c79c" font-family="Segoe UI, Arial, sans-serif" font-size="22">Windows copies the area you drag to the clipboard.</text>
 </svg>

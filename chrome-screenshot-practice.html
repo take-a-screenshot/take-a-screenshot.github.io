@@ -6,7 +6,8 @@
   <meta name="robots" content="noindex, follow">
   <title>Full-Page Screenshot Practice</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
+  <link rel="stylesheet" href="/css/site.css?v=21">
   <style>
     .capture-practice { display: grid; gap: 24px; padding-block: 24px; }
     .capture-practice .sheet { margin: 0; }
@@ -17,6 +18,37 @@
   </style>
 </head>
 <body>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="/">take a <em>screenshot</em></a>
+      <nav class="menu" aria-label="Main menu">
+        <a href="tools.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="6"/><rect x="13" y="4" width="8" height="6"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg>All</a>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/></svg>Capture</summary><div class="drop">
+          <a href="/#capture">Take a screenshot online</a>
+          <a href="/">Windows</a>
+          <a href="mac.html">Mac</a>
+          <a href="ios.html">iPhone / iPad</a>
+          <a href="android.html">Android</a>
+          <a href="chromebook.html">Chromebook</a>
+          <a href="linux.html">Linux</a>
+          <a href="full-page-screenshot-chrome.html">Full page in Chrome</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8"/></svg>Screens</summary><div class="drop">
+          <a href="white-screen.html"><i style="background:#fff"></i>White screen</a>
+          <a href="white-screen.html#black"><i style="background:#000"></i>Black screen</a>
+          <a href="white-screen.html#red"><i style="background:#ff0000"></i>Red</a>
+          <a href="white-screen.html#green"><i style="background:#00ff00"></i>Green</a>
+          <a href="white-screen.html#blue"><i style="background:#0000ff"></i>Blue</a>
+          <a href="white-screen.html#yellow"><i style="background:#ffff00"></i>Yellow</a>
+          <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Pink</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timers</summary><div class="drop">
+          <a href="new-year-countdown.html">New Year countdown</a>
+          <a href="lunar-new-year-countdown.html">Lunar New Year countdown</a>
+        </div></details>
+      </nav>
+    </div>
+  </header>
   <main class="container capture-practice">
     <section class="sheet" aria-labelledby="practice-title">
       <h1 id="practice-title">Full-page screenshot practice</h1>
@@ -34,5 +66,6 @@
       <p><a href="full-page-screenshot-chrome.html#practice">Return to the instructions</a></p>
     </section>
   </main>
+  <script src="/js/pwa.js?v=21"></script>
 </body>
 </html>

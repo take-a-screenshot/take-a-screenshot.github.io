@@ -9,7 +9,7 @@
   else if (/CrOS/i.test(ua)) found = ["chrome", "chromebook.html", "Chromebook"];
   else if (/Mac OS X|Macintosh/i.test(ua)) found = ["mac", "mac.html", "Mac"];
   else if (/Linux/i.test(ua) && !/Android/i.test(ua)) found = ["linux", "linux.html", "Linux"];
-  else if (/Windows/i.test(ua)) found = ["windows", "index.html", "Windows"];
+  else if (/Windows/i.test(ua)) found = ["windows", "./", "Windows"];
   if (!found || found[0] === page) return;
   var name = slot.getAttribute("data-" + found[0]) || found[2];
   var looks = slot.getAttribute("data-looks") || "Your browser looks like {name}. ";

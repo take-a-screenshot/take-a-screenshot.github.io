@@ -41,7 +41,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-ios.png">
   <meta name="twitter:image:alt" content="iPhone screenshot shortcut: Side button and Volume up">
-  <meta name="theme-color" content="#10040a">
+  <meta name="theme-color" content="#380a20">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
@@ -51,59 +51,64 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,560;1,9..144,640&family=Outfit:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
+  <link rel="stylesheet" href="/css/site.css?v=21">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "pt", "dateModified": "2026-12-02", "name": "Como tirar um print no iPhone", "description": "Como capturar a tela no iPhone. Pressione o botão lateral e aumentar volume juntos e solte rápido. A foto fica em Fotos.", "image": "https://take-a-screenshot.one/img/ios.svg", "step": [{"@type": "HowToStep", "name": "iPhone sem Início", "text": "Pressione o botão lateral e aumentar volume juntos e solte rápido."}, {"@type": "HowToStep", "name": "iPhone com Início", "text": "Pressione o botão lateral e o de Início juntos e solte."}, {"@type": "HowToStep", "name": "Achar a foto", "text": "Abra Fotos e entre em Screenshots."}]}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como capturo um iPhone sem botão de Início?", "acceptedAnswer": {"@type": "Answer", "text": "Pressione o botão lateral e aumentar volume juntos e solte os dois depressa."}}, {"@type": "Question", "name": "Como capturo um iPhone com botão de Início?", "acceptedAnswer": {"@type": "Answer", "text": "Pressione o botão lateral e o de Início juntos e solte."}}, {"@type": "Question", "name": "Onde o iPhone salva as capturas?", "acceptedAnswer": {"@type": "Answer", "text": "No app Fotos, no álbum Screenshots e em Recentes."}}]}
   </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guias de captura", "item": "https://take-a-screenshot.one/pt/"}, {"@type": "ListItem", "position": 2, "name": "iOS / iPadOS", "item": "https://take-a-screenshot.one/pt/ios.html"}]}
+  </script>
 </head>
 <body data-page="ios">
   <header class="site-header">
     <div class="container bar">
-      <a class="brand" href="./">
-        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
-          <rect width="48" height="48" rx="12" fill="#c44569"/>
-          <rect x="9" y="11" width="26" height="18" rx="3" fill="none" stroke="#fff0f4" stroke-width="2.4"/>
-          <path d="M14 33h10" stroke="#fff0f4" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="34" cy="32" r="8" fill="#fff0f4"/>
-          <circle cx="34" cy="32" r="3.2" fill="#c44569"/>
-        </svg>
-        <span>
-          <span class="brand-name">take a <em>screenshot</em></span>
-          <span class="brand-host">take-a-screenshot.one</span>
-        </span>
-      </a>
-      <nav class="lang-nav" aria-label="Idioma">
-        <select aria-label="Idioma" onchange="if (this.value) location.href = this.value">
-          <option value="/ios.html" lang="en">English</option>
-          <option value="/vi/ios.html" lang="vi">Tiếng Việt</option>
-          <option value="/zh/ios.html" lang="zh">中文</option>
-          <option value="/ja/ios.html" lang="ja">日本語</option>
-          <option value="/ko/ios.html" lang="ko">한국어</option>
-          <option value="/es/ios.html" lang="es">Español</option>
-          <option value="/pt/ios.html" lang="pt" selected>Português</option>
-          <option value="/fr/ios.html" lang="fr">Français</option>
-          <option value="/de/ios.html" lang="de">Deutsch</option>
-          <option value="/id/ios.html" lang="id">Bahasa Indonesia</option>
-          <option value="/th/ios.html" lang="th">ไทย</option>
-          <option value="/ar/ios.html" lang="ar">العربية</option>
-          <option value="/hi/ios.html" lang="hi">हिन्दी</option>
-          <option value="/ru/ios.html" lang="ru">Русский</option>
-        </select>
+      <a class="brand" href="/pt/">take a <em>screenshot</em></a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="tools.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="6"/><rect x="13" y="4" width="8" height="6"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg>Tudo</a>
+        <details class="is-here"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/></svg>Captura</summary><div class="drop">
+          <a href="/pt/#capture">Tirar um print online</a>
+          <a href="/pt/">Windows</a>
+          <a href="mac.html">Mac</a>
+          <a href="ios.html" aria-current="page">iPhone / iPad</a>
+          <a href="android.html">Android</a>
+          <a href="chromebook.html">Chromebook</a>
+          <a href="linux.html">Linux</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8"/></svg>Telas</summary><div class="drop">
+          <a href="white-screen.html"><i style="background:#fff"></i>Tela branca</a>
+          <a href="white-screen.html#black"><i style="background:#000"></i>Tela preta</a>
+          <a href="white-screen.html#red"><i style="background:#ff0000"></i>Vermelho</a>
+          <a href="white-screen.html#green"><i style="background:#00ff00"></i>Verde</a>
+          <a href="white-screen.html#blue"><i style="background:#0000ff"></i>Azul</a>
+          <a href="white-screen.html#yellow"><i style="background:#ffff00"></i>Amarelo</a>
+          <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Rosa</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Tempo</summary><div class="drop">
+          <a href="new-year-countdown.html">Contagem regressiva do Ano Novo</a>
+          <a href="lunar-new-year-countdown.html">Contagem do Ano Novo Lunar</a>
+        </div></details>
       </nav>
-    </div>
-    <div class="container">
-      <nav class="os-nav" aria-label="Sistema">
-        <a href="./#capture">Online</a>
-        <a href="android.html">Android</a>
-        <a href="ios.html" aria-current="page">iOS / iPadOS</a>
-        <a href="./">Windows</a>
-        <a href="mac.html">Mac</a>
-        <a href="chromebook.html">Chromebook</a>
-        <a href="linux.html">Linux</a>
+      <nav class="lang-nav" aria-label="Idioma">
+        <details><summary aria-label="Idioma: Português"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18"/></svg><span>Português</span></summary><div class="drop">
+          <a href="/ios.html" lang="en" hreflang="en">English</a>
+          <a href="/vi/ios.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+          <a href="/zh/ios.html" lang="zh" hreflang="zh">中文</a>
+          <a href="/ja/ios.html" lang="ja" hreflang="ja">日本語</a>
+          <a href="/ko/ios.html" lang="ko" hreflang="ko">한국어</a>
+          <a href="/es/ios.html" lang="es" hreflang="es">Español</a>
+          <a href="/pt/ios.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+          <a href="/fr/ios.html" lang="fr" hreflang="fr">Français</a>
+          <a href="/de/ios.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="/id/ios.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+          <a href="/th/ios.html" lang="th" hreflang="th">ไทย</a>
+          <a href="/ar/ios.html" lang="ar" hreflang="ar">العربية</a>
+          <a href="/hi/ios.html" lang="hi" hreflang="hi">हिन्दी</a>
+          <a href="/ru/ios.html" lang="ru" hreflang="ru">Русский</a>
+        </div></details>
       </nav>
     </div>
   </header>
@@ -111,7 +116,7 @@
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Seu navegador parece {name}. " data-open="Abrir o guia de {name}" data-android="Android" data-ios="iPhone ou iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
       <article class="sheet">
-        <nav class="crumbs" aria-label="Caminho"><a href="./">Guias de captura</a><span aria-hidden="true">/</span><span>iOS / iPadOS</span></nav>
+        <nav class="crumbs" aria-label="Caminho"><a href="/pt/">Guias de captura</a><span aria-hidden="true">/</span><span>iOS / iPadOS</span></nav>
         <p class="eyebrow">iOS / iPadOS</p>
         <h1>Como tirar um print no iPhone</h1>
         <p class="lede">Como capturar a tela no iPhone: pressione o botão lateral e aumentar volume juntos e solte os dois depressa. A tela pisca e a foto é salva em Fotos. Os passos do iPad estão abaixo.</p>
@@ -133,7 +138,7 @@
         <section class="qa">
           <h2>Outros sistemas</h2>
           <nav class="more-grid" aria-label="Outros sistemas">
-            <a href="./">Windows</a><a href="mac.html">Mac</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a>
+            <a href="/pt/">Windows</a><a href="mac.html">Mac</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a>
           </nav>
         </section>
       </article>
@@ -149,7 +154,7 @@
       <p>© 2026 take-a-screenshot.one. Um guia de atalhos.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js"></script>
-  <script src="/js/hint.js"></script>
+  <script src="/js/pwa.js?v=21"></script>
+  <script src="/js/hint.js?v=21"></script>
 </body>
 </html>
