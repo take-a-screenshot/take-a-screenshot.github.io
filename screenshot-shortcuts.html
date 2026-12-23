@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Printable Screenshot Shortcuts for Windows, Mac, and Chromebook</title>
+  <title>Printable Screenshot Shortcuts: Windows, Mac, Chromebook</title>
   <meta name="description" content="A printable screenshot cheat sheet. Compare shortcuts on Windows, Mac and Chromebook, find saved images, and paste from the clipboard.">
-  <meta property="og:title" content="Printable Screenshot Shortcuts for Windows, Mac, and Chromebook">
+  <meta property="og:title" content="Printable Screenshot Shortcuts: Windows, Mac, Chromebook">
   <meta property="og:description" content="A printable screenshot cheat sheet. Compare shortcuts on Windows, Mac and Chromebook, find saved images, and paste from the clipboard.">
   <meta property="og:url" content="https://take-a-screenshot.one/screenshot-shortcuts.html">
   <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="take a screenshot">
   <meta property="og:image" content="https://take-a-screenshot.one/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -21,8 +22,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="canonical" href="https://take-a-screenshot.one/screenshot-shortcuts.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <style>
     .shortcut-sheet .sheet { max-width: 100%; }
     .shortcut-sheet .keys-table { table-layout: fixed; }
@@ -49,6 +50,9 @@
       .site-header, .shortcut-sheet .crumbs, .shortcut-sheet .print-action { display: none; }
     }
   </style>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Printable screenshot shortcuts", "description": "A printable screenshot cheat sheet. Compare shortcuts on Windows, Mac and Chromebook, find saved images, and paste from the clipboard.", "inLanguage": "en", "image": "https://take-a-screenshot.one/img/og-image.png", "datePublished": "2026-12-13", "dateModified": "2026-12-22", "mainEntityOfPage": "https://take-a-screenshot.one/screenshot-shortcuts.html", "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lede"]}}
+  </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Screenshot guides", "item": "https://take-a-screenshot.one/"}, {"@type": "ListItem", "position": 2, "name": "Shortcut sheet", "item": "https://take-a-screenshot.one/screenshot-shortcuts.html"}]}
   </script>
@@ -79,6 +83,7 @@
           <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Pink</a>
         </div></details>
         <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timers</summary><div class="drop">
+          <a href="countdown.html">Day counter</a>
           <a href="new-year-countdown.html">New Year countdown</a>
           <a href="lunar-new-year-countdown.html">Lunar New Year countdown</a>
         </div></details>
@@ -90,6 +95,7 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Screenshot guides</a><span aria-hidden="true">/</span><span>Shortcut sheet</span></nav>
       <h1>Printable screenshot shortcuts</h1>
       <p class="lede">Find the shortcut for Windows, Mac, or Chromebook, then see where the image goes.</p>
+      <p class="updated">Updated 22 December 2026.</p>
       <button class="print-action btn" type="button" id="print-shortcuts">Print or save as PDF</button>
       <table class="keys-table">
         <thead><tr><th scope="col">Device</th><th scope="col">Whole screen</th><th scope="col">Part of the screen</th><th scope="col">Find or paste the image</th></tr></thead>
@@ -106,6 +112,6 @@
   <script>
     document.getElementById("print-shortcuts").addEventListener("click", () => window.print());
   </script>
-  <script src="/js/pwa.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

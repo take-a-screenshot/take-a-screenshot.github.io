@@ -51,10 +51,10 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "WebApplication", "name": "Màn hình trắng", "url": "https://take-a-screenshot.one/vi/white-screen.html", "description": "Phủ kín màn hình bằng màu trắng, đen hoặc bất kỳ màu nào. Mở toàn màn hình, chỉnh độ sáng và độ ấm, hoặc lưu ảnh PNG đúng kích thước màn hình.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/"}}
+  {"@context": "https://schema.org", "@type": "WebApplication", "name": "Màn hình trắng", "url": "https://take-a-screenshot.one/vi/white-screen.html", "description": "Phủ kín màn hình bằng màu trắng, đen hoặc bất kỳ màu nào. Mở toàn màn hình, chỉnh độ sáng và độ ấm, hoặc lưu ảnh PNG đúng kích thước màn hình.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "vi", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-image.png"}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Làm sao để cả màn hình thành màu trắng?", "acceptedAnswer": {"@type": "Answer", "text": "Bấm Toàn màn hình trên trang này, hoặc bấm F. Màu trắng phủ kín màn hình, che cả các thanh của trình duyệt nếu trình duyệt cho phép. Bấm Esc hoặc bấm chuột một lần để quay lại."}}, {"@type": "Question", "name": "Có dùng được trên điện thoại không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Chạm Toàn màn hình, rồi chạm vào vùng màu để thoát. Nếu trình duyệt trên điện thoại không cho mở toàn màn hình thật, màu sẽ phủ kín trang và thanh trình duyệt có thể vẫn hiện."}}, {"@type": "Question", "name": "Màn hình trắng có hại cho màn hình OLED không?", "acceptedAnswer": {"@type": "Answer", "text": "Kiểm tra trong thời gian ngắn thì không sao. Đừng để hình sáng đứng yên trên màn OLED nhiều giờ, vì các điểm ảnh hao mòn không đều có thể để lại vệt. Hãy giảm độ sáng nếu dùng làm đèn."}}, {"@type": "Question", "name": "Màn hình trắng có sửa được điểm chết không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Nó chỉ giúp bạn tìm ra. Chấm luôn đen trên mọi màu có thể là điểm chết. Chấm kẹt ở một màu có thể là điểm ảnh bị kẹt."}}, {"@type": "Question", "name": "Màu hoặc ảnh của tôi có bị tải lên không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Màu được vẽ ngay trong trình duyệt, và ảnh PNG được tạo trên thiết bị của bạn."}}]}
@@ -88,6 +88,7 @@
           <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Hồng</a>
         </div></details>
         <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Đếm giờ</summary><div class="drop">
+          <a href="countdown.html">Đếm ngày</a>
           <a href="new-year-countdown.html">Đếm ngược năm mới</a>
           <a href="lunar-new-year-countdown.html">Đếm ngược Tết</a>
         </div></details>
@@ -222,6 +223,7 @@
               <tr><td>Phông nền trơn</td><td>Dùng một màu bất kỳ phía sau vật nhỏ khi chụp ảnh, hoặc tải PNG để làm trang chiếu hay hình nền.</td></tr>
             </tbody>
           </table>
+          <p>Xem video và đọc <a href="how-to-use-white-screen.html">cách dùng màn hình trắng</a>.</p>
         </section>
 
         <section class="qa">
@@ -270,7 +272,7 @@
       <p>© 2026 take-a-screenshot.one. Hướng dẫn phím tắt.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/white-screen.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
+  <script src="/js/white-screen.js?v=23"></script>
 </body>
 </html>

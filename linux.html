@@ -57,27 +57,16 @@
   <meta name="twitter:image:alt" content="Linux screenshot shortcut: Print Screen">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","inLanguage":"en","dateModified":"2026-11-30","author":{"@type":"Organization","name":"take a screenshot","url":"https://take-a-screenshot.one/"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".lede",".updated"]},"image":"https://take-a-screenshot.one/img/linux.svg","name":"How to screenshot on Linux","step":[
-    {"@type":"HowToStep","name":"Press Print Screen","text":"Press PrtScn. Most desktops either save a picture or open their screenshot tool."},
-    {"@type":"HowToStep","name":"Capture one window","text":"Hold Alt and press PrtScn."},
-    {"@type":"HowToStep","name":"Capture a region in GNOME","text":"Hold Shift and press PrtScn, then drag a rectangle."}
-  ]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "en", "dateModified": "2026-11-30", "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lede", ".updated"]}, "image": "https://take-a-screenshot.one/img/linux.svg", "name": "How to screenshot on Linux", "step": [{"@type": "HowToStep", "name": "Press Print Screen", "text": "Press PrtScn. Most desktops either save a picture or open their screenshot tool."}, {"@type": "HowToStep", "name": "Capture one window", "text": "Hold Alt and press PrtScn."}, {"@type": "HowToStep", "name": "Capture a region in GNOME", "text": "Hold Shift and press PrtScn, then drag a rectangle."}], "url": "https://take-a-screenshot.one/linux.html", "description": "How to screenshot on Linux: press the Print Screen key. Alt + PrtScn grabs the active window. On GNOME, Shift + PrtScn grabs a region.", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Screenshot guides","item":"https://take-a-screenshot.one/"},
-      {"@type":"ListItem","position":2,"name":"Linux","item":"https://take-a-screenshot.one/linux.html"}
-    ]},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"How do I take a screenshot in Linux?","acceptedAnswer":{"@type":"Answer","text":"Press the Print Screen key. Most desktops save a picture or open their screenshot tool."}},
-      {"@type":"Question","name":"How do I screenshot one window on Linux?","acceptedAnswer":{"@type":"Answer","text":"Hold Alt and press Print Screen."}},
-      {"@type":"Question","name":"How do I screenshot a region in GNOME?","acceptedAnswer":{"@type":"Answer","text":"Hold Shift and press Print Screen, then drag a rectangle."}}
-    ]}
-  ]}
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Screenshot guides", "item": "https://take-a-screenshot.one/"}, {"@type": "ListItem", "position": 2, "name": "Linux", "item": "https://take-a-screenshot.one/linux.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I take a screenshot in Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Press the Print Screen key. Most desktops save a picture or open their screenshot tool."}}, {"@type": "Question", "name": "How do I screenshot one window on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Hold Alt and press Print Screen."}}, {"@type": "Question", "name": "How do I screenshot a region in GNOME?", "acceptedAnswer": {"@type": "Answer", "text": "Hold Shift and press Print Screen, then drag a rectangle."}}]}
   </script>
 </head>
 <body data-page="linux">
@@ -106,6 +95,7 @@
           <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Pink</a>
         </div></details>
         <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timers</summary><div class="drop">
+          <a href="countdown.html">Day counter</a>
           <a href="new-year-countdown.html">New Year countdown</a>
           <a href="lunar-new-year-countdown.html">Lunar New Year countdown</a>
         </div></details>
@@ -134,6 +124,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Screenshot guides</a><span aria-hidden="true">/</span><span>Linux</span></nav>
         <p class="eyebrow">Linux</p>
@@ -205,7 +196,6 @@
       <p>© 2026 take-a-screenshot.one. A shortcut guide.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

@@ -1,0 +1,37 @@
+{
+  "name": "Day counter",
+  "short_name": "Day counter",
+  "description": "Count the days until a birthday, trip, exam or deadline. Save unlimited countdowns, set alarms, import a calendar and share a link. Free, no account.",
+  "id": "/countdown.html",
+  "start_url": "/countdown.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "en",
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

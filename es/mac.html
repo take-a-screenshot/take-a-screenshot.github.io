@@ -51,10 +51,10 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "es", "dateModified": "2026-12-02", "name": "Cómo hacer una captura de pantalla en un Mac", "description": "Cómo capturar la pantalla en un Mac o MacBook. Pulsa a la vez Shift, Command y 3. El PNG se guarda en el escritorio.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Toda la pantalla", "text": "Pulsa a la vez Shift, Command y 3, y suelta. El PNG se guarda en el escritorio."}, {"@type": "HowToStep", "name": "Una parte", "text": "Pulsa Shift, Command y 4, arrastra y suelta."}, {"@type": "HowToStep", "name": "Una ventana", "text": "Pulsa Shift, Command y 4, luego Space, y haz clic en la ventana."}, {"@type": "HowToStep", "name": "Portapapeles", "text": "Añade Control al atajo y pega con Command + V."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "es", "dateModified": "2026-12-02", "name": "Cómo hacer una captura de pantalla en un Mac", "description": "Cómo capturar la pantalla en un Mac o MacBook. Pulsa a la vez Shift, Command y 3. El PNG se guarda en el escritorio.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Toda la pantalla", "text": "Pulsa a la vez Shift, Command y 3, y suelta. El PNG se guarda en el escritorio."}, {"@type": "HowToStep", "name": "Una parte", "text": "Pulsa Shift, Command y 4, arrastra y suelta."}, {"@type": "HowToStep", "name": "Una ventana", "text": "Pulsa Shift, Command y 4, luego Space, y haz clic en la ventana."}, {"@type": "HowToStep", "name": "Portapapeles", "text": "Añade Control al atajo y pega con Command + V."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/es/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo capturar la pantalla en un Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa a la vez Shift, Command y 3, y suelta. El PNG se llama Screen Shot más la fecha y la hora, y se guarda en el escritorio."}}, {"@type": "Question", "name": "¿Cómo grabar la pantalla en un Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Shift, Command y 5. Elige Record y detén la grabación desde la barra de menús."}}, {"@type": "Question", "name": "¿Cómo capturo una parte de la pantalla?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Shift, Command y 4, arrastra y suelta. Mantén Space mientras arrastras para mover el recuadro."}}, {"@type": "Question", "name": "¿Cómo capturo una ventana?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Shift, Command y 4, luego Space, y haz clic. Mantén Option al hacer clic para quitar la sombra."}}, {"@type": "Question", "name": "¿Cómo copio una captura en vez de guardar un archivo?", "acceptedAnswer": {"@type": "Answer", "text": "Añade Control al atajo, o haz Control-clic en la miniatura y elige Save to Clipboard. Pega con Command + V."}}, {"@type": "Question", "name": "¿Y si no quiero el atajo de teclado?", "acceptedAnswer": {"@type": "Answer", "text": "En Word, Excel o PowerPoint, usa Insert y luego Screenshot. En un Mac anterior a Mojave, Grab en Utilities es otra herramienta integrada, y tú guardas el archivo. Lightshot es una app gratuita aparte, con un icono de pluma en la barra de menús."}}]}
@@ -115,6 +115,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Tu navegador parece {name}. " data-open="Abrir la guía de {name}" data-android="Android" data-ios="iPhone o iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Ruta"><a href="/es/">Guías de captura</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
@@ -126,7 +127,7 @@
           <figcaption>Shift + Command + 3 captura todas las pantallas. El diagrama de Apple está en <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Cómo hacer una captura en un Mac: pulsa Shift, Command y 3.">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-a-mac.webp"><img loading="lazy" src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Cómo hacer una captura en un Mac: pulsa Shift, Command y 3."></picture>
           <figcaption>Shift, Command y 3 a la vez guardan un PNG en el escritorio.</figcaption>
         </figure>
         <div class="hero-keys">
@@ -181,7 +182,6 @@
       <p>© 2026 take-a-screenshot.one. Una guía de atajos.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

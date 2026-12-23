@@ -51,10 +51,10 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "pt", "dateModified": "2026-12-02", "name": "Como tirar um print no Mac", "description": "Como capturar a tela num Mac ou MacBook. Pressione juntos Shift, Command e 3. O PNG é salvo na mesa.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Tela inteira", "text": "Pressione juntos Shift, Command e 3 e solte. O PNG é salvo na mesa."}, {"@type": "HowToStep", "name": "Uma parte", "text": "Pressione Shift, Command e 4, arraste e solte."}, {"@type": "HowToStep", "name": "Uma janela", "text": "Pressione Shift, Command e 4, depois Space, e clique na janela."}, {"@type": "HowToStep", "name": "Área de transferência", "text": "Acrescente Control ao atalho e cole com Command + V."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "pt", "dateModified": "2026-12-02", "name": "Como tirar um print no Mac", "description": "Como capturar a tela num Mac ou MacBook. Pressione juntos Shift, Command e 3. O PNG é salvo na mesa.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Tela inteira", "text": "Pressione juntos Shift, Command e 3 e solte. O PNG é salvo na mesa."}, {"@type": "HowToStep", "name": "Uma parte", "text": "Pressione Shift, Command e 4, arraste e solte."}, {"@type": "HowToStep", "name": "Uma janela", "text": "Pressione Shift, Command e 4, depois Space, e clique na janela."}, {"@type": "HowToStep", "name": "Área de transferência", "text": "Acrescente Control ao atalho e cole com Command + V."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/pt/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como tirar print no Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pressione juntos Shift, Command e 3 e solte. O PNG se chama Screen Shot mais a data e a hora, e é salvo na mesa."}}, {"@type": "Question", "name": "Como gravar a tela no Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pressione Shift, Command e 5. Escolha Record e pare pela barra de menus."}}, {"@type": "Question", "name": "Como capturo uma parte da tela do Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pressione Shift, Command e 4, arraste e solte. Segure Space enquanto arrasta para mover a caixa."}}, {"@type": "Question", "name": "Como capturo uma janela?", "acceptedAnswer": {"@type": "Answer", "text": "Pressione Shift, Command e 4, depois Space, e clique. Segure Option ao clicar para tirar a sombra."}}, {"@type": "Question", "name": "Como copio uma captura em vez de salvar um arquivo?", "acceptedAnswer": {"@type": "Answer", "text": "Acrescente Control ao atalho, ou Control-clique na miniatura e escolha Save to Clipboard. Cole com Command + V."}}, {"@type": "Question", "name": "E se eu não quiser o atalho de teclado?", "acceptedAnswer": {"@type": "Answer", "text": "No Word, Excel ou PowerPoint, use Insert e depois Screenshot. Num Mac anterior ao Mojave, o Grab em Utilities é outra ferramenta embutida, e você salva o arquivo. Lightshot é um app gratuito separado, com um ícone de pena na barra de menus."}}]}
@@ -115,6 +115,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Seu navegador parece {name}. " data-open="Abrir o guia de {name}" data-android="Android" data-ios="iPhone ou iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Caminho"><a href="/pt/">Guias de captura</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
@@ -126,7 +127,7 @@
           <figcaption>Shift + Command + 3 captura todos os monitores. O diagrama da Apple está em <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Como tirar um print no Mac: pressione Shift, Command e 3.">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-a-mac.webp"><img loading="lazy" src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Como tirar um print no Mac: pressione Shift, Command e 3."></picture>
           <figcaption>Shift, Command e 3 juntos salvam um PNG na área de trabalho.</figcaption>
         </figure>
         <div class="hero-keys">
@@ -181,7 +182,6 @@
       <p>© 2026 take-a-screenshot.one. Um guia de atalhos.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

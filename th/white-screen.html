@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "WebApplication", "name": "หน้าจอสีขาว", "url": "https://take-a-screenshot.one/th/white-screen.html", "description": "เติมหน้าจอด้วยสีขาว สีดำ หรือสีใดก็ได้ เปิดเต็มจอ ปรับความสว่างและโทนสี หรือบันทึก PNG ตามขนาดหน้าจอของคุณ", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "th", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/"}}
+  {"@context": "https://schema.org", "@type": "WebApplication", "name": "หน้าจอสีขาว", "url": "https://take-a-screenshot.one/th/white-screen.html", "description": "เติมหน้าจอด้วยสีขาว สีดำ หรือสีใดก็ได้ เปิดเต็มจอ ปรับความสว่างและโทนสี หรือบันทึก PNG ตามขนาดหน้าจอของคุณ", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "th", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-image.png"}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ทำให้ทั้งหน้าจอเป็นสีขาวได้อย่างไร", "acceptedAnswer": {"@type": "Answer", "text": "กดเต็มจอในหน้านี้ หรือกด F สีขาวจะคลุมทั้งจอ รวมถึงแถบของเบราว์เซอร์ถ้าเบราว์เซอร์อนุญาต กด Esc หรือคลิกหนึ่งครั้งเพื่อกลับ"}}, {"@type": "Question", "name": "ใช้บนโทรศัพท์ได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ได้ แตะเต็มจอ แล้วแตะที่สีเพื่อออก ถ้าเบราว์เซอร์บนโทรศัพท์ไม่ให้เต็มจอจริง สีจะเต็มหน้าเว็บ แต่อาจยังเห็นแถบเบราว์เซอร์"}}, {"@type": "Question", "name": "หน้าจอสีขาวปลอดภัยกับจอ OLED ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ตรวจสั้น ๆ ไม่เป็นไร อย่าเปิดภาพนิ่งสว่าง ๆ บนจอ OLED ค้างไว้หลายชั่วโมง เพราะการเสื่อมที่ไม่เท่ากันอาจทิ้งรอยไว้ ถ้าใช้แทนโคมไฟ ให้ลดความสว่างลง"}}, {"@type": "Question", "name": "หน้าจอสีขาวซ่อมพิกเซลตายได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ได้ มันแค่ช่วยให้หาเจอ จุดที่ดำอยู่ทุกสีน่าจะเป็นพิกเซลตาย จุดที่ค้างอยู่สีเดียวอาจเป็นพิกเซลค้าง"}}, {"@type": "Question", "name": "สีหรือรูปของฉันถูกอัปโหลดไหม", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ สีถูกวาดในเบราว์เซอร์ของคุณ และ PNG ถูกสร้างบนอุปกรณ์ของคุณ"}}]}
@@ -223,6 +223,7 @@
               <tr><td>ฉากหลังสีพื้น</td><td>ใช้สีใดก็ได้หลังของชิ้นเล็กเวลาถ่ายรูป หรือดาวน์โหลด PNG ไปทำสไลด์หรือวอลเปเปอร์</td></tr>
             </tbody>
           </table>
+          <p>ดูวิดีโอและอ่าน<a href="how-to-use-white-screen.html">วิธีใช้หน้าจอสีขาว</a></p>
         </section>
 
         <section class="qa">
@@ -271,7 +272,7 @@
       <p>© 2026 take-a-screenshot.one. คู่มือปุ่มลัด</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/white-screen.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
+  <script src="/js/white-screen.js?v=23"></script>
 </body>
 </html>

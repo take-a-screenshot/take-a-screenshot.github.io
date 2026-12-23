@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function () {
+      var box = null;
+      try { box = sessionStorage; } catch (err) {}
+      if (/[?&]embed\b/.test(location.search)) { document.documentElement.classList.add("embed"); box = null; }
+      if (location.hash.slice(0, 3) === "#e=") {
+        window.sharedCountdown = location.hash.slice(3);
+        if (box) box.setItem("shared-countdown", window.sharedCountdown);
+        history.replaceState(null, "", location.pathname + location.search);
+      } else if (box) window.sharedCountdown = box.getItem("shared-countdown") || "";
+    })();
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVHG6HT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day Counter: Free Countdown to Any Date</title>
+  <meta name="description" content="Count the days until a birthday, trip, exam or deadline. Save unlimited countdowns, set alarms, import a calendar and share a link. Free, no account.">
+  <link rel="canonical" href="https://take-a-screenshot.one/countdown.html">
+  <link rel="alternate" hreflang="en" href="https://take-a-screenshot.one/countdown.html">
+  <link rel="alternate" hreflang="vi" href="https://take-a-screenshot.one/vi/countdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://take-a-screenshot.one/countdown.html">
+  <meta property="og:title" content="Day Counter: Free Countdown to Any Date">
+  <meta property="og:description" content="Count the days until a birthday, trip, exam or deadline. Save unlimited countdowns, set alarms, import a calendar and share a link. Free, no account.">
+  <meta property="og:url" content="https://take-a-screenshot.one/countdown.html">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#380a20">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/favicon-16.png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/countdown.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Day counter">
+  <meta property="og:site_name" content="take a screenshot">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://take-a-screenshot.one/img/og-day-counter.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Day Counter: Free Countdown to Any Date">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-day-counter.png">
+  <meta name="twitter:image:alt" content="Day Counter: Free Countdown to Any Date">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
+  <link rel="stylesheet" href="/css/counter.css?v=23">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebApplication", "name": "Count the days to anything", "url": "https://take-a-screenshot.one/countdown.html", "description": "Count the days until a birthday, trip, exam or deadline. Save unlimited countdowns, set alarms, import a calendar and share a link. Free, no account.", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-day-counter.png"}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where are my countdowns saved?", "acceptedAnswer": {"@type": "Answer", "text": "In this browser, on this device. There is no account, so nobody else can see them. Clearing the browser’s data removes them, so save a backup now and then. Restore the same file on another phone or computer to move your list."}}, {"@type": "Question", "name": "Will the alarm ring when the page is closed?", "acceptedAnswer": {"@type": "Answer", "text": "No. A web page can ring only while it is open. For dates you cannot miss, tap Add to calendar. Your phone’s calendar app then reminds you, even if you never open this page again."}}, {"@type": "Question", "name": "Can I put it on my Home Screen?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as an app icon. On iPhone, tap Share in Safari, then Add to Home Screen. On Android, open the Chrome menu and choose Add to Home screen. It opens full size and works offline. A website cannot add a live widget. You can stand the phone up in full screen, save a wallpaper, or keep a small window on top on a computer."}}, {"@type": "Question", "name": "How do I import birthdays and holidays?", "acceptedAnswer": {"@type": "Answer", "text": "Export your calendar as an .ics file, then choose Import a calendar. In Google Calendar on a computer, open Settings, then Import & export. Google gives you a ZIP file, so open it first and choose the .ics file inside. The file is read on your device."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "All", "item": "https://take-a-screenshot.one/tools.html"}, {"@type": "ListItem", "position": 2, "name": "Day counter", "item": "https://take-a-screenshot.one/countdown.html"}]}
+  </script>
+</head>
+<body data-page="countdown">
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="/">take a <em>screenshot</em></a>
+      <nav class="menu" aria-label="Main menu">
+        <a href="tools.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="6"/><rect x="13" y="4" width="8" height="6"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg>All</a>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/></svg>Capture</summary><div class="drop">
+          <a href="/#capture">Take a screenshot online</a>
+          <a href="/">Windows</a>
+          <a href="mac.html">Mac</a>
+          <a href="ios.html">iPhone / iPad</a>
+          <a href="android.html">Android</a>
+          <a href="chromebook.html">Chromebook</a>
+          <a href="linux.html">Linux</a>
+          <a href="full-page-screenshot-chrome.html">Full page in Chrome</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8"/></svg>Screens</summary><div class="drop">
+          <a href="white-screen.html"><i style="background:#fff"></i>White screen</a>
+          <a href="white-screen.html#black"><i style="background:#000"></i>Black screen</a>
+          <a href="white-screen.html#red"><i style="background:#ff0000"></i>Red</a>
+          <a href="white-screen.html#green"><i style="background:#00ff00"></i>Green</a>
+          <a href="white-screen.html#blue"><i style="background:#0000ff"></i>Blue</a>
+          <a href="white-screen.html#yellow"><i style="background:#ffff00"></i>Yellow</a>
+          <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Pink</a>
+        </div></details>
+        <details class="is-here"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timers</summary><div class="drop">
+          <a href="countdown.html" aria-current="page">Day counter</a>
+          <a href="new-year-countdown.html">New Year countdown</a>
+          <a href="lunar-new-year-countdown.html">Lunar New Year countdown</a>
+        </div></details>
+      </nav>
+      <nav class="lang-nav" aria-label="Language">
+        <details><summary aria-label="Language: English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18"/></svg><span>English</span></summary><div class="drop">
+          <a href="/countdown.html" lang="en" hreflang="en" aria-current="true">English</a>
+          <a href="/vi/countdown.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+        </div></details>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="cd dc">
+        <div>
+          <nav class="crumbs" aria-label="Main menu"><a href="tools.html">All</a><span aria-hidden="true">/</span><span>Day counter</span></nav>
+          <h1>Count the days to anything</h1>
+          <p class="lede" style="margin-top:12px">Birthdays, trips, exams, deadlines. Save as many as you like. Free, with no account and no ads on the countdown.</p>
+        </div>
+        <div class="cd-tool">
+          <div class="stage" id="stage">
+            <div class="dc-emoji" aria-hidden="true"></div>
+            <div class="dc-name"></div>
+            <div class="clock" role="timer"></div>
+            <div class="dc-bar" hidden><i></i></div>
+            <div class="dc-date"></div>
+            <p class="stage-note" id="stage-note" hidden>Tap or press Esc to leave</p>
+            <a class="dc-credit" id="dc-credit" href="countdown.html" target="_blank" rel="noopener">take-a-screenshot.one</a>
+          </div>
+          <div class="rail">
+            <p class="dc-hint" id="dc-hint" hidden></p>
+            <div class="acts"><button type="button" class="btn" id="dc-save" hidden>Save to my list</button><button type="button" class="btn" id="dc-new">New countdown</button><button type="button" class="btn quiet" id="dc-full">Full screen</button></div>
+            <div class="dc-tools" id="dc-tools" hidden><button type="button" id="t-edit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></svg>Edit</button><button type="button" id="t-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"/></svg>Share</button><button type="button" id="t-cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Add to calendar</button><button type="button" id="t-pic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M4 18l6-6 4 4 2-2 4 4"/></svg>Picture</button><button type="button" id="t-float" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><rect x="12" y="12" width="7" height="6" rx="1"/></svg>Keep on top</button></div>
+            <p class="dc-note" id="dc-note" hidden></p>
+            <div class="dc-listbox" id="dc-listbox" hidden>
+              <h2>Your countdowns</h2>
+              <div class="dc-filters" id="dc-filters" hidden></div>
+              <ul class="dc-list" id="dc-list"></ul>
+              <p class="dc-empty" id="dc-empty" hidden></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="qa"><h2>Quick start</h2><div class="dc-ideas"><button type="button" data-idea="bday"><i style="background:#7d1541" aria-hidden="true">🎂</i>Birthday</button><button type="button" data-idea="trip"><i style="background:#16284f" aria-hidden="true">🧳</i>Trip</button><button type="button" data-idea="exam"><i style="background:#0f4a3c" aria-hidden="true">📝</i>Exam</button><button type="button" data-idea="xmas"><i style="background:#0f4a3c" aria-hidden="true">🎄</i>Christmas</button><button type="button" data-idea="ny"><i style="background:#16284f" aria-hidden="true">🎆</i>New Year</button><button type="button" data-idea="lny"><i style="background:#a81522" aria-hidden="true">🧧</i>Lunar New Year</button><button type="button" data-idea="val"><i style="background:#a81522" aria-hidden="true">💝</i>Valentine’s Day</button><button type="button" data-idea="women"><i style="background:#f0b7c4" aria-hidden="true">💐</i>Women’s Day</button></div></section>
+      <section class="qa"><h2>Your data</h2><div class="dc-data"><button type="button" class="btn quiet" id="dc-imp">Import a calendar</button><button type="button" class="btn quiet" id="dc-back" hidden>Save a backup</button><button type="button" class="btn quiet" id="dc-rest">Restore a backup</button><button type="button" class="btn quiet" id="dc-install" hidden>Install as an app</button></div></section>
+      <div class="cols">
+        <section class="qa"><h2>How to make a countdown</h2><ol class="steps"><li><span>Tap New countdown, then type a name and choose a date. Everything else is optional.</span></li><li><span>Pick how it shows: days, weeks, months, working days, or a percent of the wait.</span></li><li><span>Tap a countdown in the list to bring it to the big screen. Share it, add it to your calendar, or open it full screen.</span></li></ol><a class="video-frame yt" id="dc-yt" href="https://www.youtube.com/watch?v=bnb-6QBll1A" data-yt="bnb-6QBll1A" aria-label="Play the video: How to Count Down the Days to Any Date"><img src="https://i.ytimg.com/vi_webp/bnb-6QBll1A/hq720.webp" alt="" width="1280" height="720" loading="lazy"><svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12"/><path d="M27 14l18 10-18 10z"/></svg></a></section>
+        <section class="qa"><h2>Good to know</h2><ul class="faq-list"><li><strong>Where are my countdowns saved?</strong>In this browser, on this device. There is no account, so nobody else can see them. Clearing the browser’s data removes them, so save a backup now and then. Restore the same file on another phone or computer to move your list.</li><li><strong>Will the alarm ring when the page is closed?</strong>No. A web page can ring only while it is open. For dates you cannot miss, tap Add to calendar. Your phone’s calendar app then reminds you, even if you never open this page again.</li><li><strong>Can I put it on my Home Screen?</strong>Yes, as an app icon. On iPhone, tap Share in Safari, then Add to Home Screen. On Android, open the Chrome menu and choose Add to Home screen. It opens full size and works offline. A website cannot add a live widget. You can stand the phone up in full screen, save a wallpaper, or keep a small window on top on a computer.</li><li><strong>How do I import birthdays and holidays?</strong>Export your calendar as an .ics file, then choose Import a calendar. In Google Calendar on a computer, open Settings, then Import &amp; export. Google gives you a ZIP file, so open it first and choose the .ics file inside. The file is read on your device.</li></ul></section>
+      </div>
+      <nav class="more-grid qa" aria-label="All"><a href="new-year-countdown.html">New Year countdown</a><a href="lunar-new-year-countdown.html">Lunar New Year countdown</a><a href="tools.html">All</a></nav>
+
+      <dialog class="dc-dialog" id="dc-edit" aria-labelledby="dc-form-title"><form id="dc-form" novalidate>
+        <div class="dc-head"><h2 id="dc-form-title">New countdown</h2><button type="button" class="dc-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><div class="fields">
+          <label>Name<input type="text" id="f-name" maxlength="80" autocomplete="off" placeholder="Example: Mum’s birthday"></label>
+          <div class="dc-two"><label>Date<input type="date" id="f-date" min="1000-01-01" max="2999-12-31"></label><label>Time (optional)<input type="time" id="f-time"></label></div>
+          <div class="lab"><span id="l-emoji">Emoji</span><div class="dc-emojis" id="f-icons" role="group" aria-labelledby="l-emoji"><input type="text" id="f-emoji" maxlength="16" placeholder="+" autocomplete="off" aria-label="Emoji"><button type="button">🎂</button><button type="button">🎉</button><button type="button">🎁</button><button type="button">💍</button><button type="button">❤️</button><button type="button">💐</button><button type="button">👶</button><button type="button">🎓</button><button type="button">📝</button><button type="button">🎒</button><button type="button">💼</button><button type="button">💰</button><button type="button">✈️</button><button type="button">🧳</button><button type="button">🏖️</button><button type="button">🏕️</button><button type="button">🚗</button><button type="button">🏠</button><button type="button">🎄</button><button type="button">🎆</button><button type="button">🧧</button><button type="button">🌸</button><button type="button">🎃</button><button type="button">🏮</button><button type="button">🐣</button><button type="button">💝</button><button type="button">🎤</button><button type="button">🎵</button><button type="button">🎬</button><button type="button">⚽</button><button type="button">🏃</button><button type="button">🏆</button><button type="button">🎮</button><button type="button">📚</button><button type="button">🍽️</button><button type="button">☕</button><button type="button">🩺</button><button type="button">🐶</button><button type="button">🐱</button><button type="button">🌱</button><button type="button">⭐</button><button type="button">⏰</button><button type="button">📅</button><button type="button">🕯️</button><button type="button">🚭</button><button type="button">🇻🇳</button></div></div>
+          <div class="lab"><span id="l-color">Color</span><div class="dc-colors" role="group" aria-labelledby="l-color"><button type="button" data-color="#7d1541" aria-label="#7d1541" style="background:#7d1541"></button><button type="button" data-color="#16284f" aria-label="#16284f" style="background:#16284f"></button><button type="button" data-color="#0f4a3c" aria-label="#0f4a3c" style="background:#0f4a3c"></button><button type="button" data-color="#a81522" aria-label="#a81522" style="background:#a81522"></button><button type="button" data-color="#5b2a78" aria-label="#5b2a78" style="background:#5b2a78"></button><button type="button" data-color="#8a4b12" aria-label="#8a4b12" style="background:#8a4b12"></button><button type="button" data-color="#efe4d8" aria-label="#efe4d8" style="background:#efe4d8"></button><button type="button" data-color="#1a060f" aria-label="#1a060f" style="background:#1a060f"></button><button type="button" data-color="#f0b7c4" aria-label="#f0b7c4" style="background:#f0b7c4"></button><label class="own" title="Your own color"><input type="color" id="f-own" aria-label="Your own color"></label></div></div>
+          <label>Show as<select id="f-format"><option value="days">Days</option><option value="dhms">Days, hours, minutes, seconds</option><option value="wd">Weeks and days</option><option value="md">Months and days</option><option value="ymd">Years, months, days</option><option value="hours">Hours</option><option value="pct">Percent of the wait</option></select></label>
+          <div id="f-work-box"><label class="check"><input type="checkbox" id="f-work">Count working days only (Monday to Friday)</label></div>
+          <label>Repeat<select id="f-repeat"><option value="">Does not repeat</option><option value="daily">Every day</option><option value="weekly">Every week</option><option value="monthly">Every month</option><option value="yearly">Every year</option></select></label>
+          <div class="lab" role="group" aria-labelledby="l-remind"><span id="l-remind">Remind me</span><label class="check"><input type="checkbox" name="remind" value="0">On the day</label><label class="check"><input type="checkbox" name="remind" value="1">One day before</label><label class="check"><input type="checkbox" name="remind" value="7">One week before</label><p class="dc-help">At the time you set, or at 9:00 if there is no time.</p></div>
+          <details class="f-more" id="f-more"><summary>Tags, notes and more</summary><div class="fields">
+            <label>Tags, separated by commas<input type="text" id="f-tags" autocomplete="off" placeholder="Family, Work"></label>
+            <label>Notes<textarea id="f-note" maxlength="2000"></textarea></label>
+            <label id="f-after-box">After the day has passed<select id="f-after"><option value="archive">Move it to the archive</option><option value="up">Keep counting up</option></select></label>
+          </div></details>
+          <div class="f-tail" id="f-tail"><button type="button" class="btn quiet" id="f-arch" data-in="Move to archive" data-out="Move out of archive"></button><button type="button" class="btn quiet" id="f-delete">Delete</button></div>
+        </div></div>
+        <p class="dc-error" id="f-error" role="alert" hidden></p>
+        <div class="dc-foot"><button type="button" class="btn quiet" data-close>Cancel</button><button type="submit" class="btn">Save</button></div>
+      </form></dialog>
+
+      <dialog class="dc-dialog" id="dc-share" aria-labelledby="s-title">
+        <div class="dc-head"><h2 id="s-title">Share this countdown</h2><button type="button" class="dc-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><div class="dc-panel">
+          <p>Anyone with the link sees the same date. The countdown travels inside the link and is not stored on a server.</p>
+          <input type="text" id="s-link" readonly aria-label="Copy link">
+          <div class="dc-pair"><button type="button" class="btn" id="s-copy">Copy link</button><button type="button" class="btn quiet" id="s-send" hidden>Send</button></div>
+          <h3>Put it on your website</h3><p>Paste this code into a page or blog post.</p>
+          <textarea id="s-code" readonly aria-label="Copy code"></textarea>
+          <button type="button" class="btn quiet" id="s-copycode">Copy code</button>
+        </div></div>
+      </dialog>
+
+      <dialog class="dc-dialog" id="dc-pic" aria-labelledby="p-title">
+        <div class="dc-head"><h2 id="p-title">Save a picture</h2><button type="button" class="dc-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><div class="dc-panel"><p>The number on a picture does not change, so it shows the day it was made.</p><button type="button" class="btn" id="p-wall">Phone wallpaper</button><button type="button" class="btn quiet" id="p-square">Square for sharing</button></div></div>
+      </dialog>
+
+      <dialog class="dc-dialog" id="dc-import" aria-labelledby="imp-title">
+        <div class="dc-head"><h2 id="imp-title">Import a calendar</h2><button type="button" class="dc-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><p class="dc-help" id="imp-line"></p><ul id="imp-list"></ul></div>
+        <div class="dc-foot one"><button type="button" class="btn" id="imp-add"></button></div>
+      </dialog>
+
+      <dialog class="dc-dialog" id="dc-ring" aria-labelledby="ring-name"><div id="ring-emoji" aria-hidden="true"></div><p id="ring-name"></p><p id="ring-line"></p><button type="button" class="btn" id="ring-stop">Stop</button><button type="button" class="btn quiet" id="ring-snooze">Ring again in 5 minutes</button></dialog>
+      <input type="file" id="dc-file" hidden>
+      <div class="dc-toast" id="dc-toast" role="status" hidden></div>
+      <script type="application/json" id="dc-text">{"units": {"y": ["year", "years"], "mo": ["month", "months"], "w": ["week", "weeks"], "d": ["day", "days"], "wd": ["working day", "working days"], "h": ["hour", "hours"], "m": ["minute", "minutes"], "s": ["second", "seconds"], "p": ["of the wait is over", "of the wait is over"]}, "left": "left", "ago": "ago", "today": "Today", "now": "It is time", "demo": "An example. Add your own date.", "shared": "Someone shared this countdown with you.", "every": {"daily": "every day", "weekly": "every week", "monthly": "every month", "yearly": "every year"}, "add": "New countdown", "edit": "Edit countdown", "all": "All", "archive": "Archive", "empty": "Nothing here yet.", "emptyArchive": "Dates that have passed can move here on their own.", "copied": "Copied.", "copyFail": "Copying was blocked. Select the text and copy it.", "saved": "Saved.", "savedShared": "Saved to your list.", "deleted": "Deleted.", "undo": "Undo", "noStore": "This browser is blocking storage, so countdowns will be gone when you close the page.", "need": "Give it a name and a date.", "alarmOff": "Notifications are blocked. The alarm still rings while this page is open.", "noAlarm": "Add it to your calendar too, so it can remind you when this page is closed.", "icsNone": "No events were found in that file.", "icsZip": "That is a ZIP file. Open it first, then choose the .ics file inside.", "icsBad": "That file could not be read. Choose an .ics calendar file or a backup from this page.", "added": "{n} added.", "backup": "day-counter-backup", "d1": "Tomorrow", "d7": "In one week", "due": "Reminder", "pick": "{n} upcoming dates found. Choose the ones to add.", "addN": "Add {n}", "onpic": "days left on {d}", "holiday": {"xmas": "Christmas", "ny": "New Year", "lny": "Lunar New Year", "val": "Valentine’s Day", "women": "Women’s Day", "bday": "Birthday", "trip": "Trip", "exam": "Exam"}}</script>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <p>© 2026 take-a-screenshot.one. A shortcut guide.</p>
+    </div>
+  </footer>
+  <script src="/js/counter.js?v=23"></script>
+  <script src="/js/pwa.js?v=23"></script>
+</body>
+</html>

@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ar", "dateModified": "2026-12-02", "name": "كيف تلتقط لقطة شاشة على Chromebook", "description": "كيف تلتقط لقطة شاشة على Chromebook. اضغط Ctrl ثم مفتاح إظهار النوافذ. يحفظ Chrome OS الصورة في التنزيلات.", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "الشاشة كلها", "text": "اضغط Ctrl ثم إظهار النوافذ. يُحفظ PNG في التنزيلات."}, {"@type": "HowToStep", "name": "جزء", "text": "اضغط Ctrl مع Shift ثم إظهار النوافذ، ثم اسحب مستطيلًا."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ar", "dateModified": "2026-12-02", "name": "كيف تلتقط لقطة شاشة على Chromebook", "description": "كيف تلتقط لقطة شاشة على Chromebook. اضغط Ctrl ثم مفتاح إظهار النوافذ. يحفظ Chrome OS الصورة في التنزيلات.", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "الشاشة كلها", "text": "اضغط Ctrl ثم إظهار النوافذ. يُحفظ PNG في التنزيلات."}, {"@type": "HowToStep", "name": "جزء", "text": "اضغط Ctrl مع Shift ثم إظهار النوافذ، ثم اسحب مستطيلًا."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ar/chromebook.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف ألتقط الشاشة على Chromebook؟", "acceptedAnswer": {"@type": "Answer", "text": "اضغط Ctrl ثم مفتاح إظهار النوافذ. المفتاح في الصف العلوي ويبدو كمستطيل بخطوط بجانبه."}}, {"@type": "Question", "name": "كيف ألتقط جزءًا من شاشة Chromebook؟", "acceptedAnswer": {"@type": "Answer", "text": "اضغط Ctrl مع Shift ثم إظهار النوافذ، ثم اسحب مستطيلًا."}}, {"@type": "Question", "name": "أين يحفظ Chrome OS لقطات الشاشة؟", "acceptedAnswer": {"@type": "Answer", "text": "في مجلد التنزيلات. افتحه من تطبيق الملفات."}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="يبدو متصفحك مثل {name}. " data-open="افتح دليل {name}" data-android="Android" data-ios="iPhone أو iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="المسار"><a href="/ar/">دليل لقطة الشاشة</a><span aria-hidden="true">/</span><span>Chromebook</span></nav>
         <p class="eyebrow">Chromebook</p>
@@ -153,7 +154,6 @@
       <p>© 2026 take-a-screenshot.one. دليل اختصارات.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

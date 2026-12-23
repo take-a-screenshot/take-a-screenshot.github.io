@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "WebApplication", "name": "白屏", "url": "https://take-a-screenshot.one/zh/white-screen.html", "description": "用纯白、纯黑或任意颜色铺满屏幕。可以全屏显示，调节亮度和冷暖，或按屏幕尺寸保存 PNG。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "zh", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/"}}
+  {"@context": "https://schema.org", "@type": "WebApplication", "name": "白屏", "url": "https://take-a-screenshot.one/zh/white-screen.html", "description": "用纯白、纯黑或任意颜色铺满屏幕。可以全屏显示，调节亮度和冷暖，或按屏幕尺寸保存 PNG。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "zh", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-image.png"}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "怎样让整个屏幕变白？", "acceptedAnswer": {"@type": "Answer", "text": "点击本页的“全屏”，或按 F。白色会铺满屏幕，在浏览器允许时也会盖住浏览器栏。按 Esc 或点一下即可返回。"}}, {"@type": "Question", "name": "手机上能用吗？", "acceptedAnswer": {"@type": "Answer", "text": "能。轻点“全屏”，再轻点颜色区域即可退出。如果手机浏览器不支持真正的全屏，颜色会铺满页面，浏览器栏可能仍然可见。"}}, {"@type": "Question", "name": "白屏对 OLED 屏幕安全吗？", "acceptedAnswer": {"@type": "Answer", "text": "短时间检查没有问题。不要让静止的明亮画面在 OLED 屏上停留几个小时，因为像素老化不均可能留下印痕。当作灯用时，请调低亮度。"}}, {"@type": "Question", "name": "白屏能修复坏点吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能，它只能帮你找到坏点。在所有颜色下都是黑色的点，很可能是坏点。一直停在某种颜色的点，可能是卡住的像素。"}}, {"@type": "Question", "name": "我的颜色或图片会被上传吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。颜色由浏览器直接绘制，PNG 在你的设备上生成。"}}]}
@@ -223,6 +223,7 @@
               <tr><td>纯色背景</td><td>拍小物件时用任意颜色作背景，或下载 PNG 用作幻灯片背景或壁纸。</td></tr>
             </tbody>
           </table>
+          <p>查看<a href="how-to-use-white-screen.html">白屏的使用方法</a>，附视频。</p>
         </section>
 
         <section class="qa">
@@ -271,7 +272,7 @@
       <p>© 2026 take-a-screenshot.one. 快捷键指南。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/white-screen.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
+  <script src="/js/white-screen.js?v=23"></script>
 </body>
 </html>

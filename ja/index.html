@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-02", "name": "Windows でスクリーンショットを撮る方法", "description": "Windows と Windows ノートで画面を撮る方法。Windows キーと Shift を押しながら S を押します。Ctrl + V で貼り付けます。", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "範囲を撮る", "text": "Windows キーと Shift を押したまま S を押します。四角をドラッグします。Windows はそれをクリップボードにコピーします。"}, {"@type": "HowToStep", "name": "貼り付け", "text": "編集中の文書、メール、またはチャットで Ctrl を押したまま V を押します。"}, {"@type": "HowToStep", "name": "ファイルを保存", "text": "ペイントを開き、貼り付けて PNG か JPEG で保存します。または Windows と PrtScn を押し、画面全体をピクチャの Screenshots に保存します。"}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-23", "name": "Windows でスクリーンショットを撮る方法", "description": "Windows と Windows ノートで画面を撮る方法。Windows キーと Shift を押しながら S を押します。Ctrl + V で貼り付けます。", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "範囲を撮る", "text": "Windows キーと Shift を押したまま S を押します。四角をドラッグします。Windows はそれをクリップボードにコピーします。"}, {"@type": "HowToStep", "name": "貼り付け", "text": "編集中の文書、メール、またはチャットで Ctrl を押したまま V を押します。"}, {"@type": "HowToStep", "name": "ファイルを保存", "text": "ペイントを開き、貼り付けて PNG か JPEG で保存します。または Windows と PrtScn を押し、画面全体をピクチャの Screenshots に保存します。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ja/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Windows 11 で画面を撮るには？", "acceptedAnswer": {"@type": "Answer", "text": "Windows キーと Shift を押したまま S を押します。範囲をドラッグします。画像はクリップボードに入ります。"}}, {"@type": "Question", "name": "Windows はスクリーンショットをどこに保存しますか？", "acceptedAnswer": {"@type": "Answer", "text": "Win + PrtScn は PNG をピクチャ\\Screenshots に書きます。Windows 11 では、Snipping Tool の自動保存が有効なら、画像がファイルとしても保存されます。保存先は Snipping Tool の設定で確認できます。"}}, {"@type": "Question", "name": "スクリーンショットを貼り付けるには？", "acceptedAnswer": {"@type": "Answer", "text": "文書、メール、またはチャットをクリックし、Ctrl を押したまま V を押します。"}}]}
@@ -95,7 +95,7 @@
       </nav>
       <nav class="lang-nav" aria-label="言語">
         <details><summary aria-label="言語: 日本語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18"/></svg><span>日本語</span></summary><div class="drop">
-          <a href="/ja/" lang="en" hreflang="en">English</a>
+          <a href="/" lang="en" hreflang="en">English</a>
           <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
           <a href="/zh/" lang="zh" hreflang="zh">中文</a>
           <a href="/ja/" lang="ja" hreflang="ja" aria-current="true">日本語</a>
@@ -116,16 +116,17 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="このブラウザは {name} のようです。" data-open="{name} の案内を開く" data-android="Android" data-ios="iPhone または iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="経路"><a href="/ja/">スクリーンショット案内</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
         <h1>Windows でスクリーンショットを撮る方法</h1>
         <p class="lede">Windows で画面を撮るには、Windows キーと Shift を押したまま S を押します。ほしい範囲をドラッグします。Windows はその画像をクリップボードにコピーし、すぐ貼り付けられます。</p>
-        <p class="updated">2026年12月2日更新。</p>
+        <p class="updated">2026年12月23日更新。</p>
         <section class="qa" id="capture">
           <p class="eyebrow">オンライン</p>
           <h2>オンラインで画面を撮る</h2>
-          <p>この道具はブラウザの中で、オンラインで画面を撮ります。画面、ウィンドウ、またはタブを選びます。背景とカウントダウンを足して、PNG、JPEG、WEBP で保存できます。画像はこのブラウザに残り、アップロードされません。</p>
+          <p>この道具はブラウザの中で、オンラインで画面を撮ります。画面、ウィンドウ、またはタブを選びます。背景とカウントダウンを足して、PNG、JPEG、WEBP で保存できます。画像はこのブラウザに残り、アップロードされません。 <a href="#about-the-tool">使い方</a></p>
           <p>Windows のパソコンで撮るときは、<a href="#windows-pc">下のショートカット</a>を見てください。</p>
           <div class="capture-stage" id="capture-stage">
             <video id="capture-video" autoplay muted playsinline></video>
@@ -170,15 +171,13 @@
           <figcaption>Win + Shift + S は範囲を選び、クリップボードにコピーします。</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Windows でスクリーンショット：Win + Shift + S で Snipping Tool が開きます。">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-windows.webp"><img loading="lazy" src="/img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Windows でスクリーンショット：Win + Shift + S で Snipping Tool が開きます。"></picture>
           <figcaption>Win + Shift + S は Snipping Tool を開き、画面の一部を切り取れます。</figcaption>
         </figure>
         <section class="qa">
           <h2>Windows 11 でスクリーンショットを撮る方法</h2>
           <p>同じキーに、Snipping Tool の新しい道具を足したものです。1 分もかかりません。</p>
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/eQfMzMl7Zig" title="How to Screenshot on Windows 11" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-          </div>
+          <a class="video-frame yt" href="https://www.youtube.com/watch?v=eQfMzMl7Zig" data-yt="eQfMzMl7Zig" aria-label="How to Screenshot on Windows 11"><img src="https://i.ytimg.com/vi_webp/eQfMzMl7Zig/hq720.webp" alt="" width="1280" height="720" loading="lazy"><svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12"/><path d="M27 14l18 10-18 10z"/></svg></a>
           <p><a href="https://www.youtube.com/watch?v=eQfMzMl7Zig">YouTube で見る</a></p>
         </section>
         <div class="hero-keys">
@@ -209,20 +208,34 @@
             <tr><td>Win + PrtScn</td><td>画面全体をファイルとしてピクチャ\Screenshots に保存します。</td></tr>
           </tbody></table>
         <figure class="guide-figure">
-          <img src="/img/print-screen-key-desktop-keyboard.jpg" width="1200" height="900" loading="lazy" alt="デスクトップ用キーボードで丸を付けた Print Screen キー。F12 の右側。">
+          <picture><source type="image/webp" srcset="/img/print-screen-key-desktop-keyboard.webp"><img src="/img/print-screen-key-desktop-keyboard.jpg" width="1200" height="900" loading="lazy" alt="デスクトップ用キーボードで丸を付けた Print Screen キー。F12 の右側。"></picture>
           <figcaption>デスクトップ用キーボードでは、Print Screen は F12 の右、Scroll Lock の隣にあります。</figcaption>
         </figure>
         </section>
         <section class="qa"><h2>これ専用のアプリはありますか？</h2><p>あります。Windows キーを押し、<strong>Snipping Tool</strong> と入力して開きます。そこから範囲、ウィンドウ、画面全体を撮れ、短い動画も録れます。Win + Shift + S は同じ道具をキーボードから開いたものです。</p><p>Xbox Game Bar でもウィンドウを録れます。Win と Alt を押したまま R を押します。これは録画で、静止画ではありません。</p></section>
         <section class="qa"><h2>ノートでスクリーンショットを撮る方法</h2>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="Windows ノートでのスクリーンショット。">
+          <img loading="lazy" src="/img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="Windows ノートでのスクリーンショット。">
           <figcaption>Windows のノートも同じ Win + Shift + S です。</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/print-screen-key-laptop.jpg" width="1200" height="900" loading="lazy" alt="ノートパソコンのキーボードで丸を付けた PrtSc キー。Insert と Delete の間。">
+          <picture><source type="image/webp" srcset="/img/print-screen-key-laptop.webp"><img src="/img/print-screen-key-laptop.jpg" width="1200" height="900" loading="lazy" alt="ノートパソコンのキーボードで丸を付けた PrtSc キー。Insert と Delete の間。"></picture>
           <figcaption>このノートパソコンでは PrtSc と書かれています。最上段の Insert と Delete の間にあります。</figcaption>
         </figure><p>Windows のノートは同じキーです。Windows キーと Shift を押したまま S を押します。Print Screen が何もしないときは、ファンクションキーと共用のことがあるので Fn も押します。MacBook は別のショートカットです。<a href="mac.html">Mac で画面を撮る方法</a>を見てください。</p></section>
+        <section class="qa" id="about-the-tool">
+          <h2>オンラインのスクリーンショットツールとは？</h2>
+          <p>パソコンのブラウザで動く無料のツールです。インストールもアカウント作成もいりません。画面、ウィンドウ、タブのどれか1つを撮り、画像をダウンロードしたり貼り付けたりできます。</p>
+          <p><a href="#capture">ツールを開いて</a>、次の手順で使います。</p>
+          <ol class="steps">
+            <li><span><strong>撮る対象を選ぶ</strong>を押し、画面、ウィンドウ、またはタブを選びます。先にブラウザが許可を求めます。</span></li>
+            <li><span>ライブ表示を確認します。必要なら、背景、最大10秒のカウントダウン、画像形式を設定します。</span></li>
+            <li><span><strong>撮影</strong>を押し、<strong>ダウンロード</strong>または<strong>コピー</strong>を選びます。</span></li>
+          </ol>
+          <p>アプリを入れられないとき、Print Screen キーが効かないとき、画像に色つきの背景を付けたいときに便利です。画面の一部だけなら Win + Shift + S のほうが早いです。このツールは選んだ対象全体を撮り、切り抜きはできません。</p>
+          <p>文字やメニューには、文字がくっきり残る PNG を選びます。写真なら JPEG や WEBP のほうが、たいていファイルが小さくなります。この2つでコピーできないときは、PNG に変えるかダウンロードしてください。</p>
+          <p>画像はお使いのパソコンで作られ、アップロードされません。サイトには残らないので、ページを閉じる前にダウンロードしてください。</p>
+          <p>スマートフォンのブラウザでは、ふつうサイトから画面を撮れません。スマートフォンでは本体のボタンを使います。<a href="ios.html">iPhone と iPad のガイド</a>または <a href="android.html">Android のガイド</a>をご覧ください。保護された動画は黒く写ることがあります。</p>
+        </section>
         <section class="qa">
           <h2>短い答え</h2>
           <ul class="faq-list">
@@ -250,8 +263,7 @@
       <p>© 2026 take-a-screenshot.one. ショートカットの案内です。</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=21"></script>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/capture.js?v=23"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

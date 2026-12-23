@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ko", "dateModified": "2026-12-02", "name": "iPhone에서 스크린샷 찍는 방법", "description": "iPhone에서 화면을 찍는 방법. 측면 버튼과 음량 올리기를 함께 누른 뒤 바로 뗍니다. 사진은 사진 앱에 저장됩니다.", "image": "https://take-a-screenshot.one/img/ios.svg", "step": [{"@type": "HowToStep", "name": "홈 없는 iPhone", "text": "측면 버튼과 음량 올리기를 함께 누른 뒤 바로 뗍니다."}, {"@type": "HowToStep", "name": "홈 있는 iPhone", "text": "측면 버튼과 홈을 함께 누른 뒤 뗍니다."}, {"@type": "HowToStep", "name": "사진 찾기", "text": "사진을 열고 Screenshots로 들어갑니다."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ko", "dateModified": "2026-12-02", "name": "iPhone에서 스크린샷 찍는 방법", "description": "iPhone에서 화면을 찍는 방법. 측면 버튼과 음량 올리기를 함께 누른 뒤 바로 뗍니다. 사진은 사진 앱에 저장됩니다.", "image": "https://take-a-screenshot.one/img/ios.svg", "step": [{"@type": "HowToStep", "name": "홈 없는 iPhone", "text": "측면 버튼과 음량 올리기를 함께 누른 뒤 바로 뗍니다."}, {"@type": "HowToStep", "name": "홈 있는 iPhone", "text": "측면 버튼과 홈을 함께 누른 뒤 뗍니다."}, {"@type": "HowToStep", "name": "사진 찾기", "text": "사진을 열고 Screenshots로 들어갑니다."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ko/ios.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "홈 버튼이 없는 iPhone을 찍으려면?", "acceptedAnswer": {"@type": "Answer", "text": "측면 버튼과 음량 올리기를 함께 누른 뒤 둘을 바로 뗍니다."}}, {"@type": "Question", "name": "홈 버튼이 있는 iPhone을 찍으려면?", "acceptedAnswer": {"@type": "Answer", "text": "측면 버튼과 홈 버튼을 함께 누른 뒤 뗍니다."}}, {"@type": "Question", "name": "iPhone은 스크린샷을 어디에 저장하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사진 앱의 Screenshots 앨범과 최근 항목입니다."}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="이 브라우저는 {name}처럼 보입니다. " data-open="{name} 안내 열기" data-android="Android" data-ios="iPhone 또는 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="경로"><a href="/ko/">스크린샷 안내</a><span aria-hidden="true">/</span><span>iOS / iPadOS</span></nav>
         <p class="eyebrow">iOS / iPadOS</p>
@@ -155,7 +156,6 @@
       <p>© 2026 take-a-screenshot.one. 단축키 안내입니다.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

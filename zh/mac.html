@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-02", "name": "如何在 Mac 上截图", "description": "如何在 Mac 和 MacBook 上截图。同时按下 Shift、Command 和 3。PNG 会保存到桌面。", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "整个屏幕", "text": "同时按下 Shift、Command 和 3，然后松开。PNG 保存到桌面。"}, {"@type": "HowToStep", "name": "一部分", "text": "按 Shift、Command 和 4，拖动后松开。"}, {"@type": "HowToStep", "name": "一个窗口", "text": "按 Shift、Command 和 4，再按空格，然后点击窗口。"}, {"@type": "HowToStep", "name": "剪贴板", "text": "在快捷键里加上 Control，再用 Command + V 粘贴。"}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-02", "name": "如何在 Mac 上截图", "description": "如何在 Mac 和 MacBook 上截图。同时按下 Shift、Command 和 3。PNG 会保存到桌面。", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "整个屏幕", "text": "同时按下 Shift、Command 和 3，然后松开。PNG 保存到桌面。"}, {"@type": "HowToStep", "name": "一部分", "text": "按 Shift、Command 和 4，拖动后松开。"}, {"@type": "HowToStep", "name": "一个窗口", "text": "按 Shift、Command 和 4，再按空格，然后点击窗口。"}, {"@type": "HowToStep", "name": "剪贴板", "text": "在快捷键里加上 Control，再用 Command + V 粘贴。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/zh/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "如何在 Mac 上截图？", "acceptedAnswer": {"@type": "Answer", "text": "同时按下 Shift、Command 和 3，然后松开。PNG 的名称是 Screen Shot 加上日期和时间，并保存到桌面。"}}, {"@type": "Question", "name": "如何在 Mac 上录屏？", "acceptedAnswer": {"@type": "Answer", "text": "按 Shift、Command 和 5。选择录制，再从菜单栏停止。"}}, {"@type": "Question", "name": "怎样截 Mac 屏幕的一部分？", "acceptedAnswer": {"@type": "Answer", "text": "按 Shift、Command 和 4，拖动后松开。拖动时按住空格可以移动方框。"}}, {"@type": "Question", "name": "怎样截一个窗口？", "acceptedAnswer": {"@type": "Answer", "text": "按 Shift、Command 和 4，再按空格，然后点击。点击时按住 Option 可以去掉阴影。"}}, {"@type": "Question", "name": "怎样复制 Mac 截图而不是保存文件？", "acceptedAnswer": {"@type": "Answer", "text": "在快捷键里加上 Control，或按住 Control 点缩略图并选择 Save to Clipboard。用 Command + V 粘贴。"}}, {"@type": "Question", "name": "如果不想用键盘快捷键？", "acceptedAnswer": {"@type": "Answer", "text": "在 Word、Excel 或 PowerPoint 里用插入，然后截图。在早于 Mojave 的 Mac 上，实用工具里的 Grab 是另一个内置工具，文件要自己保存。Lightshot 是单独的免费应用，菜单栏上有羽毛图标。"}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="你的浏览器看起来像 {name}。" data-open="打开 {name} 指南" data-android="Android" data-ios="iPhone 或 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="路径"><a href="/zh/">截图指南</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
@@ -127,7 +128,7 @@
           <figcaption>Shift + Command + 3 会截取每一块屏幕。Apple 的按键图在 <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>。</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="如何在 Mac 上截图：同时按下 Shift、Command 和 3。">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-a-mac.webp"><img loading="lazy" src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="如何在 Mac 上截图：同时按下 Shift、Command 和 3。"></picture>
           <figcaption>同时按下 Shift、Command 和 3，PNG 会保存到桌面。</figcaption>
         </figure>
         <div class="hero-keys">
@@ -182,7 +183,6 @@
       <p>© 2026 take-a-screenshot.one. 快捷键指南。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

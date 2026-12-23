@@ -51,10 +51,10 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "de", "dateModified": "2026-12-02", "name": "So machst du einen Screenshot auf einem Mac", "description": "So machst du einen Screenshot auf einem Mac oder MacBook. Drücke zusammen Shift, Command und 3. Die PNG landet auf dem Schreibtisch.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Ganzer Bildschirm", "text": "Drücke zusammen Shift, Command und 3, dann loslassen. Die PNG wird auf dem Schreibtisch gespeichert."}, {"@type": "HowToStep", "name": "Ein Teil", "text": "Drücke Shift, Command und 4, ziehe und lass los."}, {"@type": "HowToStep", "name": "Ein Fenster", "text": "Drücke Shift, Command und 4, dann die Leertaste, und klicke das Fenster."}, {"@type": "HowToStep", "name": "Zwischenablage", "text": "Füge Control zum Kürzel hinzu und füge mit Command + V ein."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "de", "dateModified": "2026-12-02", "name": "So machst du einen Screenshot auf einem Mac", "description": "So machst du einen Screenshot auf einem Mac oder MacBook. Drücke zusammen Shift, Command und 3. Die PNG landet auf dem Schreibtisch.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Ganzer Bildschirm", "text": "Drücke zusammen Shift, Command und 3, dann loslassen. Die PNG wird auf dem Schreibtisch gespeichert."}, {"@type": "HowToStep", "name": "Ein Teil", "text": "Drücke Shift, Command und 4, ziehe und lass los."}, {"@type": "HowToStep", "name": "Ein Fenster", "text": "Drücke Shift, Command und 4, dann die Leertaste, und klicke das Fenster."}, {"@type": "HowToStep", "name": "Zwischenablage", "text": "Füge Control zum Kürzel hinzu und füge mit Command + V ein."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/de/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie mache ich einen Screenshot auf einem Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Drücke zusammen Shift, Command und 3, dann loslassen. Die PNG heißt Screen Shot plus Datum und Uhrzeit und wird auf dem Schreibtisch gespeichert."}}, {"@type": "Question", "name": "Wie nehme ich den Bildschirm auf einem Mac auf?", "acceptedAnswer": {"@type": "Answer", "text": "Drücke Shift, Command und 5. Wähle Aufnehmen und stoppe über die Menüleiste."}}, {"@type": "Question", "name": "Wie fotografiere ich einen Teil des Mac-Bildschirms?", "acceptedAnswer": {"@type": "Answer", "text": "Drücke Shift, Command und 4, ziehe und lass los. Halte die Leertaste beim Ziehen, um den Rahmen zu verschieben."}}, {"@type": "Question", "name": "Wie fotografiere ich ein Fenster?", "acceptedAnswer": {"@type": "Answer", "text": "Drücke Shift, Command und 4, dann die Leertaste, und klicke. Halte Option beim Klicken, um den Schatten wegzulassen."}}, {"@type": "Question", "name": "Wie kopiere ich einen Mac-Screenshot statt eine Datei zu speichern?", "acceptedAnswer": {"@type": "Answer", "text": "Füge Control zum Kürzel hinzu, oder Control-klicke die Miniatur und wähle Save to Clipboard. Einfügen mit Command + V."}}, {"@type": "Question", "name": "Was, wenn ich das Tastenkürzel nicht will?", "acceptedAnswer": {"@type": "Answer", "text": "In Word, Excel oder PowerPoint nutze Einfügen, dann Screenshot. Auf einem Mac älter als Mojave ist Grab unter Dienstprogramme ein weiteres eingebautes Werkzeug, und du speicherst die Datei selbst. Lightshot ist eine eigene kostenlose App mit einem Feder-Symbol in der Menüleiste."}}]}
@@ -115,6 +115,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Dein Browser sieht aus wie {name}. " data-open="Anleitung für {name} öffnen" data-android="Android" data-ios="iPhone oder iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Pfad"><a href="/de/">Screenshot-Anleitungen</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
@@ -126,7 +127,7 @@
           <figcaption>Shift + Command + 3 nimmt jeden Bildschirm auf. Apples Tastenskizze steht auf <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Screenshot auf einem Mac: Shift, Command und 3 zusammen drücken.">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-a-mac.webp"><img loading="lazy" src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Screenshot auf einem Mac: Shift, Command und 3 zusammen drücken."></picture>
           <figcaption>Shift, Command und 3 zusammen speichern ein PNG auf dem Schreibtisch.</figcaption>
         </figure>
         <div class="hero-keys">
@@ -181,7 +182,6 @@
       <p>© 2026 take-a-screenshot.one. Eine Anleitung für Tastenkürzel.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function () {
+      var box = null;
+      try { box = sessionStorage; } catch (err) {}
+      if (/[?&]embed\b/.test(location.search)) { document.documentElement.classList.add("embed"); box = null; }
+      if (location.hash.slice(0, 3) === "#e=") {
+        window.sharedCountdown = location.hash.slice(3);
+        if (box) box.setItem("shared-countdown", window.sharedCountdown);
+        history.replaceState(null, "", location.pathname + location.search);
+      } else if (box) window.sharedCountdown = box.getItem("shared-countdown") || "";
+    })();
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSVHG6HT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đếm Ngày Online: Đếm Ngược Đến Ngày Bất Kỳ, Miễn Phí</title>
+  <meta name="description" content="Còn bao nhiêu ngày đến sinh nhật, chuyến đi, kỳ thi hay hạn chót. Lưu không giới hạn, đặt báo thức, nhập lịch, gửi link. Miễn phí, không cần tài khoản.">
+  <link rel="canonical" href="https://take-a-screenshot.one/vi/countdown.html">
+  <link rel="alternate" hreflang="en" href="https://take-a-screenshot.one/countdown.html">
+  <link rel="alternate" hreflang="vi" href="https://take-a-screenshot.one/vi/countdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://take-a-screenshot.one/countdown.html">
+  <meta property="og:title" content="Đếm Ngày Online: Đếm Ngược Đến Ngày Bất Kỳ, Miễn Phí">
+  <meta property="og:description" content="Còn bao nhiêu ngày đến sinh nhật, chuyến đi, kỳ thi hay hạn chót. Lưu không giới hạn, đặt báo thức, nhập lịch, gửi link. Miễn phí, không cần tài khoản.">
+  <meta property="og:url" content="https://take-a-screenshot.one/vi/countdown.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="take a screenshot">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:image" content="https://take-a-screenshot.one/img/og-day-counter.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Đếm Ngày Online: Đếm Ngược Đến Ngày Bất Kỳ, Miễn Phí">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-day-counter.png">
+  <meta name="twitter:image:alt" content="Đếm Ngày Online: Đếm Ngược Đến Ngày Bất Kỳ, Miễn Phí">
+  <meta name="theme-color" content="#380a20">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/countdown-vi.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
+  <link rel="stylesheet" href="/css/counter.css?v=23">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebApplication", "name": "Đếm ngày đến điều bạn mong", "url": "https://take-a-screenshot.one/vi/countdown.html", "description": "Còn bao nhiêu ngày đến sinh nhật, chuyến đi, kỳ thi hay hạn chót. Lưu không giới hạn, đặt báo thức, nhập lịch, gửi link. Miễn phí, không cần tài khoản.", "inLanguage": "vi", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-day-counter.png"}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Danh sách được lưu ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Trong trình duyệt này, trên máy này. Không có tài khoản nên người khác không xem được. Xóa dữ liệu trình duyệt sẽ mất danh sách, vì vậy thỉnh thoảng bạn nên sao lưu. Muốn chuyển sang máy khác, hãy khôi phục từ tệp sao lưu đó."}}, {"@type": "Question", "name": "Đóng trang rồi báo thức có kêu không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Trang web chỉ kêu được khi đang mở. Với ngày không được quên, hãy bấm Thêm vào lịch. Ứng dụng lịch trên điện thoại sẽ nhắc bạn, kể cả khi bạn không mở lại trang này."}}, {"@type": "Question", "name": "Có đưa ra màn hình chính được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được, dưới dạng biểu tượng ứng dụng. Trên iPhone, bấm Chia sẻ trong Safari rồi chọn Thêm vào Màn hình chính. Trên Android, mở menu của Chrome rồi chọn Thêm vào màn hình chính. Trang mở như ứng dụng và dùng được khi không có mạng. Trang web không tạo được widget tự chạy số. Bạn có thể dựng điện thoại ở chế độ toàn màn hình, lưu hình nền, hoặc dùng cửa sổ nổi trên máy tính."}}, {"@type": "Question", "name": "Làm sao nhập sinh nhật và ngày lễ?", "acceptedAnswer": {"@type": "Answer", "text": "Xuất lịch của bạn thành tệp .ics, rồi bấm Nhập từ lịch. Với Google Lịch trên máy tính, mở Cài đặt rồi chọn Nhập và xuất. Google trả về tệp ZIP, bạn giải nén rồi chọn tệp .ics bên trong. Tệp chỉ được đọc trên máy của bạn."}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tất cả", "item": "https://take-a-screenshot.one/vi/tools.html"}, {"@type": "ListItem", "position": 2, "name": "Đếm ngày", "item": "https://take-a-screenshot.one/vi/countdown.html"}]}
+  </script>
+</head>
+<body data-page="countdown">
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="/vi/">take a <em>screenshot</em></a>
+      <nav class="menu" aria-label="Menu chính">
+        <a href="tools.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="6"/><rect x="13" y="4" width="8" height="6"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg>Tất cả</a>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/></svg>Chụp</summary><div class="drop">
+          <a href="/vi/#capture">Chụp màn hình trực tuyến</a>
+          <a href="/vi/">Windows</a>
+          <a href="mac.html">Mac</a>
+          <a href="ios.html">iPhone / iPad</a>
+          <a href="android.html">Android</a>
+          <a href="chromebook.html">Chromebook</a>
+          <a href="linux.html">Linux</a>
+        </div></details>
+        <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8"/></svg>Màn hình</summary><div class="drop">
+          <a href="white-screen.html"><i style="background:#fff"></i>Màn hình trắng</a>
+          <a href="white-screen.html#black"><i style="background:#000"></i>Màn hình đen</a>
+          <a href="white-screen.html#red"><i style="background:#ff0000"></i>Đỏ</a>
+          <a href="white-screen.html#green"><i style="background:#00ff00"></i>Xanh lá</a>
+          <a href="white-screen.html#blue"><i style="background:#0000ff"></i>Xanh dương</a>
+          <a href="white-screen.html#yellow"><i style="background:#ffff00"></i>Vàng</a>
+          <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Hồng</a>
+        </div></details>
+        <details class="is-here"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Đếm giờ</summary><div class="drop">
+          <a href="countdown.html" aria-current="page">Đếm ngày</a>
+          <a href="new-year-countdown.html">Đếm ngược năm mới</a>
+          <a href="lunar-new-year-countdown.html">Đếm ngược Tết</a>
+        </div></details>
+      </nav>
+      <nav class="lang-nav" aria-label="Ngôn ngữ">
+        <details><summary aria-label="Ngôn ngữ: Tiếng Việt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18"/></svg><span>Tiếng Việt</span></summary><div class="drop">
+          <a href="/countdown.html" lang="en" hreflang="en">English</a>
+          <a href="/vi/countdown.html" lang="vi" hreflang="vi" aria-current="true">Tiếng Việt</a>
+        </div></details>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <div class="cd dc">
+        <div>
+          <nav class="crumbs" aria-label="Menu chính"><a href="tools.html">Tất cả</a><span aria-hidden="true">/</span><span>Đếm ngày</span></nav>
+          <h1>Đếm ngày đến điều bạn mong</h1>
+          <p class="lede" style="margin-top:12px">Sinh nhật, chuyến đi, kỳ thi, hạn chót. Lưu bao nhiêu cũng được. Miễn phí, không cần tài khoản, không quảng cáo trên đồng hồ.</p>
+        </div>
+        <div class="cd-tool">
+          <div class="stage" id="stage">
+            <div class="dc-emoji" aria-hidden="true"></div>
+            <div class="dc-name"></div>
+            <div class="clock" role="timer"></div>
+            <div class="dc-bar" hidden><i></i></div>
+            <div class="dc-date"></div>
+            <p class="stage-note" id="stage-note" hidden>Chạm hoặc bấm Esc để thoát</p>
+            <a class="dc-credit" id="dc-credit" href="countdown.html" target="_blank" rel="noopener">take-a-screenshot.one</a>
+          </div>
+          <div class="rail">
+            <p class="dc-hint" id="dc-hint" hidden></p>
+            <div class="acts"><button type="button" class="btn" id="dc-save" hidden>Lưu vào danh sách</button><button type="button" class="btn" id="dc-new">Thêm ngày mới</button><button type="button" class="btn quiet" id="dc-full">Toàn màn hình</button></div>
+            <div class="dc-tools" id="dc-tools" hidden><button type="button" id="t-edit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></svg>Sửa</button><button type="button" id="t-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"/></svg>Chia sẻ</button><button type="button" id="t-cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Thêm vào lịch</button><button type="button" id="t-pic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M4 18l6-6 4 4 2-2 4 4"/></svg>Lưu ảnh</button><button type="button" id="t-float" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><rect x="12" y="12" width="7" height="6" rx="1"/></svg>Cửa sổ nổi</button></div>
+            <p class="dc-note" id="dc-note" hidden></p>
+            <div class="dc-listbox" id="dc-listbox" hidden>
+              <h2>Danh sách của bạn</h2>
+              <div class="dc-filters" id="dc-filters" hidden></div>
+              <ul class="dc-list" id="dc-list"></ul>
+              <p class="dc-empty" id="dc-empty" hidden></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="qa"><h2>Chọn nhanh</h2><div class="dc-ideas"><button type="button" data-idea="bday"><i style="background:#7d1541" aria-hidden="true">🎂</i>Sinh nhật</button><button type="button" data-idea="trip"><i style="background:#16284f" aria-hidden="true">🧳</i>Chuyến đi</button><button type="button" data-idea="exam"><i style="background:#0f4a3c" aria-hidden="true">📝</i>Kỳ thi</button><button type="button" data-idea="xmas"><i style="background:#0f4a3c" aria-hidden="true">🎄</i>Giáng sinh</button><button type="button" data-idea="ny"><i style="background:#16284f" aria-hidden="true">🎆</i>Năm mới</button><button type="button" data-idea="lny"><i style="background:#a81522" aria-hidden="true">🧧</i>Tết Nguyên Đán</button><button type="button" data-idea="val"><i style="background:#a81522" aria-hidden="true">💝</i>Valentine</button><button type="button" data-idea="women"><i style="background:#f0b7c4" aria-hidden="true">💐</i>Quốc tế Phụ nữ</button></div></section>
+      <section class="qa"><h2>Dữ liệu của bạn</h2><div class="dc-data"><button type="button" class="btn quiet" id="dc-imp">Nhập từ lịch</button><button type="button" class="btn quiet" id="dc-back" hidden>Sao lưu</button><button type="button" class="btn quiet" id="dc-rest">Khôi phục</button><button type="button" class="btn quiet" id="dc-install" hidden>Cài như ứng dụng</button></div></section>
+      <div class="cols">
+        <section class="qa"><h2>Cách tạo đồng hồ đếm ngày</h2><ol class="steps"><li><span>Bấm Thêm ngày mới, nhập tên và chọn ngày. Các mục còn lại không bắt buộc.</span></li><li><span>Chọn cách hiển thị: số ngày, tuần, tháng, ngày làm việc hoặc phần trăm chặng chờ.</span></li><li><span>Chạm một mục trong danh sách để đưa lên màn hình lớn. Sau đó chia sẻ, thêm vào lịch hoặc mở toàn màn hình.</span></li></ol><a class="video-frame yt" id="dc-yt" href="https://www.youtube.com/watch?v=bnb-6QBll1A" data-yt="bnb-6QBll1A" aria-label="Phát video hướng dẫn (tiếng Anh)"><img src="https://i.ytimg.com/vi_webp/bnb-6QBll1A/hq720.webp" alt="" width="1280" height="720" loading="lazy"><svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12"/><path d="M27 14l18 10-18 10z"/></svg></a></section>
+        <section class="qa"><h2>Cần biết thêm</h2><ul class="faq-list"><li><strong>Danh sách được lưu ở đâu?</strong>Trong trình duyệt này, trên máy này. Không có tài khoản nên người khác không xem được. Xóa dữ liệu trình duyệt sẽ mất danh sách, vì vậy thỉnh thoảng bạn nên sao lưu. Muốn chuyển sang máy khác, hãy khôi phục từ tệp sao lưu đó.</li><li><strong>Đóng trang rồi báo thức có kêu không?</strong>Không. Trang web chỉ kêu được khi đang mở. Với ngày không được quên, hãy bấm Thêm vào lịch. Ứng dụng lịch trên điện thoại sẽ nhắc bạn, kể cả khi bạn không mở lại trang này.</li><li><strong>Có đưa ra màn hình chính được không?</strong>Được, dưới dạng biểu tượng ứng dụng. Trên iPhone, bấm Chia sẻ trong Safari rồi chọn Thêm vào Màn hình chính. Trên Android, mở menu của Chrome rồi chọn Thêm vào màn hình chính. Trang mở như ứng dụng và dùng được khi không có mạng. Trang web không tạo được widget tự chạy số. Bạn có thể dựng điện thoại ở chế độ toàn màn hình, lưu hình nền, hoặc dùng cửa sổ nổi trên máy tính.</li><li><strong>Làm sao nhập sinh nhật và ngày lễ?</strong>Xuất lịch của bạn thành tệp .ics, rồi bấm Nhập từ lịch. Với Google Lịch trên máy tính, mở Cài đặt rồi chọn Nhập và xuất. Google trả về tệp ZIP, bạn giải nén rồi chọn tệp .ics bên trong. Tệp chỉ được đọc trên máy của bạn.</li></ul></section>
+      </div>
+      <nav class="more-grid qa" aria-label="Tất cả"><a href="new-year-countdown.html">Đếm ngược năm mới</a><a href="lunar-new-year-countdown.html">Đếm ngược Tết</a><a href="tools.html">Tất cả</a></nav>
+
+      <dialog class="dc-dialog" id="dc-edit" aria-labelledby="dc-form-title"><form id="dc-form" novalidate>
+        <div class="dc-head"><h2 id="dc-form-title">Thêm ngày mới</h2><button type="button" class="dc-x" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><div class="fields">
+          <label>Tên<input type="text" id="f-name" maxlength="80" autocomplete="off" placeholder="Ví dụ: Sinh nhật mẹ"></label>
+          <div class="dc-two"><label>Ngày<input type="date" id="f-date" min="1000-01-01" max="2999-12-31"></label><label>Giờ (không bắt buộc)<input type="time" id="f-time"></label></div>
+          <div class="lab"><span id="l-emoji">Biểu tượng</span><div class="dc-emojis" id="f-icons" role="group" aria-labelledby="l-emoji"><input type="text" id="f-emoji" maxlength="16" placeholder="+" autocomplete="off" aria-label="Biểu tượng"><button type="button">🎂</button><button type="button">🎉</button><button type="button">🎁</button><button type="button">💍</button><button type="button">❤️</button><button type="button">💐</button><button type="button">👶</button><button type="button">🎓</button><button type="button">📝</button><button type="button">🎒</button><button type="button">💼</button><button type="button">💰</button><button type="button">✈️</button><button type="button">🧳</button><button type="button">🏖️</button><button type="button">🏕️</button><button type="button">🚗</button><button type="button">🏠</button><button type="button">🎄</button><button type="button">🎆</button><button type="button">🧧</button><button type="button">🌸</button><button type="button">🎃</button><button type="button">🏮</button><button type="button">🐣</button><button type="button">💝</button><button type="button">🎤</button><button type="button">🎵</button><button type="button">🎬</button><button type="button">⚽</button><button type="button">🏃</button><button type="button">🏆</button><button type="button">🎮</button><button type="button">📚</button><button type="button">🍽️</button><button type="button">☕</button><button type="button">🩺</button><button type="button">🐶</button><button type="button">🐱</button><button type="button">🌱</button><button type="button">⭐</button><button type="button">⏰</button><button type="button">📅</button><button type="button">🕯️</button><button type="button">🚭</button><button type="button">🇻🇳</button></div></div>
+          <div class="lab"><span id="l-color">Màu</span><div class="dc-colors" role="group" aria-labelledby="l-color"><button type="button" data-color="#7d1541" aria-label="#7d1541" style="background:#7d1541"></button><button type="button" data-color="#16284f" aria-label="#16284f" style="background:#16284f"></button><button type="button" data-color="#0f4a3c" aria-label="#0f4a3c" style="background:#0f4a3c"></button><button type="button" data-color="#a81522" aria-label="#a81522" style="background:#a81522"></button><button type="button" data-color="#5b2a78" aria-label="#5b2a78" style="background:#5b2a78"></button><button type="button" data-color="#8a4b12" aria-label="#8a4b12" style="background:#8a4b12"></button><button type="button" data-color="#efe4d8" aria-label="#efe4d8" style="background:#efe4d8"></button><button type="button" data-color="#1a060f" aria-label="#1a060f" style="background:#1a060f"></button><button type="button" data-color="#f0b7c4" aria-label="#f0b7c4" style="background:#f0b7c4"></button><label class="own" title="Màu tự chọn"><input type="color" id="f-own" aria-label="Màu tự chọn"></label></div></div>
+          <label>Cách hiển thị<select id="f-format"><option value="days">Số ngày</option><option value="dhms">Ngày, giờ, phút, giây</option><option value="wd">Tuần và ngày</option><option value="md">Tháng và ngày</option><option value="ymd">Năm, tháng, ngày</option><option value="hours">Số giờ</option><option value="pct">Phần trăm chặng chờ</option></select></label>
+          <div id="f-work-box"><label class="check"><input type="checkbox" id="f-work">Chỉ tính ngày làm việc (thứ Hai đến thứ Sáu)</label></div>
+          <label>Lặp lại<select id="f-repeat"><option value="">Không lặp lại</option><option value="daily">Mỗi ngày</option><option value="weekly">Mỗi tuần</option><option value="monthly">Mỗi tháng</option><option value="yearly">Mỗi năm</option></select></label>
+          <div class="lab" role="group" aria-labelledby="l-remind"><span id="l-remind">Nhắc tôi</span><label class="check"><input type="checkbox" name="remind" value="0">Đúng ngày</label><label class="check"><input type="checkbox" name="remind" value="1">Trước một ngày</label><label class="check"><input type="checkbox" name="remind" value="7">Trước một tuần</label><p class="dc-help">Vào giờ bạn đặt, hoặc 9:00 nếu không đặt giờ.</p></div>
+          <details class="f-more" id="f-more"><summary>Nhãn, ghi chú và mục khác</summary><div class="fields">
+            <label>Nhãn, cách nhau bằng dấu phẩy<input type="text" id="f-tags" autocomplete="off" placeholder="Gia đình, Công việc"></label>
+            <label>Ghi chú<textarea id="f-note" maxlength="2000"></textarea></label>
+            <label id="f-after-box">Khi ngày đó đã qua<select id="f-after"><option value="archive">Tự chuyển vào lưu trữ</option><option value="up">Đếm tiếp số ngày đã qua</option></select></label>
+          </div></details>
+          <div class="f-tail" id="f-tail"><button type="button" class="btn quiet" id="f-arch" data-in="Chuyển vào lưu trữ" data-out="Đưa ra khỏi lưu trữ"></button><button type="button" class="btn quiet" id="f-delete">Xóa</button></div>
+        </div></div>
+        <p class="dc-error" id="f-error" role="alert" hidden></p>
+        <div class="dc-foot"><button type="button" class="btn quiet" data-close>Hủy</button><button type="submit" class="btn">Lưu</button></div>
+      </form></dialog>
+
+      <dialog class="dc-dialog" id="dc-share" aria-labelledby="s-title">
+        <div class="dc-head"><h2 id="s-title">Chia sẻ đồng hồ này</h2><button type="button" class="dc-x" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><div class="dc-panel">
+          <p>Ai có link cũng thấy đúng ngày đó. Nội dung nằm ngay trong link, không lưu trên máy chủ.</p>
+          <input type="text" id="s-link" readonly aria-label="Sao chép link">
+          <div class="dc-pair"><button type="button" class="btn" id="s-copy">Sao chép link</button><button type="button" class="btn quiet" id="s-send" hidden>Gửi</button></div>
+          <h3>Đặt lên trang web của bạn</h3><p>Dán đoạn mã này vào trang hoặc bài viết.</p>
+          <textarea id="s-code" readonly aria-label="Sao chép mã"></textarea>
+          <button type="button" class="btn quiet" id="s-copycode">Sao chép mã</button>
+        </div></div>
+      </dialog>
+
+      <dialog class="dc-dialog" id="dc-pic" aria-labelledby="p-title">
+        <div class="dc-head"><h2 id="p-title">Lưu thành ảnh</h2><button type="button" class="dc-x" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><div class="dc-panel"><p>Con số trên ảnh không tự đổi, nên ảnh có ghi ngày tạo.</p><button type="button" class="btn" id="p-wall">Hình nền điện thoại</button><button type="button" class="btn quiet" id="p-square">Ảnh vuông để gửi</button></div></div>
+      </dialog>
+
+      <dialog class="dc-dialog" id="dc-import" aria-labelledby="imp-title">
+        <div class="dc-head"><h2 id="imp-title">Nhập từ lịch</h2><button type="button" class="dc-x" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+        <div class="dc-scroll"><p class="dc-help" id="imp-line"></p><ul id="imp-list"></ul></div>
+        <div class="dc-foot one"><button type="button" class="btn" id="imp-add"></button></div>
+      </dialog>
+
+      <dialog class="dc-dialog" id="dc-ring" aria-labelledby="ring-name"><div id="ring-emoji" aria-hidden="true"></div><p id="ring-name"></p><p id="ring-line"></p><button type="button" class="btn" id="ring-stop">Tắt</button><button type="button" class="btn quiet" id="ring-snooze">Kêu lại sau 5 phút</button></dialog>
+      <input type="file" id="dc-file" hidden>
+      <div class="dc-toast" id="dc-toast" role="status" hidden></div>
+      <script type="application/json" id="dc-text">{"units": {"y": ["năm", "năm"], "mo": ["tháng", "tháng"], "w": ["tuần", "tuần"], "d": ["ngày", "ngày"], "wd": ["ngày làm việc", "ngày làm việc"], "h": ["giờ", "giờ"], "m": ["phút", "phút"], "s": ["giây", "giây"], "p": ["chặng chờ đã qua", "chặng chờ đã qua"]}, "left": "nữa", "ago": "trước", "today": "Hôm nay", "now": "Đến giờ rồi", "demo": "Đây là ví dụ. Hãy thêm ngày của bạn.", "shared": "Có người gửi cho bạn đồng hồ này.", "every": {"daily": "mỗi ngày", "weekly": "mỗi tuần", "monthly": "mỗi tháng", "yearly": "mỗi năm"}, "add": "Thêm ngày mới", "edit": "Sửa", "all": "Tất cả", "archive": "Lưu trữ", "empty": "Chưa có gì ở đây.", "emptyArchive": "Những ngày đã qua có thể tự chuyển vào đây.", "copied": "Đã sao chép.", "copyFail": "Trình duyệt chặn sao chép. Hãy bôi đen rồi tự sao chép.", "saved": "Đã lưu.", "savedShared": "Đã lưu vào danh sách của bạn.", "deleted": "Đã xóa.", "undo": "Hoàn tác", "noStore": "Trình duyệt đang chặn lưu dữ liệu, nên danh sách sẽ mất khi bạn đóng trang.", "need": "Hãy nhập tên và chọn ngày.", "alarmOff": "Thông báo đang bị chặn. Báo thức vẫn kêu khi trang này đang mở.", "noAlarm": "Bạn nên thêm cả vào lịch để được nhắc khi đã đóng trang.", "icsNone": "Không tìm thấy sự kiện nào trong tệp này.", "icsZip": "Đây là tệp ZIP. Hãy giải nén trước, rồi chọn tệp .ics bên trong.", "icsBad": "Không đọc được tệp này. Hãy chọn tệp lịch .ics hoặc bản sao lưu từ trang này.", "added": "Đã thêm {n}.", "backup": "dem-ngay-sao-luu", "d1": "Ngày mai", "d7": "Còn một tuần", "due": "Nhắc bạn", "pick": "Tìm thấy {n} ngày sắp tới. Hãy chọn ngày muốn thêm.", "addN": "Thêm {n}", "onpic": "ngày nữa, tính từ {d}", "holiday": {"xmas": "Giáng sinh", "ny": "Năm mới", "lny": "Tết Nguyên Đán", "val": "Valentine", "women": "Quốc tế Phụ nữ", "bday": "Sinh nhật", "trip": "Chuyến đi", "exam": "Kỳ thi"}}</script>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Chân trang">
+        <a href="about.html">Giới thiệu</a>
+        <a href="privacy.html">Riêng tư</a>
+        <a href="terms.html">Điều khoản</a>
+      </nav>
+      <p>© 2026 take-a-screenshot.one. Hướng dẫn phím tắt.</p>
+    </div>
+  </footer>
+  <script src="/js/counter.js?v=23"></script>
+  <script src="/js/pwa.js?v=23"></script>
+</body>
+</html>

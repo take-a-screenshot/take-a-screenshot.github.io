@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ru", "dateModified": "2026-12-02", "name": "Как сделать снимок экрана на Mac", "description": "Как сделать снимок экрана на Mac и MacBook. Нажмите Shift, Command и 3 вместе. PNG сохраняется на рабочий стол.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Весь экран", "text": "Нажмите Shift, Command и 3 вместе и отпустите. PNG сохраняется на рабочий стол."}, {"@type": "HowToStep", "name": "Часть", "text": "Нажмите Shift, Command и 4, перетащите и отпустите."}, {"@type": "HowToStep", "name": "Одно окно", "text": "Нажмите Shift, Command и 4, затем пробел, затем щёлкните окно."}, {"@type": "HowToStep", "name": "Буфер обмена", "text": "Добавьте Control к сочетанию и вставьте через Command + V."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ru", "dateModified": "2026-12-02", "name": "Как сделать снимок экрана на Mac", "description": "Как сделать снимок экрана на Mac и MacBook. Нажмите Shift, Command и 3 вместе. PNG сохраняется на рабочий стол.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "Весь экран", "text": "Нажмите Shift, Command и 3 вместе и отпустите. PNG сохраняется на рабочий стол."}, {"@type": "HowToStep", "name": "Часть", "text": "Нажмите Shift, Command и 4, перетащите и отпустите."}, {"@type": "HowToStep", "name": "Одно окно", "text": "Нажмите Shift, Command и 4, затем пробел, затем щёлкните окно."}, {"@type": "HowToStep", "name": "Буфер обмена", "text": "Добавьте Control к сочетанию и вставьте через Command + V."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ru/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как сделать снимок экрана на Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите Shift, Command и 3 вместе и отпустите. Имя PNG — Screen Shot плюс дата и время, файл сохраняется на рабочий стол."}}, {"@type": "Question", "name": "Как записать экран на Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите Shift, Command и 5. Выберите Record и остановите запись из строки меню."}}, {"@type": "Question", "name": "Как снять часть экрана Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите Shift, Command и 4, перетащите и отпустите. Удерживайте пробел во время перетаскивания, чтобы двигать рамку."}}, {"@type": "Question", "name": "Как снять одно окно?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите Shift, Command и 4, затем пробел, затем щёлкните. Удерживайте Option при щелчке, чтобы убрать тень."}}, {"@type": "Question", "name": "Как скопировать экран Mac вместо сохранения файла?", "acceptedAnswer": {"@type": "Answer", "text": "Добавьте Control к сочетанию или щёлкните миниатюру с Control и выберите Save to Clipboard. Вставьте через Command + V."}}, {"@type": "Question", "name": "Если я не хочу сочетание клавиш?", "acceptedAnswer": {"@type": "Answer", "text": "В Word, Excel или PowerPoint используйте Insert, затем Screenshot. На Mac старше Mojave Grab в Utilities был ещё одним встроенным инструментом, и файл сохраняете вы. Lightshot — отдельное бесплатное приложение со значком пера в строке меню."}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Ваш браузер похож на {name}. " data-open="Открыть руководство {name}" data-android="Android" data-ios="iPhone или iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Путь"><a href="/ru/">Руководство по снимку экрана</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
@@ -127,7 +128,7 @@
           <figcaption>Shift + Command + 3 снимает все экраны. Рисунок клавиш Apple есть на странице <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Снимок экрана на Mac: нажмите Shift, Command и 3.">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-a-mac.webp"><img loading="lazy" src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Снимок экрана на Mac: нажмите Shift, Command и 3."></picture>
           <figcaption>Shift, Command и 3 вместе сохраняют PNG на рабочий стол.</figcaption>
         </figure>
         <div class="hero-keys">
@@ -182,7 +183,6 @@
       <p>© 2026 take-a-screenshot.one. Справочник сочетаний клавиш.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

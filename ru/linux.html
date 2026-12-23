@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ru", "dateModified": "2026-12-02", "name": "Как сделать снимок экрана в Linux", "description": "Как сделать снимок экрана в Linux. Нажмите клавишу Print Screen. В GNOME, KDE Plasma и Xfce картинка сохраняется или открывается инструмент съёмки рабочего стола.", "image": "https://take-a-screenshot.one/img/linux.svg", "step": [{"@type": "HowToStep", "name": "Весь экран", "text": "Нажмите Print Screen."}, {"@type": "HowToStep", "name": "Одно окно", "text": "Удерживайте Alt и нажмите Print Screen."}, {"@type": "HowToStep", "name": "Область в GNOME", "text": "Удерживайте Shift, нажмите Print Screen и перетащите."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ru", "dateModified": "2026-12-02", "name": "Как сделать снимок экрана в Linux", "description": "Как сделать снимок экрана в Linux. Нажмите клавишу Print Screen. В GNOME, KDE Plasma и Xfce картинка сохраняется или открывается инструмент съёмки рабочего стола.", "image": "https://take-a-screenshot.one/img/linux.svg", "step": [{"@type": "HowToStep", "name": "Весь экран", "text": "Нажмите Print Screen."}, {"@type": "HowToStep", "name": "Одно окно", "text": "Удерживайте Alt и нажмите Print Screen."}, {"@type": "HowToStep", "name": "Область в GNOME", "text": "Удерживайте Shift, нажмите Print Screen и перетащите."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ru/linux.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как сделать снимок экрана в Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите клавишу Print Screen. Большинство рабочих столов сохраняют картинку или открывают свой инструмент съёмки."}}, {"@type": "Question", "name": "Как снять одно окно в Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Удерживайте Alt и нажмите Print Screen."}}, {"@type": "Question", "name": "Как снять область в GNOME?", "acceptedAnswer": {"@type": "Answer", "text": "Удерживайте Shift и нажмите Print Screen, затем перетащите прямоугольник."}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Ваш браузер похож на {name}. " data-open="Открыть руководство {name}" data-android="Android" data-ios="iPhone или iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Путь"><a href="/ru/">Руководство по снимку экрана</a><span aria-hidden="true">/</span><span>Linux</span></nav>
         <p class="eyebrow">Linux</p>
@@ -153,7 +154,6 @@
       <p>© 2026 take-a-screenshot.one. Справочник сочетаний клавиш.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-02", "name": "Mac でスクリーンショットを撮る方法", "description": "Mac と MacBook で画面を撮る方法。Shift、Command、3 を同時に押します。PNG はデスクトップに保存されます。", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "画面全体", "text": "Shift、Command、3 を同時に押して離します。PNG はデスクトップに保存されます。"}, {"@type": "HowToStep", "name": "一部", "text": "Shift、Command、4 を押し、ドラッグして離します。"}, {"@type": "HowToStep", "name": "一つのウィンドウ", "text": "Shift、Command、4 を押し、スペースを押してからウィンドウをクリックします。"}, {"@type": "HowToStep", "name": "クリップボード", "text": "ショートカットに Control を足し、Command + V で貼り付けます。"}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-02", "name": "Mac でスクリーンショットを撮る方法", "description": "Mac と MacBook で画面を撮る方法。Shift、Command、3 を同時に押します。PNG はデスクトップに保存されます。", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "画面全体", "text": "Shift、Command、3 を同時に押して離します。PNG はデスクトップに保存されます。"}, {"@type": "HowToStep", "name": "一部", "text": "Shift、Command、4 を押し、ドラッグして離します。"}, {"@type": "HowToStep", "name": "一つのウィンドウ", "text": "Shift、Command、4 を押し、スペースを押してからウィンドウをクリックします。"}, {"@type": "HowToStep", "name": "クリップボード", "text": "ショートカットに Control を足し、Command + V で貼り付けます。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ja/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mac で画面を撮るには？", "acceptedAnswer": {"@type": "Answer", "text": "Shift、Command、3 を同時に押して離します。PNG の名前は Screen Shot に日時が付き、デスクトップに保存されます。"}}, {"@type": "Question", "name": "Mac で画面を録画するには？", "acceptedAnswer": {"@type": "Answer", "text": "Shift、Command、5 を押します。録画を選び、メニューバーから止めます。"}}, {"@type": "Question", "name": "Mac の画面の一部を撮るには？", "acceptedAnswer": {"@type": "Answer", "text": "Shift、Command、4 を押し、ドラッグして離します。ドラッグ中にスペースを押すと枠を動かせます。"}}, {"@type": "Question", "name": "一つのウィンドウを撮るには？", "acceptedAnswer": {"@type": "Answer", "text": "Shift、Command、4 を押し、次にスペースを押してクリックします。クリック中に Option を押すと影が外れます。"}}, {"@type": "Question", "name": "ファイルではなく Mac の画面をコピーするには？", "acceptedAnswer": {"@type": "Answer", "text": "ショートカットに Control を足すか、サムネイルを Control クリックして Save to Clipboard を選びます。Command + V で貼り付けます。"}}, {"@type": "Question", "name": "キーボードショートカットを使いたくないときは？", "acceptedAnswer": {"@type": "Answer", "text": "Word、Excel、PowerPoint では挿入、それからスクリーンショットです。Mojave より古い Mac では、ユーティリティの Grab がもう一つの内蔵道具で、ファイルは自分で保存します。Lightshot は別の無料アプリで、メニューバーに羽のアイコンがあります。"}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="このブラウザは {name} のようです。" data-open="{name} の案内を開く" data-android="Android" data-ios="iPhone または iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="経路"><a href="/ja/">スクリーンショット案内</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
@@ -127,7 +128,7 @@
           <figcaption>Shift + Command + 3 はすべてのディスプレイを撮ります。Apple のキー図は <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a> にあります。</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Mac でスクリーンショット：Shift、Command、3 を一緒に押します。">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-a-mac.webp"><img loading="lazy" src="/img/how-to-screenshot-on-a-mac.jpg" width="1024" height="576" alt="Mac でスクリーンショット：Shift、Command、3 を一緒に押します。"></picture>
           <figcaption>Shift、Command、3 を一緒に押すと、PNG がデスクトップに保存されます。</figcaption>
         </figure>
         <div class="hero-keys">
@@ -182,7 +183,6 @@
       <p>© 2026 take-a-screenshot.one. ショートカットの案内です。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

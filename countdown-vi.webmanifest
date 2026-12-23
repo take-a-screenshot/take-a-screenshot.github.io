@@ -1,0 +1,37 @@
+{
+  "name": "Đếm ngày",
+  "short_name": "Đếm ngày",
+  "description": "Còn bao nhiêu ngày đến sinh nhật, chuyến đi, kỳ thi hay hạn chót. Lưu không giới hạn, đặt báo thức, nhập lịch, gửi link. Miễn phí, không cần tài khoản.",
+  "id": "/vi/countdown.html",
+  "start_url": "/vi/countdown.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "vi",
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

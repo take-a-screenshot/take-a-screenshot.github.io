@@ -14,8 +14,8 @@
   --r: 6px;
   --pad: 20px;
   --bar: 66px;
-  --script: system-ui;
-  --script-serif: Georgia;
+  --script: "Be Vietnam Stand-in";
+  --script-serif: "Fraunces Stand-in";
   --font: "Be Vietnam Pro", var(--script), system-ui, sans-serif;
   --serif: "Fraunces", var(--script-serif), Georgia, serif;
 }
@@ -26,6 +26,11 @@ html[lang="th"] { --script: "Noto Sans Thai"; --script-serif: "Noto Serif Thai";
 html[lang="ar"] { --script: "Noto Sans Arabic"; --script-serif: "Noto Naskh Arabic"; }
 html[lang="hi"] { --script: "Noto Sans Devanagari"; --script-serif: "Noto Serif Devanagari"; }
 html[lang="ru"] { --script: "Noto Sans"; --script-serif: "Playfair Display"; }
+
+/* Shown while the web fonts load. Same width and height as the real ones, so nothing jumps. */
+@font-face { font-family: "Be Vietnam Stand-in"; src: local("Arial"), local("Roboto"); size-adjust: 108.8%; ascent-override: 91.9%; descent-override: 24.8%; line-gap-override: 0%; }
+@font-face { font-family: "Be Vietnam Stand-in"; font-weight: 500 700; src: local("Arial Bold"), local("Roboto Bold"), local("Arial"); size-adjust: 104.4%; ascent-override: 95.8%; descent-override: 25.9%; line-gap-override: 0%; }
+@font-face { font-family: "Fraunces Stand-in"; src: local("Georgia"), local("Noto Serif"), local("Times New Roman"); size-adjust: 91%; ascent-override: 107.7%; descent-override: 28.6%; line-gap-override: 0%; }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -59,6 +64,7 @@ html:is([lang="ru"], [lang="de"]) h1 { font-size: 32px; }
 .container { width: min(1120px, 100% - 2 * var(--pad)); margin-inline: auto; }
 
 /* Header, with the menu fixed at the bottom of a phone */
+.site-header { background: var(--deep); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
 .brand { padding: 10px 0; text-decoration: none; font: italic 500 24px/1.1 var(--serif); letter-spacing: -0.025em; white-space: nowrap; }
 .brand em { color: var(--gold); }
@@ -139,7 +145,7 @@ option { color: var(--ink); background: var(--raise); }
 /* Reading pages */
 main { display: block; padding: 20px 0 48px; }
 .sheet { max-width: 760px; margin-inline: auto; }
-.hint { max-width: 760px; margin: 0 auto 22px; padding: 12px 0; border-block: 1px solid var(--hair); color: var(--mute); font-size: 15px; }
+.hint { max-width: 760px; margin: 0 auto 22px; padding: 0 0 14px; border-bottom: 1px solid var(--hair); color: var(--mute); font-size: 15px; }
 .hint a { color: var(--gold); font-weight: 500; }
 .crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; color: var(--mute); font-size: 14px; }
 .crumbs a { color: var(--gold); text-decoration: none; }
@@ -203,6 +209,12 @@ code { padding: 2px 6px; border-radius: 4px; background: var(--deep); font-size:
 .guide-figure figcaption { margin-top: 10px; color: var(--mute); font-size: 15px; line-height: 1.5; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; margin: 18px 0 10px; border-radius: var(--r); overflow: hidden; background: var(--deep); }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+a.yt { display: block; }
+.yt img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.yt svg { position: absolute; left: 50%; top: 50%; width: 76px; transform: translate(-50%, -50%); }
+.yt rect { fill: var(--gold); }
+.yt path { fill: var(--gold-ink); }
+.yt:hover rect { fill: #f8eee6; }
 .faq-list { margin: 10px 0 0; padding: 0; list-style: none; }
 .faq-list li { padding: 18px 0; border-top: 1px solid var(--hair); }
 .faq-list strong { display: block; margin-bottom: 4px; font-weight: 500; color: var(--gold); }
@@ -357,11 +369,17 @@ code { padding: 2px 6px; border-radius: 4px; background: var(--deep); font-size:
   .menu > a, .menu summary { display: flex; align-items: center; min-height: 48px; padding: 0 14px; color: var(--ink); font-size: 15px; }
   .menu > a:hover, .menu summary:hover { color: var(--gold); }
   .menu svg { display: none; }
+  /* The current section is marked by a gold line that sits on the header's own line */
+  .menu > a, .menu details, .lang-nav details { display: flex; align-items: center; align-self: stretch; }
+  .menu, .lang-nav { align-self: stretch; }
+  .menu > a, .menu summary { min-height: 100%; }
+  .menu > [aria-current], .menu .is-here summary { box-shadow: inset 0 -2px 0 var(--gold); }
   .menu details { position: relative; }
   .lang-nav details { position: relative; }
   .drop { position: absolute; inset: calc(100% + 4px) 0 auto auto; z-index: 1; width: max-content; min-width: 230px; max-width: 340px; max-height: none; padding: 8px 20px; border-radius: var(--r); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6); }
   .drop a { min-height: 46px; font-size: 16px; }
-  .lang-nav { margin-inline-start: 14px; }
+  .lang-nav { position: relative; display: flex; margin-inline-start: 14px; padding-inline-start: 20px; }
+  .lang-nav::before { content: ""; position: absolute; inset-inline-start: 0; top: calc(50% - 12px); width: 1px; height: 24px; background: var(--line); }
   .lang-nav .drop { width: 340px; }
   [dir="rtl"] .drop { inset: calc(100% + 4px) auto auto 0; }
   main { padding: 34px 0 80px; }
@@ -437,6 +455,12 @@ code { padding: 2px 6px; border-radius: 4px; background: var(--deep); font-size:
   .shortcut-sheet .keys-table tbody th, .shortcut-sheet .keys-table td { padding: 5px 0; border: 0; line-height: 1.9; }
   .shortcut-sheet .keys-table tbody th { font-size: 1.15em; }
 }
+
+/* Day counter on the tools page */
+.wall .row .glass { aspect-ratio: 3 / 1; height: auto; }
+.days { display: flex; gap: 8%; justify-content: center; width: 100%; font-size: clamp(38px, 11vw, 72px); line-height: 1; }
+.days i { font-style: normal; }
+@media (min-width: 700px) { .wall .row { grid-column: 1 / -1; order: 1; } .wall .row .glass { aspect-ratio: 6 / 1; } }
 /* White screen tool */
 .ws-tool {
   --ws-field: 44px;

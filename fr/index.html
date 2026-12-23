@@ -51,10 +51,10 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "fr", "dateModified": "2026-12-02", "name": "Comment faire une capture d'écran sur Windows", "description": "Comment faire une capture d'écran sur Windows et sur un ordinateur portable Windows. Maintenez Windows et Maj, puis appuyez sur S. Collez avec Ctrl + V.", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "Capturer une zone", "text": "Maintenez Windows et Maj, puis appuyez sur S. Faites glisser un rectangle. Windows le copie dans le presse-papiers."}, {"@type": "HowToStep", "name": "Coller", "text": "Maintenez Ctrl et appuyez sur V dans le document, le message ou le chat."}, {"@type": "HowToStep", "name": "Enregistrer un fichier", "text": "Ouvrez Paint, collez et enregistrez en PNG ou JPEG. Ou appuyez sur Windows et Impr écran pour enregistrer tout l'écran dans Images, Screenshots."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "fr", "dateModified": "2026-12-23", "name": "Comment faire une capture d'écran sur Windows", "description": "Comment faire une capture d'écran sur Windows et sur un ordinateur portable Windows. Maintenez Windows et Maj, puis appuyez sur S. Collez avec Ctrl + V.", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "Capturer une zone", "text": "Maintenez Windows et Maj, puis appuyez sur S. Faites glisser un rectangle. Windows le copie dans le presse-papiers."}, {"@type": "HowToStep", "name": "Coller", "text": "Maintenez Ctrl et appuyez sur V dans le document, le message ou le chat."}, {"@type": "HowToStep", "name": "Enregistrer un fichier", "text": "Ouvrez Paint, collez et enregistrez en PNG ou JPEG. Ou appuyez sur Windows et Impr écran pour enregistrer tout l'écran dans Images, Screenshots."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/fr/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment faire une capture sur Windows 11 ?", "acceptedAnswer": {"@type": "Answer", "text": "Maintenez la touche Windows et Maj, puis appuyez sur S. Faites glisser la zone. Elle va dans le presse-papiers."}}, {"@type": "Question", "name": "Où Windows enregistre-t-il les captures ?", "acceptedAnswer": {"@type": "Answer", "text": "Win + Impr écran écrit un PNG dans Images\\Screenshots. Sous Windows 11, l’Outil Capture d’écran enregistre aussi un fichier si l’enregistrement automatique est activé. Vérifiez le dossier dans les paramètres de l’outil."}}, {"@type": "Question", "name": "Comment coller une capture ?", "acceptedAnswer": {"@type": "Answer", "text": "Cliquez dans le document, le message ou le chat, puis maintenez Ctrl et appuyez sur V."}}]}
@@ -94,7 +94,7 @@
       </nav>
       <nav class="lang-nav" aria-label="Langue">
         <details><summary aria-label="Langue: Français"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18"/></svg><span>Français</span></summary><div class="drop">
-          <a href="/fr/" lang="en" hreflang="en">English</a>
+          <a href="/" lang="en" hreflang="en">English</a>
           <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
           <a href="/zh/" lang="zh" hreflang="zh">中文</a>
           <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
@@ -115,16 +115,17 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Votre navigateur ressemble à {name}. " data-open="Ouvrir le guide {name}" data-android="Android" data-ios="iPhone ou iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/fr/">Guides de capture</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
         <h1>Comment faire une capture d'écran sur Windows</h1>
         <p class="lede">Comment faire une capture d'écran sur Windows : maintenez la touche Windows et Maj, puis appuyez sur S. Faites glisser la zone voulue. Windows copie l'image dans le presse-papiers, prête à coller.</p>
-        <p class="updated">Mis à jour le 2 décembre 2026.</p>
+        <p class="updated">Mis à jour le 23 décembre 2026.</p>
         <section class="qa" id="capture">
           <p class="eyebrow">En ligne</p>
           <h2>Faire une capture en ligne</h2>
-          <p>Cet outil capture en ligne, dans le navigateur. Choisissez un écran, une fenêtre ou un onglet. Vous pouvez ajouter un fond et un compte à rebours, puis enregistrer en PNG, JPEG ou WEBP. L'image reste dans ce navigateur et n'est pas envoyée.</p>
+          <p>Cet outil capture en ligne, dans le navigateur. Choisissez un écran, une fenêtre ou un onglet. Vous pouvez ajouter un fond et un compte à rebours, puis enregistrer en PNG, JPEG ou WEBP. L'image reste dans ce navigateur et n'est pas envoyée. <a href="#about-the-tool">Mode d’emploi</a></p>
           <p>Pour capturer sur un ordinateur Windows, voyez <a href="#windows-pc">le raccourci ci-dessous</a>.</p>
           <div class="capture-stage" id="capture-stage">
             <video id="capture-video" autoplay muted playsinline></video>
@@ -169,15 +170,13 @@
           <figcaption>Win + Maj + S sélectionne une zone et la copie dans le presse-papiers.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Comment faire une capture sur Windows : Win + Shift + S ouvre l'outil Capture.">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-windows.webp"><img loading="lazy" src="/img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Comment faire une capture sur Windows : Win + Shift + S ouvre l'outil Capture."></picture>
           <figcaption>Win + Shift + S ouvre l'outil Capture pour prendre une partie de l'écran.</figcaption>
         </figure>
         <section class="qa">
           <h2>Comment faire une capture sur Windows 11</h2>
           <p>Les mêmes touches, plus les outils récents de Snipping Tool, en moins d'une minute.</p>
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/eQfMzMl7Zig" title="How to Screenshot on Windows 11" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-          </div>
+          <a class="video-frame yt" href="https://www.youtube.com/watch?v=eQfMzMl7Zig" data-yt="eQfMzMl7Zig" aria-label="How to Screenshot on Windows 11"><img src="https://i.ytimg.com/vi_webp/eQfMzMl7Zig/hq720.webp" alt="" width="1280" height="720" loading="lazy"><svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12"/><path d="M27 14l18 10-18 10z"/></svg></a>
           <p><a href="https://www.youtube.com/watch?v=eQfMzMl7Zig">Voir sur YouTube</a></p>
         </section>
         <div class="hero-keys">
@@ -208,20 +207,34 @@
             <tr><td>Win + PrtScn</td><td>Tout l'écran, enregistré comme fichier dans Images\Screenshots.</td></tr>
           </tbody></table>
         <figure class="guide-figure">
-          <img src="/img/print-screen-key-desktop-keyboard.jpg" width="1200" height="900" loading="lazy" alt="La touche Print Screen entourée sur un clavier de bureau, à droite de F12.">
+          <picture><source type="image/webp" srcset="/img/print-screen-key-desktop-keyboard.webp"><img src="/img/print-screen-key-desktop-keyboard.jpg" width="1200" height="900" loading="lazy" alt="La touche Print Screen entourée sur un clavier de bureau, à droite de F12."></picture>
           <figcaption>Sur un clavier de bureau, Print Screen se trouve à droite de F12, à côté de Scroll Lock.</figcaption>
         </figure>
         </section>
         <section class="qa"><h2>Existe-t-il une application rien que pour ça ?</h2><p>Oui. Appuyez sur la touche Windows, tapez <strong>Snipping Tool</strong> et ouvrez-la. De là vous capturez une zone, une fenêtre ou tout l'écran, et vous pouvez enregistrer une courte vidéo. Win + Maj + S est le même outil, ouvert au clavier.</p><p>Xbox Game Bar peut aussi enregistrer une fenêtre : maintenez Win et Alt, puis appuyez sur R. C'est un enregistrement, pas une image fixe.</p></section>
         <section class="qa"><h2>Comment faire une capture sur un ordinateur portable</h2>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="Comment faire une capture Windows sur un ordinateur portable.">
+          <img loading="lazy" src="/img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="Comment faire une capture Windows sur un ordinateur portable.">
           <figcaption>Un portable Windows utilise le même raccourci Win + Shift + S.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/print-screen-key-laptop.jpg" width="1200" height="900" loading="lazy" alt="La touche PrtSc entourée sur un clavier de portable, entre Insert et Delete.">
+          <picture><source type="image/webp" srcset="/img/print-screen-key-laptop.webp"><img src="/img/print-screen-key-laptop.jpg" width="1200" height="900" loading="lazy" alt="La touche PrtSc entourée sur un clavier de portable, entre Insert et Delete."></picture>
           <figcaption>Sur ce portable, la touche est marquée PrtSc. Elle est sur la rangée du haut, entre Insert et Delete.</figcaption>
         </figure><p>Un portable Windows utilise les mêmes touches. Maintenez Windows et Maj, puis appuyez sur S. Si Impr écran ne fait rien, elle partage peut-être une touche de fonction : maintenez aussi Fn. Un MacBook a un autre raccourci. Voyez le guide <a href="mac.html">comment faire une capture sur un Mac</a>.</p></section>
+        <section class="qa" id="about-the-tool">
+          <h2>Qu’est-ce que l’outil de capture en ligne ?</h2>
+          <p>C’est un outil gratuit qui fonctionne dans le navigateur d’un ordinateur. Rien à installer, aucun compte à créer. Il capture un écran, une fenêtre ou un onglet et vous donne une image à télécharger ou à coller.</p>
+          <p>Pour l’utiliser, <a href="#capture">allez à l’outil</a> et suivez ces étapes :</p>
+          <ol class="steps">
+            <li><span>Appuyez sur <strong>Choisir la cible</strong>, puis sélectionnez un écran, une fenêtre ou un onglet. Le navigateur demande d’abord l’autorisation.</span></li>
+            <li><span>Vérifiez l’aperçu en direct. Si besoin, ajoutez un fond, un compte à rebours de 10 secondes maximum ou changez le format d’image.</span></li>
+            <li><span>Appuyez sur <strong>Capturer</strong>, puis sur <strong>Télécharger</strong> ou <strong>Copier</strong>.</span></li>
+          </ol>
+          <p>Il est utile si vous ne pouvez pas installer d’application, si la touche Impr. écran ne répond pas ou si vous voulez un fond coloré derrière l’image. Pour une partie de l’écran seulement, Win + Maj + S est plus rapide, car cet outil capture toute la cible et ne recadre pas.</p>
+          <p>Choisissez PNG pour les textes et les menus, car les lettres restent nettes. Pour les photos, JPEG et WEBP donnent en général des fichiers plus légers. Si la copie échoue avec ces deux formats, passez à PNG ou téléchargez le fichier.</p>
+          <p>L’image est créée sur votre ordinateur et n’est pas envoyée. Téléchargez-la avant de fermer la page, car le site n’en garde aucune copie.</p>
+          <p>Les navigateurs de téléphone ne laissent généralement pas un site capturer l’écran. Sur téléphone, utilisez les boutons : consultez le <a href="ios.html">guide iPhone et iPad</a> ou le <a href="android.html">guide Android</a>. Certaines vidéos protégées peuvent apparaître en noir.</p>
+        </section>
         <section class="qa">
           <h2>Réponses courtes</h2>
           <ul class="faq-list">
@@ -249,8 +262,7 @@
       <p>© 2026 take-a-screenshot.one. Un guide de raccourcis.</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=21"></script>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/capture.js?v=23"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

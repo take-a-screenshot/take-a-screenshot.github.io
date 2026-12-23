@@ -30,3 +30,18 @@ if (/\/index\.html$/.test(location.pathname)) {
     open.querySelector("summary").focus();
   });
 })();
+// A video is a picture until it is tapped. Then the YouTube player takes its place.
+document.addEventListener("click", function (event) {
+  var link = event.target.closest("a[data-yt]");
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  var box = document.createElement("div"), player = document.createElement("iframe");
+  box.className = "video-frame";
+  player.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?autoplay=1";
+  player.title = link.getAttribute("aria-label");
+  player.allow = "autoplay; encrypted-media; picture-in-picture; web-share; fullscreen";
+  player.allowFullscreen = true;
+  box.appendChild(player);
+  link.replaceWith(box);
+  player.focus();
+});

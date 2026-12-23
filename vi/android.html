@@ -51,10 +51,10 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "vi", "dateModified": "2026-12-02", "name": "Cách chụp màn hình trên Android", "description": "Cách chụp màn hình trên Android, gồm Samsung Galaxy và Pixel. Giữ nút nguồn và giảm âm lượng khoảng một giây.", "image": "https://take-a-screenshot.one/img/android.svg", "step": [{"@type": "HowToStep", "name": "Giữ hai nút", "text": "Giữ nút nguồn và giảm âm lượng cùng lúc khoảng một giây, rồi thả."}, {"@type": "HowToStep", "name": "Tìm ảnh", "text": "Mở Gallery, Photos hoặc Google Photos và vào album Screenshots."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "vi", "dateModified": "2026-12-02", "name": "Cách chụp màn hình trên Android", "description": "Cách chụp màn hình trên Android, gồm Samsung Galaxy và Pixel. Giữ nút nguồn và giảm âm lượng khoảng một giây.", "image": "https://take-a-screenshot.one/img/android.svg", "step": [{"@type": "HowToStep", "name": "Giữ hai nút", "text": "Giữ nút nguồn và giảm âm lượng cùng lúc khoảng một giây, rồi thả."}, {"@type": "HowToStep", "name": "Tìm ảnh", "text": "Mở Gallery, Photos hoặc Google Photos và vào album Screenshots."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/vi/android.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chụp màn hình Android thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Giữ nút nguồn và giảm âm lượng cùng lúc khoảng một giây, rồi thả."}}, {"@type": "Question", "name": "Ảnh Android được lưu ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Trong album Screenshots, bên trong Gallery, Photos hoặc Google Photos."}}, {"@type": "Question", "name": "Nếu các nút đó không làm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Máy cũ dùng Home và nút nguồn. Máy rất cũ, trước Android 4, không có phím tắt sẵn."}}]}
@@ -88,6 +88,7 @@
           <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Hồng</a>
         </div></details>
         <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Đếm giờ</summary><div class="drop">
+          <a href="countdown.html">Đếm ngày</a>
           <a href="new-year-countdown.html">Đếm ngược năm mới</a>
           <a href="lunar-new-year-countdown.html">Đếm ngược Tết</a>
         </div></details>
@@ -115,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Trình duyệt của bạn trông giống {name}. " data-open="Mở hướng dẫn {name}" data-android="Android" data-ios="iPhone hoặc iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Đường dẫn"><a href="/vi/">Hướng dẫn chụp màn hình</a><span aria-hidden="true">/</span><span>Android</span></nav>
         <p class="eyebrow">Android</p>
@@ -154,7 +156,6 @@
       <p>© 2026 take-a-screenshot.one. Hướng dẫn phím tắt.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

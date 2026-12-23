@@ -1,4 +1,4 @@
-const CACHE = "screenshot-v21";
+const CACHE = "screenshot-v23";
 const PRECACHE = [
   "/",
   "/android.html",
@@ -8,6 +8,11 @@ const PRECACHE = [
   "/chrome-os.html",
   "/linux.html",
   "/white-screen.html",
+  "/js/counter.js?v=23",
+  "/css/counter.css?v=23",
+  "/countdown.webmanifest",
+  "/vi/countdown.html",
+  "/countdown.html",
   "/lunar-new-year-countdown.html",
   "/new-year-countdown.html",
   "/tools.html",
@@ -15,13 +20,13 @@ const PRECACHE = [
   "/privacy.html",
   "/terms.html",
   "/404.html",
-  "/css/site.css?v=21",
+  "/css/site.css?v=23",
   "/llms.txt",
-  "/js/hint.js?v=21",
-  "/js/capture.js?v=21",
-  "/js/pwa.js?v=21",
-  "/js/countdown.js?v=21",
-  "/js/white-screen.js?v=21",
+  "/js/hint.js?v=23",
+  "/js/capture.js?v=23",
+  "/js/pwa.js?v=23",
+  "/js/countdown.js?v=23",
+  "/js/white-screen.js?v=23",
   "/favicon.svg",
   "/favicon.ico",
   "/favicon-32.png",
@@ -87,3 +92,12 @@ async function cacheFirst(request) {
   }
   return fresh;
 }
+
+// A tap on a reminder opens the day counter.
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: "window" }).then((list) => {
+    const open = list.find((client) => client.url.includes("/countdown.html"));
+    return open ? open.focus() : self.clients.openWindow("/countdown.html");
+  }));
+});

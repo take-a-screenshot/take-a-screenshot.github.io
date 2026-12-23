@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-02", "name": "如何在 Chromebook 上截图", "description": "如何在 Chromebook 上截图。按住 Ctrl，再按显示窗口键。Chrome OS 会把图片存到下载内容。", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "整个屏幕", "text": "按住 Ctrl，再按显示窗口键。PNG 会存到下载内容。"}, {"@type": "HowToStep", "name": "一部分", "text": "按住 Ctrl 和 Shift，按显示窗口键，再拖出一个矩形。"}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-02", "name": "如何在 Chromebook 上截图", "description": "如何在 Chromebook 上截图。按住 Ctrl，再按显示窗口键。Chrome OS 会把图片存到下载内容。", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "整个屏幕", "text": "按住 Ctrl，再按显示窗口键。PNG 会存到下载内容。"}, {"@type": "HowToStep", "name": "一部分", "text": "按住 Ctrl 和 Shift，按显示窗口键，再拖出一个矩形。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/zh/chromebook.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "如何在 Chromebook 上截图？", "acceptedAnswer": {"@type": "Answer", "text": "按住 Ctrl，再按显示窗口键。那个键在最上面一排，看起来像一个矩形旁边有线条。"}}, {"@type": "Question", "name": "怎样截 Chromebook 屏幕的一部分？", "acceptedAnswer": {"@type": "Answer", "text": "按住 Ctrl 和 Shift，再按显示窗口键，然后拖出一个矩形。"}}, {"@type": "Question", "name": "Chrome OS 把截图存在哪里？", "acceptedAnswer": {"@type": "Answer", "text": "在下载内容文件夹里，可以从文件应用打开。"}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="你的浏览器看起来像 {name}。" data-open="打开 {name} 指南" data-android="Android" data-ios="iPhone 或 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="路径"><a href="/zh/">截图指南</a><span aria-hidden="true">/</span><span>Chromebook</span></nav>
         <p class="eyebrow">Chromebook</p>
@@ -153,7 +154,6 @@
       <p>© 2026 take-a-screenshot.one. 快捷键指南。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

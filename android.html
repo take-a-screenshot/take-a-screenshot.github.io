@@ -57,26 +57,19 @@
   <meta name="twitter:image:alt" content="Android screenshot shortcut: Power and Volume down">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"HowTo","inLanguage":"en","dateModified":"2026-11-30","author":{"@type":"Organization","name":"take a screenshot","url":"https://take-a-screenshot.one/"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".lede",".updated"]},"image":"https://take-a-screenshot.one/img/android.svg","name":"How to screenshot on Android","step":[
-    {"@type":"HowToStep","name":"Press the two buttons","text":"Hold Power and Volume down together for a moment. The screen flashes and the phone saves a photo."},
-    {"@type":"HowToStep","name":"Find the picture","text":"Open Gallery or Photos and look in the Screenshots album."}
-  ]}
+  {"@context": "https://schema.org", "@type": "VideoObject", "name": "How to Screenshot on Android", "description": "Screenshot on Samsung Galaxy and Pixel phones with power and volume down, and what to do if the power menu opens instead.", "thumbnailUrl": "https://i.ytimg.com/vi/T-HhtZtiOs8/hqdefault.jpg", "uploadDate": "2026-12-23T21:48:00+07:00", "duration": "PT41S", "embedUrl": "https://www.youtube.com/embed/T-HhtZtiOs8", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Screenshot guides","item":"https://take-a-screenshot.one/"},
-      {"@type":"ListItem","position":2,"name":"Android","item":"https://take-a-screenshot.one/android.html"}
-    ]},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"How do I take a screenshot on Android?","acceptedAnswer":{"@type":"Answer","text":"Hold the power button and volume down together for about a second, then let go."}},
-      {"@type":"Question","name":"Where are Android screenshots saved?","acceptedAnswer":{"@type":"Answer","text":"In the Screenshots album inside Gallery, Photos, or Google Photos."}},
-      {"@type":"Question","name":"What if the Android screenshot buttons do nothing?","acceptedAnswer":{"@type":"Answer","text":"Older phones used Home and Power. Devices from before Android 4 have no built-in shortcut."}}
-    ]}
-  ]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "en", "dateModified": "2026-12-23", "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lede", ".updated"]}, "image": "https://take-a-screenshot.one/img/android.svg", "name": "How to screenshot on Android", "step": [{"@type": "HowToStep", "name": "Press the two buttons", "text": "Hold Power and Volume down together for a moment. The screen flashes and the phone saves a photo."}, {"@type": "HowToStep", "name": "Find the picture", "text": "Open Gallery or Photos and look in the Screenshots album."}], "url": "https://take-a-screenshot.one/android.html", "description": "How to screenshot on Android, including Samsung and Pixel phones. Hold Power and Volume down together. The picture is saved in Screenshots.", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Screenshot guides", "item": "https://take-a-screenshot.one/"}, {"@type": "ListItem", "position": 2, "name": "Android", "item": "https://take-a-screenshot.one/android.html"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I take a screenshot on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Hold the power button and volume down together for about a second, then let go."}}, {"@type": "Question", "name": "Where are Android screenshots saved?", "acceptedAnswer": {"@type": "Answer", "text": "In the Screenshots album inside Gallery, Photos, or Google Photos."}}, {"@type": "Question", "name": "What if the Android screenshot buttons do nothing?", "acceptedAnswer": {"@type": "Answer", "text": "Older phones used Home and Power. Devices from before Android 4 have no built-in shortcut."}}]}
   </script>
 </head>
 <body data-page="android">
@@ -105,6 +98,7 @@
           <a href="white-screen.html#pink"><i style="background:#ff9ebb"></i>Pink</a>
         </div></details>
         <details><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Timers</summary><div class="drop">
+          <a href="countdown.html">Day counter</a>
           <a href="new-year-countdown.html">New Year countdown</a>
           <a href="lunar-new-year-countdown.html">Lunar New Year countdown</a>
         </div></details>
@@ -133,12 +127,13 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Screenshot guides</a><span aria-hidden="true">/</span><span>Android</span></nav>
         <p class="eyebrow">Android</p>
         <h1>How to screenshot on Android</h1>
         <p class="lede">How to screenshot on Android: press Power and Volume down together for about a second, then let go. This is the same shortcut on Samsung Galaxy and Pixel phones. The picture is saved in the Screenshots album.</p>
-        <p class="updated">Updated 30 November 2026.</p>
+        <p class="updated">Updated 23 December 2026.</p>
         <figure class="guide-figure">
           <img src="img/android.svg" width="1200" height="630" alt="A phone with Volume down and Power marked on the right edge.">
           <figcaption>Hold Volume down and Power for about a second, then release.</figcaption>
@@ -154,6 +149,12 @@
           </p>
           <p class="equals"><span>=</span><span>The screen flashes, or a thumbnail slides in from the edge. The device saves the whole screen as a photo.</span></p>
         </div>
+
+        <section class="qa">
+          <h2>Watch: Android screenshots in under a minute</h2>
+          <a class="video-frame yt" href="https://www.youtube.com/watch?v=T-HhtZtiOs8" data-yt="T-HhtZtiOs8" aria-label="How to Screenshot on Android"><img src="https://i.ytimg.com/vi_webp/T-HhtZtiOs8/hq720.webp" alt="" width="1280" height="720" loading="lazy"><svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12"/><path d="M27 14l18 10-18 10z"/></svg></a>
+          <p><a href="https://www.youtube.com/watch?v=T-HhtZtiOs8">Watch on YouTube</a></p>
+        </section>
 
         <section class="qa">
           <h2>Where do I find it?</h2>
@@ -211,7 +212,6 @@
       <p>© 2026 take-a-screenshot.one. A shortcut guide.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

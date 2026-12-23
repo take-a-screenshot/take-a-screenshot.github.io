@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-02", "name": "iPhone でスクリーンショットを撮る方法", "description": "iPhone で画面を撮る方法。サイドボタンと音量アップを同時に押し、すぐ離します。写真は写真アプリに保存されます。", "image": "https://take-a-screenshot.one/img/ios.svg", "step": [{"@type": "HowToStep", "name": "ホームのない iPhone", "text": "サイドボタンと音量アップを同時に押し、すぐ離します。"}, {"@type": "HowToStep", "name": "ホームのある iPhone", "text": "サイドボタンとホームを同時に押し、離します。"}, {"@type": "HowToStep", "name": "写真を見つける", "text": "写真を開き、Screenshots に入ります。"}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-02", "name": "iPhone でスクリーンショットを撮る方法", "description": "iPhone で画面を撮る方法。サイドボタンと音量アップを同時に押し、すぐ離します。写真は写真アプリに保存されます。", "image": "https://take-a-screenshot.one/img/ios.svg", "step": [{"@type": "HowToStep", "name": "ホームのない iPhone", "text": "サイドボタンと音量アップを同時に押し、すぐ離します。"}, {"@type": "HowToStep", "name": "ホームのある iPhone", "text": "サイドボタンとホームを同時に押し、離します。"}, {"@type": "HowToStep", "name": "写真を見つける", "text": "写真を開き、Screenshots に入ります。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ja/ios.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ホームボタンのない iPhone を撮るには？", "acceptedAnswer": {"@type": "Answer", "text": "サイドボタンと音量アップを同時に押し、両方をすぐ離します。"}}, {"@type": "Question", "name": "ホームボタンのある iPhone を撮るには？", "acceptedAnswer": {"@type": "Answer", "text": "サイドボタンとホームボタンを同時に押し、離します。"}}, {"@type": "Question", "name": "iPhone はスクリーンショットをどこに保存しますか？", "acceptedAnswer": {"@type": "Answer", "text": "写真アプリの Screenshots アルバムと、最近の項目です。"}}]}
@@ -116,6 +116,7 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="このブラウザは {name} のようです。" data-open="{name} の案内を開く" data-android="Android" data-ios="iPhone または iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="経路"><a href="/ja/">スクリーンショット案内</a><span aria-hidden="true">/</span><span>iOS / iPadOS</span></nav>
         <p class="eyebrow">iOS / iPadOS</p>
@@ -155,7 +156,6 @@
       <p>© 2026 take-a-screenshot.one. ショートカットの案内です。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>

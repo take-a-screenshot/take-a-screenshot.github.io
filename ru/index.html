@@ -51,11 +51,11 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap">
-  <link rel="stylesheet" href="/css/site.css?v=21">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=23">
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ru", "dateModified": "2026-12-02", "name": "Как сделать снимок экрана в Windows", "description": "Как сделать снимок экрана в Windows и на ноутбуке с Windows. Удерживайте клавишу Windows и Shift, затем нажмите S. Вставьте через Ctrl + V.", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "Снять область", "text": "Удерживайте клавишу Windows и Shift, затем нажмите S. Перетащите прямоугольник. Windows копирует картинку в буфер обмена."}, {"@type": "HowToStep", "name": "Вставить", "text": "Удерживайте Ctrl и нажмите V в документе, письме или чате, который вы правите."}, {"@type": "HowToStep", "name": "Сохранить файл", "text": "Откройте Paint, вставьте и сохраните PNG или JPEG. Либо нажмите Windows и PrtScn, чтобы сохранить весь экран в Pictures, Screenshots."}]}
+  {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ru", "dateModified": "2026-12-23", "name": "Как сделать снимок экрана в Windows", "description": "Как сделать снимок экрана в Windows и на ноутбуке с Windows. Удерживайте клавишу Windows и Shift, затем нажмите S. Вставьте через Ctrl + V.", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "Снять область", "text": "Удерживайте клавишу Windows и Shift, затем нажмите S. Перетащите прямоугольник. Windows копирует картинку в буфер обмена."}, {"@type": "HowToStep", "name": "Вставить", "text": "Удерживайте Ctrl и нажмите V в документе, письме или чате, который вы правите."}, {"@type": "HowToStep", "name": "Сохранить файл", "text": "Откройте Paint, вставьте и сохраните PNG или JPEG. Либо нажмите Windows и PrtScn, чтобы сохранить весь экран в Pictures, Screenshots."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ru/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как сделать снимок экрана в Windows 11?", "acceptedAnswer": {"@type": "Answer", "text": "Удерживайте клавишу Windows и Shift, затем нажмите S. Перетащите нужную область. Картинка уходит в буфер обмена."}}, {"@type": "Question", "name": "Куда Windows сохраняет снимки экрана?", "acceptedAnswer": {"@type": "Answer", "text": "Win + PrtScn записывает PNG в Pictures\\Screenshots. В Windows 11 приложение «Ножницы» также сохраняет файл, если включено автосохранение. Папку сохранения можно проверить в настройках приложения."}}, {"@type": "Question", "name": "Как вставить снимок экрана?", "acceptedAnswer": {"@type": "Answer", "text": "Щёлкните документ, письмо или чат, затем удерживайте Ctrl и нажмите V."}}]}
@@ -95,7 +95,7 @@
       </nav>
       <nav class="lang-nav" aria-label="Язык">
         <details><summary aria-label="Язык: Русский"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18"/></svg><span>Русский</span></summary><div class="drop">
-          <a href="/ru/" lang="en" hreflang="en">English</a>
+          <a href="/" lang="en" hreflang="en">English</a>
           <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
           <a href="/zh/" lang="zh" hreflang="zh">中文</a>
           <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
@@ -116,16 +116,17 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="Ваш браузер похож на {name}. " data-open="Открыть руководство {name}" data-android="Android" data-ios="iPhone или iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
+      <script src="/js/hint.js?v=23"></script>
       <article class="sheet">
         <nav class="crumbs" aria-label="Путь"><a href="/ru/">Руководство по снимку экрана</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
         <h1>Как сделать снимок экрана в Windows</h1>
         <p class="lede">Чтобы сделать снимок экрана в Windows, удерживайте клавишу Windows и Shift, затем нажмите S. Перетащите нужную область. Windows копирует картинку в буфер обмена, и её можно сразу вставить.</p>
-        <p class="updated">Обновлено 2 декабря 2026.</p>
+        <p class="updated">Обновлено 23 декабря 2026.</p>
         <section class="qa" id="capture">
           <p class="eyebrow">Онлайн</p>
           <h2>Сделать снимок экрана онлайн</h2>
-          <p>Этот инструмент делает снимок онлайн в браузере. Выберите экран, окно или вкладку. Можно добавить фон и обратный отсчёт, затем сохранить PNG, JPEG или WEBP. Картинка остаётся в этом браузере и не загружается.</p>
+          <p>Этот инструмент делает снимок онлайн в браузере. Выберите экран, окно или вкладку. Можно добавить фон и обратный отсчёт, затем сохранить PNG, JPEG или WEBP. Картинка остаётся в этом браузере и не загружается. <a href="#about-the-tool">Как это работает</a></p>
           <p>Чтобы сделать снимок на компьютере с Windows, смотрите <a href="#windows-pc">сочетание ниже</a>.</p>
           <div class="capture-stage" id="capture-stage">
             <video id="capture-video" autoplay muted playsinline></video>
@@ -170,15 +171,13 @@
           <figcaption>Win + Shift + S копирует выбранную область в буфер обмена.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Снимок экрана в Windows: Win + Shift + S открывает Snipping Tool.">
+          <picture><source type="image/webp" srcset="/img/how-to-screenshot-on-windows.webp"><img loading="lazy" src="/img/how-to-screenshot-on-windows.jpg" width="1024" height="576" alt="Снимок экрана в Windows: Win + Shift + S открывает Snipping Tool."></picture>
           <figcaption>Win + Shift + S открывает Snipping Tool, чтобы снять часть экрана.</figcaption>
         </figure>
         <section class="qa">
           <h2>Как сделать снимок экрана в Windows 11</h2>
           <p>Те же клавиши плюс новые инструменты Snipping Tool. Это занимает меньше минуты.</p>
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/eQfMzMl7Zig" title="How to Screenshot on Windows 11" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-          </div>
+          <a class="video-frame yt" href="https://www.youtube.com/watch?v=eQfMzMl7Zig" data-yt="eQfMzMl7Zig" aria-label="How to Screenshot on Windows 11"><img src="https://i.ytimg.com/vi_webp/eQfMzMl7Zig/hq720.webp" alt="" width="1280" height="720" loading="lazy"><svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12"/><path d="M27 14l18 10-18 10z"/></svg></a>
           <p><a href="https://www.youtube.com/watch?v=eQfMzMl7Zig">Смотреть на YouTube</a></p>
         </section>
         <div class="hero-keys">
@@ -209,20 +208,34 @@
             <tr><td>Win + PrtScn</td><td>Весь экран, сохранённый файлом в Pictures\Screenshots.</td></tr>
           </tbody></table>
         <figure class="guide-figure">
-          <img src="/img/print-screen-key-desktop-keyboard.jpg" width="1200" height="900" loading="lazy" alt="Клавиша Print Screen, обведённая на настольной клавиатуре, справа от F12.">
+          <picture><source type="image/webp" srcset="/img/print-screen-key-desktop-keyboard.webp"><img src="/img/print-screen-key-desktop-keyboard.jpg" width="1200" height="900" loading="lazy" alt="Клавиша Print Screen, обведённая на настольной клавиатуре, справа от F12."></picture>
           <figcaption>На настольной клавиатуре Print Screen находится справа от F12, рядом со Scroll Lock.</figcaption>
         </figure>
         </section>
         <section class="qa"><h2>Есть приложение, которое делает только это?</h2><p>Да. Нажмите клавишу Windows, введите <strong>Snipping Tool</strong> и откройте его. Оттуда можно снять область, окно или весь экран и записать короткое видео. Win + Shift + S — тот же инструмент, открытый с клавиатуры.</p><p>Xbox Game Bar тоже может записать окно. Удерживайте Win и Alt, затем нажмите R. Это запись, а не неподвижная картинка.</p></section>
         <section class="qa"><h2>Как сделать снимок экрана на ноутбуке</h2>
         <figure class="guide-figure">
-          <img src="/img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="Снимок экрана Windows на ноутбуке.">
+          <img loading="lazy" src="/img/how-to-screenshot-on-windows.gif" width="1000" height="470" alt="Снимок экрана Windows на ноутбуке.">
           <figcaption>Ноутбук с Windows использует то же сочетание Win + Shift + S.</figcaption>
         </figure>
         <figure class="guide-figure">
-          <img src="/img/print-screen-key-laptop.jpg" width="1200" height="900" loading="lazy" alt="Клавиша PrtSc, обведённая на клавиатуре ноутбука, между Insert и Delete.">
+          <picture><source type="image/webp" srcset="/img/print-screen-key-laptop.webp"><img src="/img/print-screen-key-laptop.jpg" width="1200" height="900" loading="lazy" alt="Клавиша PrtSc, обведённая на клавиатуре ноутбука, между Insert и Delete."></picture>
           <figcaption>На этом ноутбуке клавиша подписана PrtSc. Она в верхнем ряду, между Insert и Delete.</figcaption>
         </figure><p>Ноутбук с Windows использует те же клавиши. Удерживайте клавишу Windows и Shift, затем нажмите S. Если Print Screen ничего не делает, клавиша может делиться с функциональной, нажмите ещё Fn. У MacBook другое сочетание. Смотрите <a href="mac.html">как сделать снимок экрана на Mac</a>.</p></section>
+        <section class="qa" id="about-the-tool">
+          <h2>Что такое онлайн-инструмент для снимков экрана?</h2>
+          <p>Это бесплатный инструмент, который работает в браузере на компьютере. Не нужно ничего устанавливать или создавать аккаунт. Он снимает экран, окно или вкладку, а картинку можно скачать или вставить.</p>
+          <p>Чтобы начать, <a href="#capture">перейдите к инструменту</a> и выполните следующие шаги:</p>
+          <ol class="steps">
+            <li><span>Нажмите <strong>Выбрать, что снимать</strong> и укажите экран, окно или вкладку. Сначала браузер попросит разрешение.</span></li>
+            <li><span>Проверьте изображение в реальном времени. При необходимости добавьте фон, обратный отсчёт до 10 секунд или выберите другой формат.</span></li>
+            <li><span>Нажмите <strong>Снять</strong>, затем <strong>Скачать</strong> или <strong>Копировать</strong>.</span></li>
+          </ol>
+          <p>Инструмент выручит, если нельзя установить программу, не работает клавиша Print Screen или нужен цветной фон за картинкой. Если требуется только часть экрана, быстрее нажать Win + Shift + S: этот инструмент снимает выбранное целиком и не обрезает.</p>
+          <p>Для текста и меню выбирайте PNG, в нём буквы остаются чёткими. Для фотографий файлы JPEG и WEBP обычно меньше. Если эти два формата не копируются, выберите PNG или скачайте файл.</p>
+          <p>Картинка создаётся на вашем компьютере и никуда не загружается. Скачайте её до закрытия страницы, потому что сайт не хранит копию.</p>
+          <p>Мобильные браузеры обычно не разрешают сайтам снимать экран. На телефоне используйте кнопки: откройте <a href="ios.html">инструкцию для iPhone и iPad</a> или <a href="android.html">инструкцию для Android</a>. Некоторые защищённые видео могут получиться чёрными.</p>
+        </section>
         <section class="qa">
           <h2>Короткие ответы</h2>
           <ul class="faq-list">
@@ -250,8 +263,7 @@
       <p>© 2026 take-a-screenshot.one. Справочник сочетаний клавиш.</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=21"></script>
-  <script src="/js/pwa.js?v=21"></script>
-  <script src="/js/hint.js?v=21"></script>
+  <script src="/js/capture.js?v=23"></script>
+  <script src="/js/pwa.js?v=23"></script>
 </body>
 </html>
