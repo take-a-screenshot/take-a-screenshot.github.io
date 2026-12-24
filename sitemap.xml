@@ -986,6 +986,13 @@
   <url>
     <loc>https://take-a-screenshot.one/how-to-use-word-counter.html</loc>
     <lastmod>2026-12-24</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/a3tV6P5nDso/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Use a Word Counter in Your Browser</video:title>
+      <video:description>Count words and characters, stay under a limit, change case, remove extra spaces, find and replace, and check the reading level. Step by step.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/a3tV6P5nDso</video:player_loc>
+      <video:duration>50</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://take-a-screenshot.one/vi/how-to-use-word-counter.html</loc>
