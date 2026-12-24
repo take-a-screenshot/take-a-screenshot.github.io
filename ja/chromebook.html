@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-chromebook.png">
   <meta name="twitter:image:alt" content="Chromebook screenshot shortcut: Ctrl and Show windows">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ja.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-02", "name": "Chromebook でスクリーンショットを撮る方法", "description": "Chromebook で画面を撮る方法。Ctrl を押したままウィンドウ表示キーを押します。Chrome OS は画像をダウンロードに保存します。", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "画面全体", "text": "Ctrl を押したままウィンドウ表示を押します。PNG はダウンロードに保存されます。"}, {"@type": "HowToStep", "name": "一部", "text": "Ctrl と Shift を押し、ウィンドウ表示を押して四角をドラッグします。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ja/chromebook.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="このブラウザは {name} のようです。" data-open="{name} の案内を開く" data-android="Android" data-ios="iPhone または iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="経路"><a href="/ja/">スクリーンショット案内</a><span aria-hidden="true">/</span><span>Chromebook</span></nav>
         <p class="eyebrow">Chromebook</p>
+        <nav class="os" aria-label="撮影"><a href="/ja/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html" aria-current="page">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Ctrl</kbd><kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="13" height="12"/><path d="M18 6v12M22 6v12"/></svg></kbd></div>
         <h1>Chromebook でスクリーンショットを撮る方法</h1>
         <p class="lede">Chromebook で画面を撮るには、Ctrl を押したままウィンドウ表示キーを押します。Chrome OS は画像をダウンロードに保存します。Chromebox も同じキーです。</p>
         <p class="updated">2026年12月2日更新。</p>
+        </div>
         <figure class="guide-figure"><img src="/img/chrome-os.svg" width="1200" height="630" alt="Chromebook のキー。Ctrl と、横に二本線のある四角のウィンドウ表示キー。"><figcaption>Ctrl + ウィンドウ表示は、画面全体をダウンロードに撮ります。</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">画面全体</p><p class="combo"><span class="verb">押したまま</span> <kbd>Ctrl</kbd> <span class="verb">そして押す</span> <kbd>ウィンドウ表示</kbd></p><p class="equals"><span>=</span><span>Chrome OS は画面全体を撮り、ダウンロードフォルダに PNG を保存します。隅にプレビューが出ることが多いです。</span></p><p class="note">ウィンドウ表示キーは最上段にあり、多くのほかのキーボードでは F5 の位置です。横に二本線のある四角に見えます。そのキーが F5 として動いているときは、同じショートカットは Ctrl と F5 です。</p></div>
 <section class="qa"><h2>画面の一部だけを撮るには？</h2><p class="combo"><span class="verb">押したまま</span> <kbd>Ctrl</kbd> <span class="verb">と</span> <kbd>Shift</kbd> <span class="verb">そして押す</span> <kbd>ウィンドウ表示</kbd></p><p class="equals"><span>=</span><span>ポインタが十字になります。四角をドラッグします。Chrome OS はその範囲をダウンロードに保存します。ファンクションキーなら Ctrl + Shift + F5 です。</span></p><p>同じバーをウィンドウ、全画面、または画面録画に切り替えられます。ファイルがしまわれる前に編集したいときはプレビューをクリックします。</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. ショートカットの案内です。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

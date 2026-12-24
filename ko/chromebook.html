@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-chromebook.png">
   <meta name="twitter:image:alt" content="Chromebook screenshot shortcut: Ctrl and Show windows">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ko.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ko", "dateModified": "2026-12-02", "name": "Chromebook에서 스크린샷 찍는 방법", "description": "Chromebook에서 화면을 찍는 방법. Ctrl을 누른 채 창 표시 키를 누릅니다. Chrome OS는 그림을 다운로드에 저장합니다.", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "화면 전체", "text": "Ctrl을 누른 채 창 표시를 누릅니다. PNG는 다운로드에 저장됩니다."}, {"@type": "HowToStep", "name": "일부", "text": "Ctrl과 Shift를 누르고 창 표시를 누른 뒤 사각형을 드래그합니다."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ko/chromebook.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="이 브라우저는 {name}처럼 보입니다. " data-open="{name} 안내 열기" data-android="Android" data-ios="iPhone 또는 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="경로"><a href="/ko/">스크린샷 안내</a><span aria-hidden="true">/</span><span>Chromebook</span></nav>
         <p class="eyebrow">Chromebook</p>
+        <nav class="os" aria-label="캡처"><a href="/ko/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html" aria-current="page">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Ctrl</kbd><kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="13" height="12"/><path d="M18 6v12M22 6v12"/></svg></kbd></div>
         <h1>Chromebook에서 스크린샷 찍는 방법</h1>
         <p class="lede">Chromebook에서 화면을 찍으려면 Ctrl을 누른 채 창 표시 키를 누릅니다. Chrome OS는 그림을 다운로드에 저장합니다. Chromebox도 같은 키입니다.</p>
         <p class="updated">2026년 12월 2일 업데이트.</p>
+        </div>
         <figure class="guide-figure"><img src="/img/chrome-os.svg" width="1200" height="630" alt="Chromebook 키. Ctrl과, 옆에 두 줄이 있는 사각형인 창 표시 키."><figcaption>Ctrl + 창 표시는 화면 전체를 다운로드에 찍습니다.</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">화면 전체</p><p class="combo"><span class="verb">누른 채</span> <kbd>Ctrl</kbd> <span class="verb">그리고 누름</span> <kbd>창 표시</kbd></p><p class="equals"><span>=</span><span>Chrome OS는 화면 전체를 찍고 다운로드 폴더에 PNG를 저장합니다. 모서리에 미리보기가 보통 나타납니다.</span></p><p class="note">창 표시 키는 맨 위 줄에 있고, 많은 다른 키보드에서는 F5 자리입니다. 옆에 두 줄이 있는 사각형처럼 보입니다. 그 키가 F5로 동작하면 같은 단축키는 Ctrl과 F5입니다.</p></div>
 <section class="qa"><h2>화면의 일부만 찍으려면?</h2><p class="combo"><span class="verb">누른 채</span> <kbd>Ctrl</kbd> <span class="verb">과</span> <kbd>Shift</kbd> <span class="verb">그리고 누름</span> <kbd>창 표시</kbd></p><p class="equals"><span>=</span><span>포인터가 십자가가 됩니다. 사각형을 드래그합니다. Chrome OS는 그 영역을 다운로드에 저장합니다. 기능 키라면 Ctrl + Shift + F5입니다.</span></p><p>같은 막대를 창, 전체 화면 또는 화면 녹화로 바꿀 수 있습니다. 파일이 치워지기 전에 편집하려면 미리보기를 클릭합니다.</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. 단축키 안내입니다.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

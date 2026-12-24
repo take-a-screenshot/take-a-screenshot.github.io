@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-mac.png">
   <meta name="twitter:image:alt" content="Mac screenshot shortcut: Shift, Command, and 3">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ar.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ar", "dateModified": "2026-12-02", "name": "كيف تلتقط لقطة شاشة على Mac", "description": "كيف تلتقط لقطة شاشة على Mac وعلى MacBook. اضغط Shift و Command و 3 معًا. يُحفظ PNG على سطح المكتب.", "image": "https://take-a-screenshot.one/img/mac.svg", "step": [{"@type": "HowToStep", "name": "الشاشة كلها", "text": "اضغط Shift و Command و 3 معًا ثم ارفع أصابعك. يُحفظ PNG على سطح المكتب."}, {"@type": "HowToStep", "name": "جزء", "text": "اضغط Shift و Command و 4 ثم اسحب وارفع إصبعك."}, {"@type": "HowToStep", "name": "نافذة واحدة", "text": "اضغط Shift و Command و 4 ثم المسافة ثم انقر النافذة."}, {"@type": "HowToStep", "name": "الحافظة", "text": "أضف Control إلى الاختصار ثم الصق بـ Command + V."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ar/mac.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="يبدو متصفحك مثل {name}. " data-open="افتح دليل {name}" data-android="Android" data-ios="iPhone أو iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="المسار"><a href="/ar/">دليل لقطة الشاشة</a><span aria-hidden="true">/</span><span>Mac</span></nav>
         <p class="eyebrow">Mac</p>
+        <nav class="os" aria-label="التقاط"><a href="/ar/">Windows</a><a href="mac.html" aria-current="page">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>3</kbd></div>
         <h1>كيف تلتقط لقطة شاشة على Mac</h1>
         <p class="lede">لالتقاط الشاشة على Mac، بما في ذلك MacBook، اضغط Shift و Command و 3 معًا ثم ارفع أصابعك. تظهر صورة مصغرة في الزاوية. انقرها للتحرير، أو انتظر حتى يحفظ macOS ملف PNG على سطح المكتب.</p>
         <p class="updated">تم التحديث في 2 ديسمبر 2026.</p>
+        </div>
         <figure class="guide-figure">
           <img src="/img/mac.svg" width="1200" height="630" alt="مفاتيح Mac هي Shift و Command و 3، تُضغط معًا لالتقاط الشاشة كلها.">
           <figcaption>يلتقط Shift + Command + 3 كل الشاشات. رسم Apple للمفاتيح موجود في <a href="https://support.apple.com/en-vn/102646">Take a screenshot on Mac</a>.</figcaption>
@@ -190,6 +193,6 @@
       <p>© 2026 take-a-screenshot.one. دليل اختصارات.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

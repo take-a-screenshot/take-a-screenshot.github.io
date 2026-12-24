@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-windows.png">
   <meta name="twitter:image:alt" content="Windows screenshot shortcut: Win, Shift, and S">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ko.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ko", "dateModified": "2026-12-23", "name": "Windows에서 스크린샷 찍는 방법", "description": "Windows와 Windows 노트북에서 화면을 찍는 방법. Windows 키와 Shift를 누른 채 S를 누릅니다. Ctrl + V로 붙여 넣습니다.", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "영역 찍기", "text": "Windows 키와 Shift를 누른 채 S를 누릅니다. 사각형을 드래그합니다. Windows가 클립보드에 복사합니다."}, {"@type": "HowToStep", "name": "붙여 넣기", "text": "편집 중인 문서, 메일 또는 채팅에서 Ctrl을 누른 채 V를 누릅니다."}, {"@type": "HowToStep", "name": "파일 저장", "text": "그림판을 열고 붙여 넣은 뒤 PNG 또는 JPEG로 저장합니다. 또는 Windows와 PrtScn을 눌러 화면 전체를 사진의 Screenshots에 저장합니다."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ko/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="이 브라우저는 {name}처럼 보입니다. " data-open="{name} 안내 열기" data-android="Android" data-ios="iPhone 또는 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="경로"><a href="/ko/">스크린샷 안내</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
+        <nav class="os" aria-label="캡처"><a href="/ko/" aria-current="page">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd><svg viewBox="0 0 16 16"><path fill="currentColor" d="M1 2.8 6.7 2v5.3H1V2.8Zm6.5-.9L15 1v6.3H7.5V1.9ZM1 8.5h5.7v5.4L1 13V8.5Zm6.5 0H15V15l-7.5-1.1V8.5Z"/></svg></kbd><kbd class="wide">Shift</kbd><kbd>S</kbd></div>
         <h1>Windows에서 스크린샷 찍는 방법</h1>
         <p class="lede">Windows에서 화면을 찍으려면 Windows 키와 Shift를 누른 채 S를 누릅니다. 원하는 영역을 드래그합니다. Windows는 그 그림을 클립보드에 복사하고, 바로 붙여 넣을 수 있습니다.</p>
         <p class="updated">2026년 12월 23일 업데이트.</p>
+        </div>
         <section class="qa" id="capture">
           <p class="eyebrow">온라인</p>
           <h2>온라인으로 화면 찍기</h2>
@@ -270,7 +273,7 @@
       <p>© 2026 take-a-screenshot.one. 단축키 안내입니다.</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=25"></script>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/capture.js?v=26"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

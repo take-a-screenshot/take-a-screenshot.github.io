@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-linux.png">
   <meta name="twitter:image:alt" content="Linux screenshot shortcut: Print Screen">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ar.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ar", "dateModified": "2026-12-02", "name": "كيف تلتقط لقطة شاشة في Linux", "description": "كيف تلتقط لقطة شاشة في Linux. اضغط مفتاح Print Screen. على GNOME و KDE Plasma و Xfce تُحفظ الصورة أو تُفتح أداة الالتقاط في سطح المكتب.", "image": "https://take-a-screenshot.one/img/linux.svg", "step": [{"@type": "HowToStep", "name": "الشاشة كلها", "text": "اضغط Print Screen."}, {"@type": "HowToStep", "name": "نافذة واحدة", "text": "اضغط Alt ثم Print Screen."}, {"@type": "HowToStep", "name": "منطقة في GNOME", "text": "اضغط Shift ثم Print Screen ثم اسحب."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ar/linux.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="يبدو متصفحك مثل {name}. " data-open="افتح دليل {name}" data-android="Android" data-ios="iPhone أو iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="المسار"><a href="/ar/">دليل لقطة الشاشة</a><span aria-hidden="true">/</span><span>Linux</span></nav>
         <p class="eyebrow">Linux</p>
+        <nav class="os" aria-label="التقاط"><a href="/ar/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html" aria-current="page">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Print Screen</kbd></div>
         <h1>كيف تلتقط لقطة شاشة في Linux</h1>
         <p class="lede">لالتقاط الشاشة في Linux اضغط مفتاح Print Screen. على GNOME و KDE Plasma و Xfce تُحفظ الصورة أو تُفتح أداة الالتقاط في سطح المكتب.</p>
         <p class="updated">تم التحديث في 2 ديسمبر 2026.</p>
+        </div>
         <figure class="guide-figure"><img src="/img/linux.svg" width="1200" height="630" alt="مفتاح Print Screen مميز بجانب Scroll Lock و Pause."><figcaption>جرّب Print Screen أولًا. يلتقط Alt + PrtScn نافذة واحدة.</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">ابدأ هنا</p><p class="combo"><span class="verb">اضغط</span> <kbd>PrtScn</kbd></p><p class="equals"><span>=</span><span>تحصل على الشاشة كلها، أو على أداة صغيرة تسأل إن كنت تريد شاشة أو نافذة أو منطقة. غالبًا ينسخ GNOME الصورة ويعرض حفظها. يفتح Plasma تطبيق Spectacle.</span></p></div>
 <section class="qa"><h2>أين ذلك المفتاح؟</h2><p>انظر إلى المجموعة فوق مفاتيح الأسهم. غالبًا يكون بجانب Scroll Lock و Pause. قد يكون النص PrtScn أو PrtSc أو Print. على الحاسوب المحمول يكون أحيانًا مفتاح وظيفة، لذلك قد تحتاج إلى Fn أيضًا.</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. دليل اختصارات.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-windows.png">
   <meta name="twitter:image:alt" content="Windows screenshot shortcut: Win, Shift, and S">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-th.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "th", "dateModified": "2026-12-23", "name": "วิธีแคปหน้าจอ Windows", "description": "วิธีแคปหน้าจอ Windows และโน้ตบุ๊ก Windows กด Windows กับ Shift ค้างไว้ แล้วกด S วางด้วย Ctrl + V", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "แคปบริเวณ", "text": "กด Windows กับ Shift ค้างแล้วกด S ลากสี่เหลี่ยม Windows คัดลอกไปคลิปบอร์ด"}, {"@type": "HowToStep", "name": "วาง", "text": "กด Ctrl ค้างแล้วกด V ในเอกสาร จดหมาย หรือแชท"}, {"@type": "HowToStep", "name": "บันทึกไฟล์", "text": "เปิด Paint วาง แล้วบันทึกเป็น PNG หรือ JPEG หรือกด Windows กับ PrtScn เพื่อบันทึกทั้งจอใน Pictures, Screenshots"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/th/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="เบราว์เซอร์ของคุณดูเหมือน {name} " data-open="เปิดคู่มือ {name}" data-android="Android" data-ios="iPhone หรือ iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="เส้นทาง"><a href="/th/">คู่มือแคปหน้าจอ</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
+        <nav class="os" aria-label="แคปจอ"><a href="/th/" aria-current="page">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd><svg viewBox="0 0 16 16"><path fill="currentColor" d="M1 2.8 6.7 2v5.3H1V2.8Zm6.5-.9L15 1v6.3H7.5V1.9ZM1 8.5h5.7v5.4L1 13V8.5Zm6.5 0H15V15l-7.5-1.1V8.5Z"/></svg></kbd><kbd class="wide">Shift</kbd><kbd>S</kbd></div>
         <h1>วิธีแคปหน้าจอ Windows</h1>
         <p class="lede">แคปหน้าจอ Windows: กดปุ่ม Windows กับ Shift ค้างไว้ แล้วกด S ลากบริเวณที่ต้องการ Windows จะคัดลอกภาพไปคลิปบอร์ด พร้อมวาง</p>
         <p class="updated">อัปเดต 23 ธันวาคม 2026</p>
+        </div>
         <section class="qa" id="capture">
           <p class="eyebrow">ออนไลน์</p>
           <h2>แคปหน้าจอออนไลน์</h2>
@@ -270,7 +273,7 @@
       <p>© 2026 take-a-screenshot.one. คู่มือปุ่มลัด</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=25"></script>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/capture.js?v=26"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

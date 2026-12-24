@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-linux.png">
   <meta name="twitter:image:alt" content="Linux screenshot shortcut: Print Screen">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ko.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ko", "dateModified": "2026-12-02", "name": "Linux에서 스크린샷 찍는 방법", "description": "Linux에서 화면을 찍는 방법. Print Screen 키를 누릅니다. GNOME, KDE Plasma, Xfce에서는 그림을 저장하거나 데스크탑의 촬영 도구를 엽니다.", "image": "https://take-a-screenshot.one/img/linux.svg", "step": [{"@type": "HowToStep", "name": "화면 전체", "text": "Print Screen을 누릅니다."}, {"@type": "HowToStep", "name": "창 하나", "text": "Alt를 누른 채 Print Screen을 누릅니다."}, {"@type": "HowToStep", "name": "GNOME의 영역", "text": "Shift를 누르고 Print Screen을 누른 뒤 드래그합니다."}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ko/linux.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="이 브라우저는 {name}처럼 보입니다. " data-open="{name} 안내 열기" data-android="Android" data-ios="iPhone 또는 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="경로"><a href="/ko/">스크린샷 안내</a><span aria-hidden="true">/</span><span>Linux</span></nav>
         <p class="eyebrow">Linux</p>
+        <nav class="os" aria-label="캡처"><a href="/ko/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html" aria-current="page">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Print Screen</kbd></div>
         <h1>Linux에서 스크린샷 찍는 방법</h1>
         <p class="lede">Linux에서 화면을 찍으려면 Print Screen 키를 누릅니다. GNOME, KDE Plasma, Xfce에서는 그림을 저장하거나 데스크탑의 촬영 도구를 엽니다.</p>
         <p class="updated">2026년 12월 2일 업데이트.</p>
+        </div>
         <figure class="guide-figure"><img src="/img/linux.svg" width="1200" height="630" alt="Scroll Lock과 Pause 옆에 표시된 Print Screen."><figcaption>먼저 Print Screen을 시도합니다. Alt + PrtScn은 창 하나를 찍습니다.</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">여기서 시작</p><p class="combo"><span class="verb">누름</span> <kbd>PrtScn</kbd></p><p class="equals"><span>=</span><span>화면 전체를 얻거나, 화면, 창, 영역 중 무엇을 원하는지 묻는 작은 도구가 나옵니다. GNOME은 그림을 복사하고 저장도 자주 제안합니다. Plasma는 Spectacle을 엽니다.</span></p></div>
 <section class="qa"><h2>그 키는 어디에 있나요?</h2><p>화살표 키 위 묶음을 봅니다. 보통 Scroll Lock과 Pause 옆입니다. 글자는 PrtScn, PrtSc 또는 Print일 수 있습니다. 노트북에서는 기능 키인 경우가 있어 Fn이 필요할 수 있습니다.</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. 단축키 안내입니다.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-chromebook.png">
   <meta name="twitter:image:alt" content="Chromebook screenshot shortcut: Ctrl and Show windows">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-th.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "th", "dateModified": "2026-12-02", "name": "วิธีแคปหน้าจอ Chromebook", "description": "วิธีแคปหน้าจอ Chromebook กด Ctrl ค้างแล้วกดปุ่มแสดงหน้าต่าง Chrome OS บันทึกภาพใน Downloads", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "ทั้งจอ", "text": "กด Ctrl ค้างแล้วกดแสดงหน้าต่าง PNG ถูกบันทึกใน Downloads"}, {"@type": "HowToStep", "name": "บางส่วน", "text": "กด Ctrl กับ Shift แล้วกดแสดงหน้าต่าง แล้วลากสี่เหลี่ยม"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/th/chromebook.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="เบราว์เซอร์ของคุณดูเหมือน {name} " data-open="เปิดคู่มือ {name}" data-android="Android" data-ios="iPhone หรือ iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="เส้นทาง"><a href="/th/">คู่มือแคปหน้าจอ</a><span aria-hidden="true">/</span><span>Chromebook</span></nav>
         <p class="eyebrow">Chromebook</p>
+        <nav class="os" aria-label="แคปจอ"><a href="/th/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html" aria-current="page">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Ctrl</kbd><kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="13" height="12"/><path d="M18 6v12M22 6v12"/></svg></kbd></div>
         <h1>วิธีแคปหน้าจอ Chromebook</h1>
         <p class="lede">แคปหน้าจอ Chromebook: กด Ctrl ค้างแล้วกดปุ่มแสดงหน้าต่าง Chrome OS บันทึกภาพใน Downloads ปุ่มชุดเดียวกันใช้ได้บน Chromebox</p>
         <p class="updated">อัปเดต 2 ธันวาคม 2026</p>
+        </div>
         <figure class="guide-figure"><img src="/img/chrome-os.svg" width="1200" height="630" alt="ปุ่ม Chromebook คือ Ctrl และปุ่มแสดงหน้าต่าง รูปสี่เหลี่ยมมีเส้นสองเส้นข้าง ๆ"><figcaption>Ctrl + แสดงหน้าต่าง แคปทั้งจอลง Downloads</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">ทั้งจอ</p><p class="combo"><span class="verb">กดค้าง</span> <kbd>Ctrl</kbd> <span class="verb">แล้วกด</span> <kbd>แสดงหน้าต่าง</kbd></p><p class="equals"><span>=</span><span>Chrome OS แคปทั้งจอและบันทึก PNG ในโฟลเดอร์ Downloads มักมีภาพตัวอย่างที่มุม</span></p><p class="note">ปุ่มแสดงหน้าต่างอยู่แถวบน ตรงตำแหน่ง F5 ของแป้นพิมพ์อื่น ๆ หลายรุ่น ดูเหมือนสี่เหลี่ยมมีเส้นสองเส้นข้าง ๆ ถ้าปุ่มนั้นทำหน้าที่เป็น F5 ปุ่มลัดเดียวกันคือ Ctrl กับ F5</p></div>
 <section class="qa"><h2>แคปแค่บางส่วนอย่างไร</h2><p class="combo"><span class="verb">กดค้าง</span> <kbd>Ctrl</kbd> <span class="verb">และ</span> <kbd>Shift</kbd> <span class="verb">แล้วกด</span> <kbd>แสดงหน้าต่าง</kbd></p><p class="equals"><span>=</span><span>ตัวชี้เป็นกากบาท ลากสี่เหลี่ยม Chrome OS บันทึกบริเวณนั้นใน Downloads ถ้าเป็นปุ่มฟังก์ชัน นี่คือ Ctrl + Shift + F5</span></p><p>แถบแคปเดียวกันสลับเป็นหน้าต่าง ทั้งจอ หรืออัดหน้าจอได้ คลิกภาพตัวอย่างถ้าต้องการแก้ก่อนไฟล์ถูกเก็บ</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. คู่มือปุ่มลัด</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

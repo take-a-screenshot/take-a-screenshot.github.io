@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-windows.png">
   <meta name="twitter:image:alt" content="Windows screenshot shortcut: Win, Shift, and S">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-ja.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "ja", "dateModified": "2026-12-23", "name": "Windows でスクリーンショットを撮る方法", "description": "Windows と Windows ノートで画面を撮る方法。Windows キーと Shift を押しながら S を押します。Ctrl + V で貼り付けます。", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "範囲を撮る", "text": "Windows キーと Shift を押したまま S を押します。四角をドラッグします。Windows はそれをクリップボードにコピーします。"}, {"@type": "HowToStep", "name": "貼り付け", "text": "編集中の文書、メール、またはチャットで Ctrl を押したまま V を押します。"}, {"@type": "HowToStep", "name": "ファイルを保存", "text": "ペイントを開き、貼り付けて PNG か JPEG で保存します。または Windows と PrtScn を押し、画面全体をピクチャの Screenshots に保存します。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/ja/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="このブラウザは {name} のようです。" data-open="{name} の案内を開く" data-android="Android" data-ios="iPhone または iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="経路"><a href="/ja/">スクリーンショット案内</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
+        <nav class="os" aria-label="撮影"><a href="/ja/" aria-current="page">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd><svg viewBox="0 0 16 16"><path fill="currentColor" d="M1 2.8 6.7 2v5.3H1V2.8Zm6.5-.9L15 1v6.3H7.5V1.9ZM1 8.5h5.7v5.4L1 13V8.5Zm6.5 0H15V15l-7.5-1.1V8.5Z"/></svg></kbd><kbd class="wide">Shift</kbd><kbd>S</kbd></div>
         <h1>Windows でスクリーンショットを撮る方法</h1>
         <p class="lede">Windows で画面を撮るには、Windows キーと Shift を押したまま S を押します。ほしい範囲をドラッグします。Windows はその画像をクリップボードにコピーし、すぐ貼り付けられます。</p>
         <p class="updated">2026年12月23日更新。</p>
+        </div>
         <section class="qa" id="capture">
           <p class="eyebrow">オンライン</p>
           <h2>オンラインで画面を撮る</h2>
@@ -270,7 +273,7 @@
       <p>© 2026 take-a-screenshot.one. ショートカットの案内です。</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=25"></script>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/capture.js?v=26"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

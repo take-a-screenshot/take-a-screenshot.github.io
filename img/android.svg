@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
   <title>Android phone: Volume down and Power on the right edge</title>
-  <rect width="1200" height="630" fill="#260515"/>
+  <rect width="1200" height="630" fill="#fdf1f4"/>
 
   <defs>
     <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#d5d5dc"/>
+      <stop offset="1" stop-color="#ffffff"/>
     </linearGradient>
     <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#f3e3cb"/>
+      <stop offset="1" stop-color="#ffe3ea"/>
     </linearGradient>
     <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#521432"/>
-      <stop offset="1" stop-color="#2e0619"/>
+      <stop offset="0" stop-color="#ff9db8"/>
+      <stop offset="1" stop-color="#ff6f97"/>
     </linearGradient>
   </defs>
-<text x="60" y="56" fill="#f8eee6" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Volume down and Power, on the right edge</text>
+<text x="60" y="56" fill="#1a0a12" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Volume down and Power, on the right edge</text>
 <rect x="250" y="90" width="280" height="500" rx="40" fill="#0c0c10" stroke="#4a4a54" stroke-width="4"/>
 <rect x="264" y="108" width="252" height="464" rx="28" fill="url(#screen)"/>
 <rect x="362.0" y="118" width="56" height="8" rx="4" fill="#3a2030"/>
 <rect x="528" y="220" width="14" height="54" rx="3" fill="#3a3a42" stroke="#6a6a74" stroke-width="2"/>
-<rect x="528" y="280" width="14" height="54" rx="3" fill="#e6c79c" stroke="#ffd0de" stroke-width="2"/>
-<rect x="528" y="370" width="14" height="86" rx="3" fill="#e6c79c" stroke="#ffd0de" stroke-width="2"/>
-<line x1="542" y1="307" x2="700" y2="250" stroke="#e6c79c" stroke-width="3"/>
-<line x1="542" y1="413" x2="700" y2="360" stroke="#e6c79c" stroke-width="3"/>
-<text x="720" y="258" text-anchor="start" fill="#f8eee6" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Volume down</text>
-<text x="720" y="368" text-anchor="start" fill="#f8eee6" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Power</text>
-<text x="720" y="460" fill="#e6c79c" font-family="Segoe UI, Arial, sans-serif" font-size="22">Press both, hold about</text>
-<text x="720" y="494" fill="#e6c79c" font-family="Segoe UI, Arial, sans-serif" font-size="22">one second, then release.</text>
-<line x1="542" y1="247" x2="700" y2="148" stroke="#c9a0ac" stroke-width="2"/>
-<text x="720" y="156" fill="#c9a0ac" font-family="Segoe UI, Arial, sans-serif" font-size="22">Volume up</text>
+<rect x="528" y="280" width="14" height="54" rx="3" fill="#cf0049" stroke="#cf0049" stroke-width="2"/>
+<rect x="528" y="370" width="14" height="86" rx="3" fill="#cf0049" stroke="#cf0049" stroke-width="2"/>
+<line x1="542" y1="307" x2="700" y2="250" stroke="#cf0049" stroke-width="3"/>
+<line x1="542" y1="413" x2="700" y2="360" stroke="#cf0049" stroke-width="3"/>
+<text x="720" y="258" text-anchor="start" fill="#1a0a12" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Volume down</text>
+<text x="720" y="368" text-anchor="start" fill="#1a0a12" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Power</text>
+<text x="720" y="460" fill="#cf0049" font-family="Segoe UI, Arial, sans-serif" font-size="22">Press both, hold about</text>
+<text x="720" y="494" fill="#cf0049" font-family="Segoe UI, Arial, sans-serif" font-size="22">one second, then release.</text>
+<line x1="542" y1="247" x2="700" y2="148" stroke="#6b5560" stroke-width="2"/>
+<text x="720" y="156" fill="#6b5560" font-family="Segoe UI, Arial, sans-serif" font-size="22">Volume up</text>
 </svg>

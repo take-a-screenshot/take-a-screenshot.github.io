@@ -202,13 +202,13 @@
   }
   function ratio(a, b) { var x = light(a), y = light(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
   function scheme(c) {
-    var dark = ratio(c, "#f8eee6") >= ratio(c, "#2c0818");
-    var fg = dark ? "#f8eee6" : "#2c0818";
-    var hot = dark ? "#e6c79c" : "#7d1541";
+    var dark = ratio(c, "#ffffff") >= ratio(c, "#1a0a12");
+    var fg = dark ? "#ffffff" : "#1a0a12";
+    var hot = dark ? "#ffd2df" : "#cf0049";
     // The glow must not wash out the words, so it stops where the contrast would drop too low.
     var glow = c;
     [0.05, 0.1, 0.16].forEach(function (k) { var g = mix(c, "#ffffff", k); if (ratio(g, fg) >= 4.5) glow = g; });
-    return { bg: c, fg: fg, hot: ratio(c, hot) >= 3.4 && ratio(glow, hot) >= 3 ? hot : fg, glow: glow, shade: mix(c, dark ? "#000000" : "#7a5a4a", dark ? 0.42 : 0.14) };
+    return { bg: c, fg: fg, hot: ratio(c, hot) >= 3.4 && ratio(glow, hot) >= 3 ? hot : fg, glow: glow, shade: mix(c, dark ? "#000000" : "#cf0049", dark ? 0.16 : 0.14) };
   }
   function paintStage(root, e, now) {
     var r = reading(e, now);

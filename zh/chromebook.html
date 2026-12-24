@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-chromebook.png">
   <meta name="twitter:image:alt" content="Chromebook screenshot shortcut: Ctrl and Show windows">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-zh.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-02", "name": "如何在 Chromebook 上截图", "description": "如何在 Chromebook 上截图。按住 Ctrl，再按显示窗口键。Chrome OS 会把图片存到下载内容。", "image": "https://take-a-screenshot.one/img/chrome-os.svg", "step": [{"@type": "HowToStep", "name": "整个屏幕", "text": "按住 Ctrl，再按显示窗口键。PNG 会存到下载内容。"}, {"@type": "HowToStep", "name": "一部分", "text": "按住 Ctrl 和 Shift，按显示窗口键，再拖出一个矩形。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/zh/chromebook.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="你的浏览器看起来像 {name}。" data-open="打开 {name} 指南" data-android="Android" data-ios="iPhone 或 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="路径"><a href="/zh/">截图指南</a><span aria-hidden="true">/</span><span>Chromebook</span></nav>
         <p class="eyebrow">Chromebook</p>
+        <nav class="os" aria-label="截图"><a href="/zh/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html" aria-current="page">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Ctrl</kbd><kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="13" height="12"/><path d="M18 6v12M22 6v12"/></svg></kbd></div>
         <h1>如何在 Chromebook 上截图</h1>
         <p class="lede">在 Chromebook 上截图：按住 Ctrl，再按显示窗口键。Chrome OS 会把图片存到下载内容。Chromebox 用同样的键。</p>
         <p class="updated">更新于 2026 年 12 月 2 日。</p>
+        </div>
         <figure class="guide-figure"><img src="/img/chrome-os.svg" width="1200" height="630" alt="Chromebook 按键：Ctrl，以及显示窗口键，样子是一个矩形旁边有两条线。"><figcaption>Ctrl + 显示窗口键会把整个屏幕截到下载内容。</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">整个屏幕</p><p class="combo"><span class="verb">按住</span> <kbd>Ctrl</kbd> <span class="verb">再按</span> <kbd>显示窗口</kbd></p><p class="equals"><span>=</span><span>Chrome OS 截取整个屏幕，并把 PNG 存到下载内容文件夹。角落里通常会出现预览。</span></p><p class="note">显示窗口键在最上面一排，相当于很多其他键盘上的 F5。它看起来像一个矩形旁边有两条线。如果那个键正在充当 F5，同样的快捷键是 Ctrl 和 F5。</p></div>
 <section class="qa"><h2>怎样只截屏幕的一部分？</h2><p class="combo"><span class="verb">按住</span> <kbd>Ctrl</kbd> <span class="verb">和</span> <kbd>Shift</kbd> <span class="verb">再按</span> <kbd>显示窗口</kbd></p><p class="equals"><span>=</span><span>指针变成十字。拖出一个矩形。Chrome OS 把那一块存到下载内容。如果用的是功能键，这就是 Ctrl + Shift + F5。</span></p><p>同一条截取栏也可以改成一个窗口、全屏或屏幕录制。想在文件收起来之前编辑，就点预览。</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. 快捷键指南。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

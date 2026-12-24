@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-windows.png">
   <meta name="twitter:image:alt" content="Windows screenshot shortcut: Win, Shift, and S">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-zh.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-23", "name": "如何在 Windows 上截图", "description": "如何在 Windows 和 Windows 笔记本上截图。按住 Windows 键和 Shift，再按 S。用 Ctrl + V 粘贴。", "image": "https://take-a-screenshot.one/img/windows.svg", "step": [{"@type": "HowToStep", "name": "截取区域", "text": "按住 Windows 键和 Shift，再按 S。拖出一个矩形。Windows 把它复制到剪贴板。"}, {"@type": "HowToStep", "name": "粘贴", "text": "在正在编辑的文档、邮件或聊天里按住 Ctrl 再按 V。"}, {"@type": "HowToStep", "name": "保存文件", "text": "打开画图，粘贴，然后存成 PNG 或 JPEG。或者按 Windows 和 PrtScn，把整屏存到图片里的 Screenshots。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/zh/", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="你的浏览器看起来像 {name}。" data-open="打开 {name} 指南" data-android="Android" data-ios="iPhone 或 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="路径"><a href="/zh/">截图指南</a><span aria-hidden="true">/</span><span>Windows</span></nav>
         <p class="eyebrow">Windows</p>
+        <nav class="os" aria-label="截图"><a href="/zh/" aria-current="page">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd><svg viewBox="0 0 16 16"><path fill="currentColor" d="M1 2.8 6.7 2v5.3H1V2.8Zm6.5-.9L15 1v6.3H7.5V1.9ZM1 8.5h5.7v5.4L1 13V8.5Zm6.5 0H15V15l-7.5-1.1V8.5Z"/></svg></kbd><kbd class="wide">Shift</kbd><kbd>S</kbd></div>
         <h1>如何在 Windows 上截图</h1>
         <p class="lede">在 Windows 上截图：按住 Windows 键和 Shift，再按 S。拖出你要的区域。Windows 会把画面复制到剪贴板，随时可以粘贴。</p>
         <p class="updated">更新于 2026 年 12 月 23 日。</p>
+        </div>
         <section class="qa" id="capture">
           <p class="eyebrow">在线</p>
           <h2>在线截图</h2>
@@ -270,7 +273,7 @@
       <p>© 2026 take-a-screenshot.one. 快捷键指南。</p>
     </div>
   </footer>
-  <script src="/js/capture.js?v=25"></script>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/capture.js?v=26"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

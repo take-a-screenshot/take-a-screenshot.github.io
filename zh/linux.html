@@ -41,8 +41,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-linux.png">
   <meta name="twitter:image:alt" content="Linux screenshot shortcut: Print Screen">
-  <meta name="theme-color" content="#380a20">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -51,9 +51,9 @@
   <link rel="manifest" href="/manifest-zh.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=25">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/site.css?v=26">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "zh", "dateModified": "2026-12-02", "name": "如何在 Linux 上截图", "description": "如何在 Linux 上截图。按 Print Screen 键。在 GNOME、KDE Plasma 和 Xfce 上，这会保存一张图片或打开桌面的截图工具。", "image": "https://take-a-screenshot.one/img/linux.svg", "step": [{"@type": "HowToStep", "name": "整个屏幕", "text": "按 Print Screen。"}, {"@type": "HowToStep", "name": "一个窗口", "text": "按住 Alt 再按 Print Screen。"}, {"@type": "HowToStep", "name": "GNOME 里的一块区域", "text": "按住 Shift，按 Print Screen，再拖动。"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/zh/linux.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -118,13 +118,16 @@
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="你的浏览器看起来像 {name}。" data-open="打开 {name} 指南" data-android="Android" data-ios="iPhone 或 iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=25"></script>
-      <article class="sheet">
+      <script src="/js/hint.js?v=26"></script>
+      <article class="has-hero sheet">
         <nav class="crumbs" aria-label="路径"><a href="/zh/">截图指南</a><span aria-hidden="true">/</span><span>Linux</span></nav>
         <p class="eyebrow">Linux</p>
+        <nav class="os" aria-label="截图"><a href="/zh/">Windows</a><a href="mac.html">Mac</a><a href="ios.html">iPhone / iPad</a><a href="android.html">Android</a><a href="chromebook.html">Chromebook</a><a href="linux.html" aria-current="page">Linux</a></nav>
+        <div class="hero"><div class="hero-art" aria-hidden="true"><kbd class="wide">Print Screen</kbd></div>
         <h1>如何在 Linux 上截图</h1>
         <p class="lede">在 Linux 上截图：按 Print Screen 键。在 GNOME、KDE Plasma 和 Xfce 上，这会保存一张图片，或打开桌面的截图工具。</p>
         <p class="updated">更新于 2026 年 12 月 2 日。</p>
+        </div>
         <figure class="guide-figure"><img src="/img/linux.svg" width="1200" height="630" alt="Print Screen 标在 Scroll Lock 和 Pause 旁边。"><figcaption>先试 Print Screen。Alt + PrtScn 截取一个窗口。</figcaption></figure>
         <div class="hero-keys"><p class="eyebrow">从这里开始</p><p class="combo"><span class="verb">按下</span> <kbd>PrtScn</kbd></p><p class="equals"><span>=</span><span>你会得到整个屏幕，或一个小工具问你要屏幕、窗口还是一块区域。GNOME 常常会复制图片，同时也提供保存。Plasma 会打开 Spectacle。</span></p></div>
 <section class="qa"><h2>那个键在哪里？</h2><p>看方向键上方的那一组，通常在 Scroll Lock 和 Pause 旁边。键上可能写着 PrtScn、PrtSc 或 Print。在笔记本上它有时是功能键，所以可能还要按 Fn。</p></section>
@@ -161,6 +164,6 @@
       <p>© 2026 take-a-screenshot.one. 快捷键指南。</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=25"></script>
+  <script src="/js/pwa.js?v=26"></script>
 </body>
 </html>

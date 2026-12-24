@@ -213,7 +213,7 @@
     var began = performance.now();
     var next = 0;
     var last = began;
-    var hues = stage.dataset.look === "ivory" ? ["#9c1246", "#b8863b", "#7d1541"] : ["#e6c79c", "#f6dfb8", "#fff6ea", "#f0a9b4"];
+    var hues = stage.dataset.look === "ivory" ? ["#cf0049", "#ff6f97", "#1a0a12"] : ["#ffffff", "#ffd2df", "#ffd166", "#ff9db8"];
     canvas.width = canvas.clientWidth * 2;
     canvas.height = canvas.clientHeight * 2;
     ink.lineCap = "round";
