@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "무료 화면 도구입니다. 화면을 캡처하고, 희거나 검게 채우고, 새해 카운트다운을 전체 화면으로 띄웁니다. 브라우저에서 열립니다.",
+  "id": "/ko/",
+  "start_url": "/ko/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "ko",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "온라인으로 화면 찍기",
+      "url": "/ko/#capture"
+    },
+    {
+      "name": "흰 화면",
+      "url": "/ko/white-screen.html"
+    },
+    {
+      "name": "새해 카운트다운",
+      "url": "/ko/new-year-countdown.html"
+    }
+  ]
+}

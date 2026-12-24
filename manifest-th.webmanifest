@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "เครื่องมือฟรีสำหรับหน้าจอ แคปหน้าจอ ทำจอขาวหรือดำ หรือนับถอยหลังปีใหม่แบบเต็มจอ เปิดในเบราว์เซอร์ได้เลย",
+  "id": "/th/",
+  "start_url": "/th/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "th",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "แคปหน้าจอออนไลน์",
+      "url": "/th/#capture"
+    },
+    {
+      "name": "หน้าจอสีขาว",
+      "url": "/th/white-screen.html"
+    },
+    {
+      "name": "นับถอยหลังปีใหม่",
+      "url": "/th/new-year-countdown.html"
+    }
+  ]
+}

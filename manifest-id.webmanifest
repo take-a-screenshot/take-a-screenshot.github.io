@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "Alat gratis untuk layar: tangkap, jadikan putih atau hitam, atau tampilkan hitung mundur Tahun Baru layar penuh di browser.",
+  "id": "/id/",
+  "start_url": "/id/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "id",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "Ambil tangkapan layar secara online",
+      "url": "/id/#capture"
+    },
+    {
+      "name": "Layar putih",
+      "url": "/id/white-screen.html"
+    },
+    {
+      "name": "Hitung mundur Tahun Baru",
+      "url": "/id/new-year-countdown.html"
+    }
+  ]
+}

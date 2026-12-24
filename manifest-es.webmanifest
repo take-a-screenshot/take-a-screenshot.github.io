@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "Herramientas gratis para tu pantalla: captúrala, ponla blanca o negra, o abre una cuenta atrás de Año Nuevo a pantalla completa.",
+  "id": "/es/",
+  "start_url": "/es/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "es",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "Hacer una captura en línea",
+      "url": "/es/#capture"
+    },
+    {
+      "name": "Pantalla blanca",
+      "url": "/es/white-screen.html"
+    },
+    {
+      "name": "Cuenta atrás de Año Nuevo",
+      "url": "/es/new-year-countdown.html"
+    }
+  ]
+}

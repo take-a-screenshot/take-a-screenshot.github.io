@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "無料の画面ツール。画面の撮影、白や黒の全画面表示、新年のカウントダウン。ブラウザーで開きます。",
+  "id": "/ja/",
+  "start_url": "/ja/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "ja",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "オンラインで画面を撮る",
+      "url": "/ja/#capture"
+    },
+    {
+      "name": "白い画面",
+      "url": "/ja/white-screen.html"
+    },
+    {
+      "name": "新年カウントダウン",
+      "url": "/ja/new-year-countdown.html"
+    }
+  ]
+}

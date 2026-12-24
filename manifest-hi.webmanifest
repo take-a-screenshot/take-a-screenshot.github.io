@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "आपकी स्क्रीन के लिए मुफ़्त टूल: स्क्रीनशॉट लें, स्क्रीन सफ़ेद या काली करें, या नए साल का काउंटडाउन पूरी स्क्रीन पर चलाएँ।",
+  "id": "/hi/",
+  "start_url": "/hi/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "hi",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "ऑनलाइन स्क्रीनशॉट लें",
+      "url": "/hi/#capture"
+    },
+    {
+      "name": "सफ़ेद स्क्रीन",
+      "url": "/hi/white-screen.html"
+    },
+    {
+      "name": "नए साल का काउंटडाउन",
+      "url": "/hi/new-year-countdown.html"
+    }
+  ]
+}

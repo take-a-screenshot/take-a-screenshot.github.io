@@ -43,7 +43,7 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Screenshot">
   <meta property="og:site_name" content="take a screenshot">
   <meta property="og:locale" content="en_US">
@@ -58,7 +58,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=23">
+  <link rel="stylesheet" href="/css/site.css?v=24">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Make your screen what you need", "url": "https://take-a-screenshot.one/tools.html", "description": "Free tools for any screen: capture it, turn it white or black, or run a full screen New Year countdown. They open in the browser.", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "mainEntity": {"@type": "ItemList", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "New Year countdown 2027", "url": "https://take-a-screenshot.one/new-year-countdown.html"}, {"@type": "ListItem", "position": 2, "name": "White screen", "url": "https://take-a-screenshot.one/white-screen.html"}, {"@type": "ListItem", "position": 3, "name": "Lunar New Year countdown 2027", "url": "https://take-a-screenshot.one/lunar-new-year-countdown.html"}, {"@type": "ListItem", "position": 4, "name": "Count the days to anything", "url": "https://take-a-screenshot.one/countdown.html"}, {"@type": "ListItem", "position": 5, "name": "How to screenshot on Windows", "url": "https://take-a-screenshot.one/"}, {"@type": "ListItem", "position": 6, "name": "How to screenshot on a Mac", "url": "https://take-a-screenshot.one/mac.html"}, {"@type": "ListItem", "position": 7, "name": "How to screenshot on iPhone", "url": "https://take-a-screenshot.one/ios.html"}, {"@type": "ListItem", "position": 8, "name": "How to screenshot on Android", "url": "https://take-a-screenshot.one/android.html"}, {"@type": "ListItem", "position": 9, "name": "How to screenshot on a Chromebook", "url": "https://take-a-screenshot.one/chromebook.html"}, {"@type": "ListItem", "position": 10, "name": "How to screenshot on Linux", "url": "https://take-a-screenshot.one/linux.html"}]}}
   </script>
@@ -112,6 +112,7 @@
           <a href="/ru/tools.html" lang="ru" hreflang="ru">Русский</a>
         </div></details>
       </nav>
+      <button type="button" class="keep-btn" data-keep="" aria-haspopup="dialog" aria-label="Save or share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></button>
     </div>
   </header>
 
@@ -142,6 +143,11 @@
       </section>
     </div>
   </main>
+  <div class="container keep-row">
+    <button type="button" class="btn quiet" data-keep="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Install app</button>
+    <button type="button" class="btn quiet" data-keep="fav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.8-4.6 4.3 1.2 6.2-5.6-3.1-5.6 3.1 1.2-6.2L3 9.6l6.3-.8z"/></svg>Add to favorites</button>
+    <button type="button" class="btn quiet" data-keep="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>Share</button>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
@@ -153,7 +159,7 @@
       <p>© 2026 take-a-screenshot.one. A shortcut guide.</p>
     </div>
   </footer>
-  <script src="/js/countdown.js?v=23"></script>
-  <script src="/js/pwa.js?v=23"></script>
+  <script src="/js/countdown.js?v=24"></script>
+  <script src="/js/pwa.js?v=24"></script>
 </body>
 </html>

@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "أدوات مجانية لشاشتك: التقطها، أو اجعلها بيضاء أو سوداء، أو اعرض العد التنازلي لرأس السنة بملء الشاشة في المتصفح.",
+  "id": "/ar/",
+  "start_url": "/ar/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "ar",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "rtl",
+  "shortcuts": [
+    {
+      "name": "التقط لقطة شاشة عبر الإنترنت",
+      "url": "/ar/#capture"
+    },
+    {
+      "name": "شاشة بيضاء",
+      "url": "/ar/white-screen.html"
+    },
+    {
+      "name": "العد التنازلي لرأس السنة",
+      "url": "/ar/new-year-countdown.html"
+    }
+  ]
+}

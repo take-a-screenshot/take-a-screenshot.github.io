@@ -45,3 +45,22 @@ document.addEventListener("click", function (event) {
   link.replaceWith(box);
   player.focus();
 });
+// Install, bookmark and share buttons. The sheet itself (share.js) loads on the first tap.
+(function () {
+  var sheet = document.currentScript.src.replace("pwa.js", "share.js"), loading = false;
+  window.addEventListener("beforeinstallprompt", function (event) { event.preventDefault(); window.keepPrompt = event; });
+  window.addEventListener("appinstalled", function () { window.keepPrompt = null; document.documentElement.classList.add("is-installed"); });
+  if (navigator.standalone === true) document.documentElement.classList.add("is-installed");
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest("[data-keep]");
+    if (!button) return;
+    if (window.openKeep) return window.openKeep(button.dataset.keep, button);
+    if (loading) return;
+    loading = true;
+    var script = document.createElement("script");
+    script.src = sheet;
+    script.onload = function () { window.openKeep(button.dataset.keep, button); };
+    script.onerror = function () { loading = false; script.remove(); };
+    document.head.appendChild(script);
+  });
+})();

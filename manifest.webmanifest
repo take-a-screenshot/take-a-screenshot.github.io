@@ -1,16 +1,19 @@
 {
-  "name": "How to take a screenshot",
+  "name": "take a screenshot",
   "short_name": "Screenshot",
-  "description": "Shortcuts for a screenshot on Windows, Mac, Android, iPhone, iPad, Chrome OS, and Linux.",
+  "description": "Free tools for any screen: capture it, turn it white or black, or run a full screen New Year countdown. They open in the browser.",
   "id": "/",
-  "start_url": "/",
+  "start_url": "/tools.html",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#380a20",
   "theme_color": "#380a20",
   "lang": "en",
-  "categories": ["utilities", "education"],
+  "categories": [
+    "utilities",
+    "education"
+  ],
   "icons": [
     {
       "src": "/icons/icon-192.png",
@@ -29,6 +32,21 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "Take a screenshot online",
+      "url": "/#capture"
+    },
+    {
+      "name": "White screen",
+      "url": "/white-screen.html"
+    },
+    {
+      "name": "Day counter",
+      "url": "/countdown.html"
     }
   ]
 }

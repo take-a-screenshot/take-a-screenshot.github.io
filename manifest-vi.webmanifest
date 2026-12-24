@@ -1,0 +1,52 @@
+{
+  "name": "take a screenshot",
+  "short_name": "Screenshot",
+  "description": "Công cụ miễn phí cho màn hình: chụp ảnh, phủ trắng hoặc đen, đếm ngược năm mới và Tết toàn màn hình. Mở ngay trong trình duyệt.",
+  "id": "/vi/",
+  "start_url": "/vi/tools.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#380a20",
+  "theme_color": "#380a20",
+  "lang": "vi",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "Chụp màn hình trực tuyến",
+      "url": "/vi/#capture"
+    },
+    {
+      "name": "Màn hình trắng",
+      "url": "/vi/white-screen.html"
+    },
+    {
+      "name": "Đếm ngày",
+      "url": "/vi/countdown.html"
+    }
+  ]
+}

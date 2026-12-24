@@ -43,7 +43,7 @@
   <link rel="manifest" href="/countdown.webmanifest">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Day counter">
   <meta property="og:site_name" content="take a screenshot">
   <meta property="og:locale" content="en_US">
@@ -58,8 +58,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..400;1,9..144,500&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=23">
-  <link rel="stylesheet" href="/css/counter.css?v=23">
+  <link rel="stylesheet" href="/css/site.css?v=24">
+  <link rel="stylesheet" href="/css/counter.css?v=24">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "WebApplication", "name": "Count the days to anything", "url": "https://take-a-screenshot.one/countdown.html", "description": "Count the days until a birthday, trip, exam or deadline. Save unlimited countdowns, set alarms, import a calendar and share a link. Free, no account.", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-day-counter.png"}
   </script>
@@ -107,6 +107,7 @@
           <a href="/vi/countdown.html" lang="vi" hreflang="vi">Tiếng Việt</a>
         </div></details>
       </nav>
+      <button type="button" class="keep-btn" data-keep="" aria-haspopup="dialog" aria-label="Save or share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></button>
     </div>
   </header>
 
@@ -201,6 +202,11 @@
       <script type="application/json" id="dc-text">{"units": {"y": ["year", "years"], "mo": ["month", "months"], "w": ["week", "weeks"], "d": ["day", "days"], "wd": ["working day", "working days"], "h": ["hour", "hours"], "m": ["minute", "minutes"], "s": ["second", "seconds"], "p": ["of the wait is over", "of the wait is over"]}, "left": "left", "ago": "ago", "today": "Today", "now": "It is time", "demo": "An example. Add your own date.", "shared": "Someone shared this countdown with you.", "every": {"daily": "every day", "weekly": "every week", "monthly": "every month", "yearly": "every year"}, "add": "New countdown", "edit": "Edit countdown", "all": "All", "archive": "Archive", "empty": "Nothing here yet.", "emptyArchive": "Dates that have passed can move here on their own.", "copied": "Copied.", "copyFail": "Copying was blocked. Select the text and copy it.", "saved": "Saved.", "savedShared": "Saved to your list.", "deleted": "Deleted.", "undo": "Undo", "noStore": "This browser is blocking storage, so countdowns will be gone when you close the page.", "need": "Give it a name and a date.", "alarmOff": "Notifications are blocked. The alarm still rings while this page is open.", "noAlarm": "Add it to your calendar too, so it can remind you when this page is closed.", "icsNone": "No events were found in that file.", "icsZip": "That is a ZIP file. Open it first, then choose the .ics file inside.", "icsBad": "That file could not be read. Choose an .ics calendar file or a backup from this page.", "added": "{n} added.", "backup": "day-counter-backup", "d1": "Tomorrow", "d7": "In one week", "due": "Reminder", "pick": "{n} upcoming dates found. Choose the ones to add.", "addN": "Add {n}", "onpic": "days left on {d}", "holiday": {"xmas": "Christmas", "ny": "New Year", "lny": "Lunar New Year", "val": "Valentine’s Day", "women": "Women’s Day", "bday": "Birthday", "trip": "Trip", "exam": "Exam"}}</script>
     </div>
   </main>
+  <div class="container keep-row">
+    <button type="button" class="btn quiet" data-keep="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Install app</button>
+    <button type="button" class="btn quiet" data-keep="fav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.8-4.6 4.3 1.2 6.2-5.6-3.1-5.6 3.1 1.2-6.2L3 9.6l6.3-.8z"/></svg>Add to favorites</button>
+    <button type="button" class="btn quiet" data-keep="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>Share</button>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
@@ -212,7 +218,7 @@
       <p>© 2026 take-a-screenshot.one. A shortcut guide.</p>
     </div>
   </footer>
-  <script src="/js/counter.js?v=23"></script>
-  <script src="/js/pwa.js?v=23"></script>
+  <script src="/js/counter.js?v=24"></script>
+  <script src="/js/pwa.js?v=24"></script>
 </body>
 </html>
