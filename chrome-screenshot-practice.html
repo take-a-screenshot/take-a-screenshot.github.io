@@ -8,7 +8,7 @@
   <script id="theme">!function(){var d=document,h=d.documentElement,m=matchMedia("(prefers-color-scheme: dark)"),s;try{s=localStorage.getItem("theme")}catch(e){}function f(){var k=s?s==="dark":m.matches;h.dataset.theme=k?"dark":"light";d.querySelectorAll('meta[name="theme-color"]').forEach(function(t){t.content=k?"#130a0e":"#ffffff"});var b=d.querySelector(".theme-btn");b&&b.setAttribute("aria-pressed",k)}f();d.addEventListener("DOMContentLoaded",f);m.addEventListener&&m.addEventListener("change",f);addEventListener("storage",function(e){if(e.key==="theme"){s=e.newValue;f()}});d.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".theme-btn")){s=h.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",s)}catch(x){}f()}})}()</script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=27">
+  <link rel="stylesheet" href="/css/site.css?v=28">
   <style>
     .capture-practice { display: grid; gap: 24px; padding-block: 24px; }
     .capture-practice .sheet { margin: 0; }
@@ -76,6 +76,6 @@
     <button type="button" class="btn quiet" data-keep="fav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.8-4.6 4.3 1.2 6.2-5.6-3.1-5.6 3.1 1.2-6.2L3 9.6l6.3-.8z"/></svg>Add to favorites</button>
     <button type="button" class="btn quiet" data-keep="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>Share</button>
   </div>
-  <script src="/js/pwa.js?v=27"></script>
+  <script src="/js/pwa.js?v=28"></script>
 </body>
 </html>

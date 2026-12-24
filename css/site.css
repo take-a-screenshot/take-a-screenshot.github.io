@@ -217,9 +217,10 @@ code { padding: 2px 6px; border-radius: 4px; background: var(--deep); font-size:
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 a.yt { display: block; }
 .yt img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.yt svg { position: absolute; left: 50%; top: 50%; width: 76px; transform: translate(-50%, -50%); }
-.yt rect { fill: var(--fill); }
-.yt path { fill: var(--gold-ink); }
+/* In the corner, so that it leaves the words of the picture free */
+.yt svg { position: absolute; right: 10px; bottom: 10px; width: 58px; }
+.yt rect { fill: #1a0a12; }
+.yt path { fill: #fff; }
 
 .faq-list { margin: 10px 0 0; padding: 0; list-style: none; }
 .faq-list li { padding: 18px 0; border-top: 1px solid var(--hair); }
@@ -539,7 +540,7 @@ html[lang="vi"] h1 { line-height: 1.16; }
 .keys-table td:first-child { color: var(--ink); font-weight: 600; }
 .site-footer { background: var(--deep); border-top: 0; }
 .glass { border-radius: 20px; }
-.yt:hover rect { fill: var(--ink); }
+.yt:hover rect { fill: #40202f; }
 .dc-toast { background: var(--ink) !important; color: #fff !important; }
 .dc-toast button { color: #ffb3c8 !important; }
 
