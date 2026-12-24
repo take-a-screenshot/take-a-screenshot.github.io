@@ -10,6 +10,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tela branca: branco, preto ou qualquer cor em tela cheia</title>
+  <script id="theme">!function(){var d=document,h=d.documentElement,m=matchMedia("(prefers-color-scheme: dark)"),s;try{s=localStorage.getItem("theme")}catch(e){}function f(){var k=s?s==="dark":m.matches;h.dataset.theme=k?"dark":"light";d.querySelectorAll('meta[name="theme-color"]').forEach(function(t){t.content=k?"#130a0e":"#ffffff"});var b=d.querySelector(".theme-btn");b&&b.setAttribute("aria-pressed",k)}f();d.addEventListener("DOMContentLoaded",f);m.addEventListener&&m.addEventListener("change",f);addEventListener("storage",function(e){if(e.key==="theme"){s=e.newValue;f()}});d.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".theme-btn")){s=h.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",s)}catch(x){}f()}})}()</script>
   <meta name="description" content="Preencha a tela com branco, preto ou qualquer cor. Abra em tela cheia, ajuste o brilho e o tom, ou salve um PNG no tamanho da sua tela.">
   <link rel="canonical" href="https://take-a-screenshot.one/pt/white-screen.html">
   <link rel="alternate" hreflang="en" href="https://take-a-screenshot.one/white-screen.html">
@@ -42,7 +43,7 @@
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-image.png">
   <meta name="twitter:image:alt" content="take a screenshot">
   <meta name="theme-color" content="#ffffff">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -52,7 +53,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=26">
+  <link rel="stylesheet" href="/css/site.css?v=27">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "WebApplication", "name": "Tela branca", "url": "https://take-a-screenshot.one/pt/white-screen.html", "description": "Preencha a tela com branco, preto ou qualquer cor. Abra em tela cheia, ajuste o brilho e o tom, ou salve um PNG no tamanho da sua tela.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "pt", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "isAccessibleForFree": true, "image": "https://take-a-screenshot.one/img/og-image.png"}
   </script>
@@ -111,6 +112,7 @@
           <a href="/ru/white-screen.html" lang="ru" hreflang="ru">Русский</a>
         </div></details>
       </nav>
+      <button type="button" class="keep-btn theme-btn" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
       <button type="button" class="keep-btn" data-keep="" aria-haspopup="dialog" aria-label="Salvar ou compartilhar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></button>
     </div>
   </header>
@@ -278,7 +280,7 @@
       <p>© 2026 take-a-screenshot.one. Um guia de atalhos.</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=26"></script>
-  <script src="/js/white-screen.js?v=26"></script>
+  <script src="/js/pwa.js?v=27"></script>
+  <script src="/js/white-screen.js?v=27"></script>
 </body>
 </html>

@@ -10,6 +10,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Android पर स्क्रीनशॉट कैसे लें</title>
+  <script id="theme">!function(){var d=document,h=d.documentElement,m=matchMedia("(prefers-color-scheme: dark)"),s;try{s=localStorage.getItem("theme")}catch(e){}function f(){var k=s?s==="dark":m.matches;h.dataset.theme=k?"dark":"light";d.querySelectorAll('meta[name="theme-color"]').forEach(function(t){t.content=k?"#130a0e":"#ffffff"});var b=d.querySelector(".theme-btn");b&&b.setAttribute("aria-pressed",k)}f();d.addEventListener("DOMContentLoaded",f);m.addEventListener&&m.addEventListener("change",f);addEventListener("storage",function(e){if(e.key==="theme"){s=e.newValue;f()}});d.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".theme-btn")){s=h.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",s)}catch(x){}f()}})}()</script>
   <meta name="description" content="Android पर स्क्रीनशॉट कैसे लें, Samsung Galaxy और Pixel सहित। पावर और वॉल्यूम डाउन लगभग एक सेकंड साथ दबाएँ।">
   <link rel="canonical" href="https://take-a-screenshot.one/hi/android.html">
   <link rel="alternate" hreflang="en" href="https://take-a-screenshot.one/android.html">
@@ -42,7 +43,7 @@
   <meta name="twitter:image" content="https://take-a-screenshot.one/img/og-android.png">
   <meta name="twitter:image:alt" content="Android screenshot shortcut: Power and Volume down">
   <meta name="theme-color" content="#ffffff">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text screenshot answers">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -53,7 +54,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Archivo:wdth,wght@100..112,650..750&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="/css/site.css?v=26">
+  <link rel="stylesheet" href="/css/site.css?v=27">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "HowTo", "inLanguage": "hi", "dateModified": "2026-12-02", "name": "Android पर स्क्रीनशॉट कैसे लें", "description": "Android पर स्क्रीनशॉट कैसे लें, Samsung Galaxy और Pixel सहित। पावर और वॉल्यूम डाउन लगभग एक सेकंड साथ दबाएँ।", "image": "https://take-a-screenshot.one/img/android.svg", "step": [{"@type": "HowToStep", "name": "दो बटन दबाएँ", "text": "पावर और वॉल्यूम डाउन लगभग एक सेकंड साथ दबाएँ, फिर छोड़ें।"}, {"@type": "HowToStep", "name": "चित्र ढूँढें", "text": "Gallery, Photos या Google Photos खोलें और Screenshots में जाएँ।"}], "author": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}, "url": "https://take-a-screenshot.one/hi/android.html", "publisher": {"@type": "Organization", "@id": "https://take-a-screenshot.one/#organization", "name": "take a screenshot", "url": "https://take-a-screenshot.one/", "logo": {"@type": "ImageObject", "url": "https://take-a-screenshot.one/icons/icon-512.png"}}}
   </script>
@@ -112,13 +113,14 @@
           <a href="/ru/android.html" lang="ru" hreflang="ru">Русский</a>
         </div></details>
       </nav>
+      <button type="button" class="keep-btn theme-btn" aria-pressed="false" aria-label="डार्क मोड" title="डार्क मोड"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
       <button type="button" class="keep-btn" data-keep="" aria-haspopup="dialog" aria-label="सहेजें या शेयर करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></button>
     </div>
   </header>
   <main>
     <div class="container">
       <p class="hint" id="device-hint" hidden data-looks="आपका ब्राउज़र {name} जैसा दिखता है। " data-open="{name} गाइड खोलें" data-android="Android" data-ios="iPhone या iPad" data-chrome="Chromebook" data-mac="Mac" data-linux="Linux" data-windows="Windows"></p>
-      <script src="/js/hint.js?v=26"></script>
+      <script src="/js/hint.js?v=27"></script>
       <article class="has-hero sheet">
         <nav class="crumbs" aria-label="पथ"><a href="/hi/">स्क्रीनशॉट गाइड</a><span aria-hidden="true">/</span><span>Android</span></nav>
         <p class="eyebrow">Android</p>
@@ -165,6 +167,6 @@
       <p>© 2026 take-a-screenshot.one. शॉर्टकट गाइड।</p>
     </div>
   </footer>
-  <script src="/js/pwa.js?v=26"></script>
+  <script src="/js/pwa.js?v=27"></script>
 </body>
 </html>
